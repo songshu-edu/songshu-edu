@@ -1,0 +1,1903 @@
+{
+ "schemaVersion": "0.1",
+ "generatedAt": "2026-12-17T10:53:47+08:00",
+ "volumeId": "volume:pep:3a",
+ "source": {
+  "pdf": "D:\\A松鼠教育学习系统\\content\\books\\_src\\3a.pdf",
+  "textLayer": "absent(image-only; 全部条目由本地 RapidOCR 识别，verifyStatus=待核对)",
+  "ocrEngine": "rapidocr-onnxruntime",
+  "pages": [
+   94,
+   95
+  ],
+  "method": "附录 Useful expressions 双栏 OCR + 单元标题切分；未修改 words.json"
+ },
+ "counts": {
+  "total": 50,
+  "byUnit": {
+   "0": 1,
+   "1": 9,
+   "2": 5,
+   "3": 11,
+   "4": 7,
+   "5": 6,
+   "6": 11
+  }
+ },
+ "phrases": [
+  {
+   "id": "phrase:pep:3a:u01:hello-im-mike-black",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "Hello! I'm Mike Black.",
+   "phraseZh": "你好！我是迈克·布莱克。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Hello",
+    "I'm",
+    "Mike",
+    "Black"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:hi-my-name-is-wu-binbin",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "Hi! My name is Wu Binbin.",
+   "phraseZh": "嗨！我叫吴斌斌。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Hi",
+    "My",
+    "name",
+    "is",
+    "Wu",
+    "Binbin"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:nice-to-meet-you",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "Nice to meet you.",
+   "phraseZh": "见到你很高兴。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Nice",
+    "to",
+    "meet",
+    "you"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:nice-to-meet-you-too",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "Nice to meet you too.",
+   "phraseZh": "见到你（我）也很高兴。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Nice",
+    "to",
+    "meet",
+    "you",
+    "too"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:oh-no",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "Oh no!",
+   "phraseZh": "噢，不！",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Oh",
+    "no"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:its-ok-chen-jie",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "It's OK, Chen Jie.",
+   "phraseZh": "没关系，陈杰。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "OK",
+    "Chen",
+    "Jie"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:hey-sarah-we-can-share",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "Hey, Sarah! We can share.",
+   "phraseZh": "嘿，萨拉！我们可以分享。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Hey",
+    "Sarah",
+    "We",
+    "can",
+    "share"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:thanks-sarah-thank-you-chen-jie",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "Thanks, Sarah. / Thank you, Chen Jie.",
+   "phraseZh": "谢谢，萨拉。／谢谢你，陈杰。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Thanks",
+    "Sarah",
+    "Thank",
+    "you",
+    "Chen",
+    "Jie"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u01:i-am-nice-to-my-friends",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:01",
+   "unitIndex": 1,
+   "phraseEn": "I am nice to my friends.",
+   "phraseZh": "我对我的朋友们很好。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "am",
+    "nice",
+    "to",
+    "my",
+    "friends"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u02:this-is-my-grandma",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:02",
+   "unitIndex": 2,
+   "phraseEn": "This is my grandma.",
+   "phraseZh": "这是我的奶奶。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "This",
+    "is",
+    "my",
+    "grandma"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u02:look-this-is-my-family",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:02",
+   "unitIndex": 2,
+   "phraseEn": "Look! This is my family.",
+   "phraseZh": "看！这是我的家庭。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Look",
+    "This",
+    "is",
+    "my",
+    "family"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u02:is-that-your-brother",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:02",
+   "unitIndex": 2,
+   "phraseEn": "Is that your brother?",
+   "phraseZh": "那是你弟弟吗？",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Is",
+    "that",
+    "your",
+    "brother"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u02:yes-it-is",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:02",
+   "unitIndex": 2,
+   "phraseEn": "Yes, it is.",
+   "phraseZh": "对，是的。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes",
+    "it",
+    "is"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u02:they-love-each-other",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:02",
+   "unitIndex": 2,
+   "phraseEn": "They love each other.",
+   "phraseZh": "他们相互关爱。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "They",
+    "love",
+    "each",
+    "other"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:good-morning-mike",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "Good morning, Mike!",
+   "phraseZh": "早上好，迈克!",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Good",
+    "morning",
+    "Mike"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:good-morning-come-in",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "Good morning! Come in.",
+   "phraseZh": "早上好!进来吧。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Good",
+    "morning",
+    "Come",
+    "in"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:do-you-have-a-pet",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "Do you have a pet?",
+   "phraseZh": "你有宠物吗？",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Do",
+    "you",
+    "have",
+    "a",
+    "pet"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:no-i-dont",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "No, I don't.",
+   "phraseZh": "不，我没有。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "No",
+    "I",
+    "don't"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:yes-i-do-i-have-a",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "Yes, I do. I have a cat.",
+   "phraseZh": "是的，我有。我有一只猫。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes",
+    "I",
+    "do",
+    "I",
+    "have",
+    "a",
+    "cat"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:lets-go-to-the-zoo",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "Let's go to the zoo!",
+   "phraseZh": "我们一起去动物园吧！",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Let's",
+    "go",
+    "to",
+    "the",
+    "zoo"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:great",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "Great!",
+   "phraseZh": "太好了！",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Great"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:whats-this",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "What's this?",
+   "phraseZh": "这是什么？",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What's",
+    "this"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:its-a-fox",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "It's a fox.",
+   "phraseZh": "是只狐狸。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "a",
+    "fox"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:miss-white-whats-that",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "Miss White, what's that?",
+   "phraseZh": "怀特老师，那是什么？",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Miss",
+    "White",
+    "what's",
+    "that"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u03:its-a-red-panda",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:03",
+   "unitIndex": 3,
+   "phraseEn": "It's a red panda.",
+   "phraseZh": "是只小熊猫。",
+   "phonetic": null,
+   "sourcePage": 94,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "a",
+    "red",
+    "panda"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p94",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u04:mike-do-you-like-apples",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:04",
+   "unitIndex": 4,
+   "phraseEn": "Mike, do you like apples?",
+   "phraseZh": "迈克，你喜欢苹果吗？",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Mike",
+    "do",
+    "you",
+    "like",
+    "apples"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u04:yes-i-do-and-you",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:04",
+   "unitIndex": 4,
+   "phraseEn": "Yes, I do. And you?",
+   "phraseZh": "是的，我喜欢。你呢？",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes",
+    "I",
+    "do",
+    "And",
+    "you"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u04:no-i-dont",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:04",
+   "unitIndex": 4,
+   "phraseEn": "No, I don't.",
+   "phraseZh": "不，我不喜欢。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "No",
+    "I",
+    "don't"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u04:do-you-like-the-farm",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:04",
+   "unitIndex": 4,
+   "phraseEn": "Do you like the farm?",
+   "phraseZh": "你们喜欢农场吗?",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Do",
+    "you",
+    "like",
+    "the",
+    "farm"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u04:i-like-the-fresh-air",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:04",
+   "unitIndex": 4,
+   "phraseEn": "I like the fresh air.",
+   "phraseZh": "我喜欢新鲜的空气。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "like",
+    "the",
+    "fresh",
+    "air"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u04:we-can-plant-new-trees",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:04",
+   "unitIndex": 4,
+   "phraseEn": "We can plant new trees.",
+   "phraseZh": "我们可以新种些树。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "We",
+    "can",
+    "plant",
+    "new",
+    "trees"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u04:plants-can-give-us-many-things",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:04",
+   "unitIndex": 4,
+   "phraseEn": "Plants can give us many things.",
+   "phraseZh": "植物能提供很多东西。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Plants",
+    "can",
+    "give",
+    "us",
+    "many",
+    "things"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u05:what-colour-is-it",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:05",
+   "unitIndex": 5,
+   "phraseEn": "What colour is it?",
+   "phraseZh": "它是什么颜色？",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "colour",
+    "is",
+    "it"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u05:its-orange",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:05",
+   "unitIndex": 5,
+   "phraseEn": "It's orange.",
+   "phraseZh": "它是橙红色。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "orange"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u05:red-and-blue-make-purple",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:05",
+   "unitIndex": 5,
+   "phraseEn": "Red and blue make purple.",
+   "phraseZh": "红色加蓝色是紫色。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Red",
+    "and",
+    "blue",
+    "make",
+    "purple"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u05:what-colours-do-you-like",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:05",
+   "unitIndex": 5,
+   "phraseEn": "What colours do you like?",
+   "phraseZh": "你喜欢什么颜色？",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "colours",
+    "do",
+    "you",
+    "like"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u05:i-like-red-and-pink",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:05",
+   "unitIndex": 5,
+   "phraseEn": "I like red and pink.",
+   "phraseZh": "我喜欢红色和粉色。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "like",
+    "red",
+    "and",
+    "pink"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u05:lets-draw-some-purple-and-brown",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:05",
+   "unitIndex": 5,
+   "phraseEn": "Let's draw some purple and brown birds.",
+   "phraseZh": "我们一起画一些紫色和棕色的鸟吧。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Let's",
+    "draw",
+    "some",
+    "purple",
+    "and",
+    "brown",
+    "birds"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:urv:be-careful",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:review",
+   "unitIndex": 0,
+   "phraseEn": "Be careful!",
+   "phraseZh": "小心!",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Use again!（复习）",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Be",
+    "careful"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:how-old-are-you",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "How old are you?",
+   "phraseZh": "你几岁了？",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "How",
+    "old",
+    "are",
+    "you"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:im-five-years-old",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "I'm five years old.",
+   "phraseZh": "我五岁了。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I'm",
+    "five",
+    "years",
+    "old"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:me-too",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "Me too.",
+   "phraseZh": "我也是。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Me",
+    "too"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:how-many-apples",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "How many apples?",
+   "phraseZh": "几个苹果?",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "How",
+    "many",
+    "apples"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:two",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "Two.",
+   "phraseZh": "两个。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Two"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:great-lets-go-to-the-shop",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "Great! Let's go to the shop!",
+   "phraseZh": "好极了！我们一起去商店吧！",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Great",
+    "Let's",
+    "go",
+    "to",
+    "the",
+    "shop"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:thats-ten-yuan-please",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "That's ten yuan, please.",
+   "phraseZh": "（共）十元，谢谢。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "That's",
+    "ten",
+    "yuan",
+    "please"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:here-you-are",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "Here you are.",
+   "phraseZh": "给您。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Here",
+    "you",
+    "are"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:its-seven-oclock-hurry",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "It's seven o'clock. Hurry!",
+   "phraseZh": "七点了。快点！",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "seven",
+    "o'clock",
+    "Hurry"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:happy-birthday",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "Happy birthday!",
+   "phraseZh": "生日快乐！",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Happy",
+    "birthday"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  },
+  {
+   "id": "phrase:pep:3a:u06:oh-one-more-cut-for-the",
+   "volumeId": "volume:pep:3a",
+   "unitId": "unit:pep:3a:06",
+   "unitIndex": 6,
+   "phraseEn": "Oh, one more cut for the dog.",
+   "phraseZh": "噢，再切一块给小狗。",
+   "phonetic": null,
+   "sourcePage": 95,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 5 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Oh",
+    "one",
+    "more",
+    "cut",
+    "for",
+    "the",
+    "dog"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "status": "verified_auto",
+   "source": "ocr_auto",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:37:15+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/3a.pdf p95",
+     "本地 RapidOCR 300dpi 交叉",
+     "确定性规则+中英配对+单元标题顺序"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0,
+    "unitHeadingCheck": "match"
+   }
+  }
+ ],
+ "correctionLog": [],
+ "qcMeta": {
+  "phase": "phase2-3a3b-auto-qc",
+  "qcAt": "2026-12-18T11:37:15+08:00",
+  "qcEngine": "rapidocr-onnxruntime(local CPU, tools/_pylibs)",
+  "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+确定性规则(标点/大小写/空格)+中英配对+单元标题顺序校验",
+  "textbookFirst": "以教材 PDF 附录原文为唯一准绳；本地 OCR 交叉验证，不臆造。",
+  "originalCount": 50,
+  "finalCount": 50,
+  "correctedCount": 0,
+  "lowConfidenceCount": 0,
+  "mediumConfidenceCount": 0,
+  "unitMismatchCandidates": 0,
+  "affectedAudioPhraseCount": 0,
+  "audioNote": "3a/3b 已有 279 个已验收 mp3；本轮不重抓音频。正文变化的 phraseId/slug 见 3a-3b受影响音频清单-v0.1.md，供后续音频重抓。",
+  "idPolicy": "为维持已验收音频 manifest 映射，本轮不重命名 id；单元归属候选仅记录，不擅自改 id。"
+ }
+}

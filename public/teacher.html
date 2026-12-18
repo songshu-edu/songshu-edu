@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>松鼠英语 · 教师端</title>
+<style>
+:root{
+  --green:#2e9e6b;--green-d:#1f7a51;--green-l:#e8f6ef;--green-xl:#f3faf6;
+  --amber:#f59e0b;--amber-l:#fef6e7;--red:#e5484d;--red-l:#fdecec;
+  --ink:#1f2d28;--ink-2:#5b6b65;--ink-3:#8a9791;--line:#e3ebe7;--bg:#f3f7f5;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select{font-family:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px 60px}
+
+header{background:#fff;border-bottom:1px solid var(--line);margin-bottom:22px}
+header .in{max-width:980px;margin:0 auto;padding:14px 16px;display:flex;align-items:center;gap:12px}
+header .logo{width:38px;height:38px;border-radius:12px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+header .nm{font-size:17px;font-weight:800}
+header .sub{font-size:12px;color:var(--ink-3);margin-top:1px}
+header .sp{flex:1}
+header .who{font-size:13px;color:var(--ink-2);background:var(--green-xl);padding:7px 13px;border-radius:12px}
+header button.link{font-size:13px;color:var(--ink-3);padding:7px 10px}
+
+.tabs{display:flex;gap:8px;margin-bottom:20px;background:#fff;padding:6px;border-radius:16px;box-shadow:0 2px 10px rgba(31,122,81,.05)}
+.tabs button{flex:1;padding:11px;border-radius:12px;font-size:14.5px;font-weight:600;color:var(--ink-2)}
+.tabs button.on{background:var(--green);color:#fff;box-shadow:0 4px 12px rgba(46,158,107,.25)}
+
+.panel{display:none}
+.panel.on{display:block;animation:fade .18s ease}
+@keyframes fade{from{opacity:.6;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+.card{background:#fff;border-radius:18px;padding:18px;margin-bottom:14px;box-shadow:0 2px 10px rgba(31,122,81,.06)}
+.card h3{font-size:15px;font-weight:800;margin-bottom:14px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.row > div{flex:1;min-width:170px}
+label{display:block;font-size:12.5px;color:var(--ink-2);margin-bottom:6px;font-weight:600}
+input,select{width:100%;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:#fff;font-size:15px;outline:none;transition:.15s}
+input:focus,select:focus{border-color:var(--green)}
+.btn{padding:13px 22px;border-radius:14px;background:var(--green);color:#fff;font-size:15px;font-weight:700;transition:.15s}
+.btn:active{transform:scale(.98)}
+.btn[disabled]{opacity:.45}
+.btn.ghost{background:#fff;color:var(--ink-2);border:2px solid var(--line)}
+
+.clsrow{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.clsrow:last-child{border-bottom:none;padding-bottom:0}
+.clsrow .big-code{font-size:22px;font-weight:800;letter-spacing:3px;color:var(--green-d);font-family:Menlo,Consolas,monospace}
+.clsrow .meta{flex:1;min-width:0}
+.clsrow .meta .n{font-size:15px;font-weight:700}
+.clsrow .meta .m{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+.clsrow .copy{font-size:12.5px;color:var(--green-d);background:var(--green-l);padding:8px 14px;border-radius:12px;font-weight:700}
+
+.arow{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.arow:last-child{border-bottom:none}
+.arow .ico{width:40px;height:40px;border-radius:12px;background:var(--green-l);display:flex;align-items:center;justify-content:center;font-size:18px;flex:none}
+.arow .info{flex:1;min-width:0}
+.arow .info .t{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.arow .info .m{font-size:12.5px;color:var(--ink-3);margin-top:2px}
+.arow .prog{font-size:13px;color:var(--ink-2);background:var(--green-xl);padding:6px 12px;border-radius:12px;flex:none}
+.arow .go{font-size:13px;font-weight:700;color:var(--green-d);background:var(--green-l);padding:8px 15px;border-radius:12px;flex:none}
+
+.stat{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.stat .b{background:#fff;border-radius:14px;padding:14px;text-align:center;box-shadow:0 2px 8px rgba(31,122,81,.05)}
+.stat .b .v{font-size:23px;font-weight:800;color:var(--green-d)}
+.stat .b .k{font-size:12px;color:var(--ink-3);margin-top:3px}
+
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-size:12.5px;color:var(--ink-2);font-weight:600}
+td.n{font-weight:700}
+td.s{font-weight:800}
+td.s.good{color:var(--green-d)}
+td.s.bad{color:var(--red)}
+td .none{color:var(--ink-3);font-size:12.5px}
+
+.empty{text-align:center;padding:34px 10px;color:var(--ink-3);font-size:14px}
+.err{background:var(--red-l);color:var(--red);padding:12px 14px;border-radius:12px;font-size:13.5px;margin-top:12px;display:none}
+.err.on{display:block}
+.tip{font-size:12.5px;color:var(--ink-3);margin-top:10px;line-height:1.6}
+.login-box{max-width:420px;margin:60px auto;background:#fff;border-radius:22px;padding:28px;box-shadow:0 10px 40px rgba(31,122,81,.1)}
+.login-box .h{text-align:center;margin-bottom:22px}
+.login-box .h .i{font-size:44px}
+.login-box .h h2{font-size:20px;margin-top:8px}
+.login-box .h p{font-size:13px;color:var(--ink-3);margin-top:6px}
+.seg{display:flex;gap:6px;background:var(--green-xl);padding:4px;border-radius:12px;margin-bottom:16px}
+.seg button{flex:1;padding:9px;border-radius:9px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.seg button.on{background:#fff;color:var(--green-d);box-shadow:0 2px 6px rgba(0,0,0,.06)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in">
+    <div class="logo">🐿️</div>
+    <div>
+      <div class="nm">松鼠英语 · 教师端</div>
+      <div class="sub">布置作业 · 看成绩</div>
+    </div>
+    <div class="sp"></div>
+    <div class="who" id="whoTag" style="display:none">—</div>
+    <button class="link" id="btnOut" style="display:none" onclick="logout()">退出</button>
+  </div>
+</header>
+
+<div class="wrap" id="viewLogin">
+  <div class="login-box">
+    <div class="h">
+      <div class="i">🐿️</div>
+      <h2 id="authTitle">老师登录</h2>
+      <p>第一次用就先注册，之后用同一个账号</p>
+    </div>
+    <div class="seg">
+      <button id="tabLogin" class="on" onclick="switchAuth('login')">登录</button>
+      <button id="tabReg" onclick="switchAuth('reg')">注册</button>
+    </div>
+    <div style="margin-bottom:12px">
+      <label>账号</label>
+      <input id="acc" placeholder="手机号或拼音都行" autocomplete="username">
+    </div>
+    <div style="margin-bottom:12px" id="nameRow" hidden>
+      <label>怎么称呼你</label>
+      <input id="tname" placeholder="比如 张老师">
+    </div>
+    <div style="margin-bottom:12px">
+      <label>密码</label>
+      <input id="pwd" type="password" placeholder="至少 6 位" autocomplete="current-password">
+    </div>
+    <button class="btn" style="width:100%" id="btnAuth" onclick="doAuth()">登录</button>
+    <div class="err" id="authErr"></div>
+    <div class="tip">账号密码只存在这台服务器上，忘了要重装数据。</div>
+  </div>
+</div>
+
+<div class="wrap" id="viewMain" style="display:none">
+  <div class="tabs">
+    <button class="on" data-p="pClass" onclick="tab('pClass',this)">我的班级</button>
+    <button data-p="pAssign" onclick="tab('pAssign',this)">布置作业</button>
+    <button data-p="pScore" onclick="tab('pScore',this)">作业与成绩</button>
+  </div>
+
+  <div class="panel on" id="pClass">
+    <div class="card">
+      <h3>新建班级</h3>
+      <div class="row">
+        <div><label>班级名称</label><input id="clsName" placeholder="如 三年级一班"></div>
+        <div><label>年级（可不填）</label><input id="clsGrade" placeholder="如 三年级"></div>
+        <div style="flex:none;display:flex;align-items:flex-end"><button class="btn" onclick="createClass()">建班</button></div>
+      </div>
+      <div class="tip">建完会给一个 6 位班级码，学生打开作业页输入这个码就能进来。</div>
+      <div class="err" id="clsErr"></div>
+    </div>
+    <div class="card">
+      <h3>班级列表</h3>
+      <div id="clsList"><div class="empty">还没有班级</div></div>
+    </div>
+  </div>
+
+  <div class="panel" id="pAssign">
+    <div class="card">
+      <h3>布置一份作业</h3>
+      <div class="row" style="margin-bottom:12px">
+        <div><label>班级</label><select id="asgCls"></select></div>
+        <div><label>册次</label><select id="asgVol"></select></div>
+      </div>
+      <div class="row" style="margin-bottom:12px">
+        <div><label>题型</label>
+          <select id="asgType">
+            <option value="zh">看词选义</option>
+            <option value="listen">听音选词</option>
+            <option value="spell">听写拼词</option>
+          </select>
+        </div>
+        <div><label>题数</label>
+          <select id="asgCount">
+            <option>5</option><option selected>10</option><option>15</option><option>20</option>
+          </select>
+        </div>
+        <div><label>作业名称（可不填）</label><input id="asgTitle" placeholder="自动生成"></div>
+      </div>
+      <button class="btn" onclick="createAssign()">生成并布置</button>
+      <div class="tip">题目随机抽，每班每次都不一样；同一个学生重复交卷会被挡住。</div>
+      <div class="err" id="asgErr"></div>
+      <div id="asgOk" style="display:none;margin-top:14px;background:var(--green-xl);border-radius:12px;padding:14px;font-size:14px"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="pScore">
+    <div class="card">
+      <h3>我布置过的作业</h3>
+      <div id="asgList"><div class="empty">还没有布置过作业</div></div>
+    </div>
+    <div class="card" id="scoreCard" style="display:none">
+      <h3 id="scoreTitle">成绩</h3>
+      <div class="stat" id="scoreStat"></div>
+      <table id="scoreTable"></table>
+    </div>
+  </div>
+</div>
+
+<script>
+const API = '';
+let T = { token: null, name: '', mode: 'login', classes: [] };
+let VOLS = [];
+
+function $(id) { return document.getElementById(id); }
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+async function api(path, opt) {
+  opt = opt || {};
+  const h = { 'Content-Type': 'application/json' };
+  if (T.token) h['Authorization'] = 'Bearer ' + T.token;
+  const r = await fetch(API + path, { method: opt.method || 'GET', headers: h, body: opt.body ? JSON.stringify(opt.body) : undefined });
+  let j;
+  try { j = await r.json(); } catch (e) { throw new Error('服务器返回异常'); }
+  if (!j.ok) throw new Error(j.error || '请求失败');
+  return j.data;
+}
+function showErr(el, msg) { el.textContent = msg; el.classList.add('on'); setTimeout(function () { el.classList.remove('on'); }, 5000); }
+function tab(pid, btn) {
+  document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('on'); });
+  $(pid).classList.add('on');
+  document.querySelectorAll('.tabs button').forEach(function (b) { b.classList.remove('on'); });
+  btn.classList.add('on');
+  if (pid === 'pAssign') refreshAssignForm();
+  if (pid === 'pScore') loadAssignments();
+}
+
+function switchAuth(m) {
+  T.mode = m;
+  $('tabLogin').classList.toggle('on', m === 'login');
+  $('tabReg').classList.toggle('on', m === 'reg');
+  $('authTitle').textContent = m === 'login' ? '老师登录' : '注册老师账号';
+  $('nameRow').hidden = m !== 'reg';
+  $('btnAuth').textContent = m === 'login' ? '登录' : '注册并进入';
+}
+async function doAuth() {
+  const acc = $('acc').value.trim();
+  const pwd = $('pwd').value;
+  const err = $('authErr');
+  err.classList.remove('on');
+  if (!acc || !pwd) { showErr(err, '账号和密码都要填'); return; }
+  $('btnAuth').disabled = true;
+  try {
+    const path = T.mode === 'login' ? '/api/t/login' : '/api/t/register';
+    const body = T.mode === 'login'
+      ? { account: acc, password: pwd }
+      : { account: acc, password: pwd, name: $('tname').value.trim() || '老师' };
+    const d = await api(path, { method: 'POST', body: body });
+    T.token = d.token; T.name = d.name;
+    localStorage.setItem('sq_teacher', JSON.stringify({ token: d.token, name: d.name }));
+    enterMain();
+  } catch (e) {
+    showErr(err, e.message);
+  } finally {
+    $('btnAuth').disabled = false;
+  }
+}
+function logout() {
+  localStorage.removeItem('sq_teacher');
+  T.token = null; T.name = '';
+  $('viewMain').style.display = 'none';
+  $('viewLogin').style.display = '';
+  $('whoTag').style.display = 'none';
+  $('btnOut').style.display = 'none';
+}
+
+async function enterMain() {
+  $('viewLogin').style.display = 'none';
+  $('viewMain').style.display = '';
+  $('whoTag').style.display = ''; $('whoTag').textContent = T.name;
+  $('btnOut').style.display = '';
+  await loadClasses();
+}
+async function loadClasses() {
+  const box = $('clsList');
+  try {
+    const list = await api('/api/t/classes');
+    T.classes = list;
+    if (!list.length) { box.innerHTML = '<div class="empty">还没有班级，先在上面建一个</div>'; return; }
+    box.innerHTML = list.map(function (c) {
+      return '<div class="clsrow">' +
+        '<div class="big-code">' + esc(c.code) + '</div>' +
+        '<div class="meta"><div class="n">' + esc(c.name) + (c.grade ? ' · ' + esc(c.grade) : '') + '</div>' +
+        '<div class="m">' + c.students + ' 名学生已加入</div></div>' +
+        '<button class="copy" onclick="copyCode(\'' + esc(c.code) + '\')">复制班级码</button>' +
+        '</div>';
+    }).join('');
+  } catch (e) {
+    if (String(e.message).indexOf('登录') >= 0) { logout(); return; }
+    box.innerHTML = '<div class="empty">' + esc(e.message) + '</div>';
+  }
+}
+function copyCode(code) {
+  if (navigator.clipboard) navigator.clipboard.writeText(code);
+  alert('班级码已复制：' + code + '\n把这个码写在黑板上，学生打开作业页输入就能进班。');
+}
+async function createClass() {
+  const name = $('clsName').value.trim();
+  const err = $('clsErr');
+  err.classList.remove('on');
+  if (!name) { showErr(err, '先填班级名称'); return; }
+  try {
+    const d = await api('/api/t/class', { method: 'POST', body: { name: name, grade: $('clsGrade').value.trim() } });
+    $('clsName').value = ''; $('clsGrade').value = '';
+    await loadClasses();
+    alert('班建好了，班级码是 ' + d.code);
+  } catch (e) { showErr(err, e.message); }
+}
+
+async function refreshAssignForm() {
+  if (!T.classes.length) { try { T.classes = await api('/api/t/classes'); } catch (e) {} }
+  $('asgCls').innerHTML = T.classes.length
+    ? T.classes.map(function (c) { return '<option value="' + esc(c.code) + '">' + esc(c.name) + ' (' + esc(c.code) + ')</option>'; }).join('')
+    : '<option value="">先建一个班</option>';
+  if (!VOLS.length) {
+    try {
+      const h = await api('/api/health');
+      VOLS = (h.volumes || []).filter(function (v) { return v.words > 0; });
+    } catch (e) { VOLS = []; }
+  }
+  $('asgVol').innerHTML = VOLS.length
+    ? VOLS.map(function (v) { return '<option value="' + esc(v.id) + '">' + esc(v.id) + '（' + v.words + ' 词）</option>'; }).join('')
+    : '<option value="">没有可用册次</option>';
+}
+async function createAssign() {
+  const err = $('asgErr'); err.classList.remove('on');
+  const classCode = $('asgCls').value;
+  if (!classCode) { showErr(err, '还没有班级，先去建班'); return; }
+  const body = {
+    classCode: classCode,
+    vol: $('asgVol').value,
+    type: $('asgType').value,
+    count: Number($('asgCount').value),
+    title: $('asgTitle').value.trim()
+  };
+  try {
+    const d = await api('/api/t/assign', { method: 'POST', body: body });
+    $('asgOk').style.display = '';
+    $('asgOk').innerHTML = '已布置：<b>' + esc(d.title) + '</b>，共 ' + d.count + ' 题。<br>学生打开作业页就能看到。';
+    $('asgTitle').value = '';
+  } catch (e) { showErr(err, e.message); }
+}
+
+async function loadAssignments() {
+  const box = $('asgList');
+  try {
+    const list = await api('/api/t/assignments');
+    if (!list.length) { box.innerHTML = '<div class="empty">还没有布置过作业</div>'; return; }
+    box.innerHTML = list.map(function (a) {
+      const icon = a.type === 'listen' ? '🔊' : (a.type === 'spell' ? '⌨️' : '📖');
+      return '<div class="arow">' +
+        '<div class="ico">' + icon + '</div>' +
+        '<div class="info"><div class="t">' + esc(a.title) + '</div>' +
+        '<div class="m">' + esc(a.typeName) + ' · ' + a.count + ' 题 · ' + esc(a.className) + ' · ' + String(a.createdAt || '').slice(0, 10) + '</div></div>' +
+        '<div class="prog">' + a.submitted + '/' + a.students + '</div>' +
+        '<button class="go" onclick="viewStats(' + a.assignmentId + ')">看成绩</button>' +
+        '</div>';
+    }).join('');
+  } catch (e) {
+    if (String(e.message).indexOf('登录') >= 0) { logout(); return; }
+    box.innerHTML = '<div class="empty">' + esc(e.message) + '</div>';
+  }
+}
+async function viewStats(id) {
+  try {
+    const d = await api('/api/t/stats?assignmentId=' + id);
+    $('scoreCard').style.display = '';
+    $('scoreTitle').textContent = d.title + ' · ' + d.className;
+    $('scoreStat').innerHTML =
+      '<div class="b"><div class="v">' + d.submitted + '/' + d.students + '</div><div class="k">已交卷</div></div>' +
+      '<div class="b"><div class="v">' + d.avg + '</div><div class="k">平均分</div></div>' +
+      '<div class="b"><div class="v">' + d.max + '</div><div class="k">最高分</div></div>' +
+      '<div class="b"><div class="v">' + d.min + '</div><div class="k">最低分</div></div>';
+    let html = '<tr><th>姓名</th><th>得分</th><th>用时</th><th>交卷时间</th></tr>';
+    d.rows.forEach(function (r) {
+      const cls = r.score === null ? '' : (r.score / r.total >= 0.8 ? 'good' : (r.score / r.total < 0.6 ? 'bad' : ''));
+      const sc = r.score === null ? '<span class="none">未交</span>' : r.score + '/' + r.total;
+      const dur = r.durationMs ? Math.round(r.durationMs / 1000) + ' 秒' : '—';
+      const tm = r.submittedAt ? new Date(r.submittedAt).toLocaleString('zh-CN', { hour12: false }) : '—';
+      html += '<tr><td class="n">' + esc(r.name) + '</td><td class="s ' + cls + '">' + sc + '</td><td>' + dur + '</td><td style="font-size:12.5px;color:var(--ink-3)">' + tm + '</td></tr>';
+    });
+    $('scoreTable').innerHTML = html;
+    $('scoreCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  } catch (e) { alert(e.message); }
+}
+
+(function boot() {
+  const saved = localStorage.getItem('sq_teacher');
+  if (saved) {
+    try {
+      const d = JSON.parse(saved);
+      T.token = d.token; T.name = d.name;
+      enterMain();
+      return;
+    } catch (e) {}
+  }
+  $('viewLogin').style.display = '';
+  $('acc').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('pwd').focus(); });
+  $('pwd').addEventListener('keydown', function (e) { if (e.key === 'Enter') doAuth(); });
+})();
+</script>
+</body>
+</html>

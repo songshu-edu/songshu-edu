@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "0.2",
+  "generatedAt": "2026-12-13",
+  "volumeId": "volume:pep:4b",
+  "statusNote": "词条已按课本附录 Appendix 2《Words in each unit》（书页 80-82，PDF 85-87）逐词核定；单元标题与页边界取自目录页（PDF 5）。本册另有附录 Numbers 数词表与 Appendix 5 Pronunciation，未计入单元词。",
+  "source": [
+    {"name": "课本附录 Appendix 2 Words in each unit（书页 80-82）", "strength": "authoritative", "purpose": "词条、音标、中文释义、课本页码、二级词标记"},
+    {"name": "课本目录 Contents（PDF 5）", "strength": "authoritative", "purpose": "单元标题与起页"}
+  ],
+  "pageOffset": {"note": "PDF 页码 = 书页页码 + 5。全书 98 页。", "bookToPdf": 5},
+  "verifiedAll": true,
+  "counts": {"total": 111, "u1": 23, "u2": 22, "u3": 14, "u4": 21, "u5": 13, "u6": 18},
+  "appendix": {
+    "songs": "书页 78-79",
+    "words": "书页 80-82",
+    "vocabulary": "书页 83 起",
+    "usefulExpressions": "书页 86 起",
+    "pronunciation": "书页 88 起"
+  },
+  "units": [
+    {
+      "unitId": "unit:pep:4b:01", "index": 1, "titleEn": "Class rules", "titleEnSource": "contents",
+      "pageStart": 2, "pageEnd": 13,
+      "words": [
+        {"id": "word:pep:4b:u1:sorry", "lemma": "sorry", "phonetic": "/ˈsɒri/", "meaning": "对不起", "page": 4, "star": true},
+        {"id": "word:pep:4b:u1:hurry-up", "lemma": "hurry up", "phonetic": "/ˈhʌri ʌp/", "meaning": "快点；赶快", "page": 4, "star": false},
+        {"id": "word:pep:4b:u1:late", "lemma": "late", "phonetic": "/leɪt/", "meaning": "迟到；迟发生", "page": 4, "star": true},
+        {"id": "word:pep:4b:u1:class", "lemma": "class", "phonetic": "/klɑːs/", "meaning": "课；课程；班；班级", "page": 4, "star": true},
+        {"id": "word:pep:4b:u1:ready", "lemma": "ready", "phonetic": "/ˈredi/", "meaning": "准备好", "page": 4, "star": false},
+        {"id": "word:pep:4b:u1:rule", "lemma": "rule", "phonetic": "/ruːl/", "meaning": "规则；规章", "page": 5, "star": false},
+        {"id": "word:pep:4b:u1:classroom", "lemma": "classroom", "phonetic": "/ˈklɑːsruːm/", "meaning": "教室", "page": 5, "star": true},
+        {"id": "word:pep:4b:u1:turn-off", "lemma": "turn off", "phonetic": "/tɜːn ɒf/", "meaning": "关掉", "page": 5, "star": false},
+        {"id": "word:pep:4b:u1:light", "lemma": "light", "phonetic": "/laɪt/", "meaning": "灯；光", "page": 5, "star": true},
+        {"id": "word:pep:4b:u1:blackboard", "lemma": "blackboard", "phonetic": "/ˈblækbɔːd/", "meaning": "黑板", "page": 7, "star": true},
+        {"id": "word:pep:4b:u1:desk", "lemma": "desk", "phonetic": "/desk/", "meaning": "书桌；办公桌", "page": 7, "star": true},
+        {"id": "word:pep:4b:u1:chair", "lemma": "chair", "phonetic": "/tʃeə(r)/", "meaning": "椅子", "page": 7, "star": true},
+        {"id": "word:pep:4b:u1:tidy", "lemma": "tidy", "phonetic": "/ˈtaɪdi/", "meaning": "整洁的；整齐的；使整洁；整理", "page": 7, "star": false},
+        {"id": "word:pep:4b:u1:music", "lemma": "music", "phonetic": "/ˈmjuːzɪk/", "meaning": "音乐", "page": 8, "star": true},
+        {"id": "word:pep:4b:u1:door", "lemma": "door", "phonetic": "/dɔː(r)/", "meaning": "门", "page": 8, "star": true},
+        {"id": "word:pep:4b:u1:window", "lemma": "window", "phonetic": "/ˈwɪndəʊ/", "meaning": "窗", "page": 8, "star": true},
+        {"id": "word:pep:4b:u1:fan", "lemma": "fan", "phonetic": "/fæn/", "meaning": "风扇", "page": 8, "star": true},
+        {"id": "word:pep:4b:u1:when", "lemma": "when", "phonetic": "/wen/", "meaning": "当……时；什么时候", "page": 9, "star": true},
+        {"id": "word:pep:4b:u1:understand", "lemma": "understand", "phonetic": "/ˌʌndəˈstænd/", "meaning": "懂；理解", "page": 9, "star": false},
+        {"id": "word:pep:4b:u1:wall", "lemma": "wall", "phonetic": "/wɔːl/", "meaning": "墙；壁", "page": 9, "star": true},
+        {"id": "word:pep:4b:u1:newspaper", "lemma": "newspaper", "phonetic": "/ˈnjuːzpeɪpə(r)/", "meaning": "报纸", "page": 9, "star": false},
+        {"id": "word:pep:4b:u1:hand-out", "lemma": "hand out", "phonetic": "/hænd aʊt/", "meaning": "分发", "page": 9, "star": false},
+        {"id": "word:pep:4b:u1:workbook", "lemma": "workbook", "phonetic": "/ˈwɜːkbʊk/", "meaning": "练习册；作业本", "page": 9, "star": false}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4b:02", "index": 2, "titleEn": "Family rules", "titleEnSource": "contents",
+      "pageStart": 14, "pageEnd": 25,
+      "words": [
+        {"id": "word:pep:4b:u2:watch", "lemma": "watch", "phonetic": "/wɒtʃ/", "meaning": "看", "page": 16, "star": true},
+        {"id": "word:pep:4b:u2:tv", "lemma": "TV", "phonetic": "/ˌtiː ˈviː/", "meaning": "电视", "page": 16, "star": true},
+        {"id": "word:pep:4b:u2:homework", "lemma": "homework", "phonetic": "/ˈhəʊmwɜːk/", "meaning": "家庭作业", "page": 16, "star": true},
+        {"id": "word:pep:4b:u2:first", "lemma": "first", "phonetic": "/fɜːst/", "meaning": "首先；首次；第一", "page": 16, "star": true},
+        {"id": "word:pep:4b:u2:wet", "lemma": "wet", "phonetic": "/wet/", "meaning": "湿的；未干的", "page": 16, "star": false},
+        {"id": "word:pep:4b:u2:run", "lemma": "run", "phonetic": "/rʌn/", "meaning": "跑；奔跑", "page": 16, "star": true},
+        {"id": "word:pep:4b:u2:living-room", "lemma": "living room", "phonetic": "/ˈlɪvɪŋ ruːm/", "meaning": "客厅；起居室", "page": 16, "star": false},
+        {"id": "word:pep:4b:u2:safe", "lemma": "safe", "phonetic": "/seɪf/", "meaning": "安全的", "page": 16, "star": true},
+        {"id": "word:pep:4b:u2:word", "lemma": "word", "phonetic": "/wɜːd/", "meaning": "言语；单词；字", "page": 17, "star": true},
+        {"id": "word:pep:4b:u2:wash", "lemma": "wash", "phonetic": "/wɒʃ/", "meaning": "洗", "page": 17, "star": true},
+        {"id": "word:pep:4b:u2:helpful", "lemma": "helpful", "phonetic": "/ˈhelpfl/", "meaning": "有帮助的；有用的", "page": 17, "star": true},
+        {"id": "word:pep:4b:u2:loud", "lemma": "loud", "phonetic": "/laʊd/", "meaning": "说话太大声的；吵闹的", "page": 19, "star": false},
+        {"id": "word:pep:4b:u2:sleep", "lemma": "sleep", "phonetic": "/sliːp/", "meaning": "睡觉", "page": 19, "star": true},
+        {"id": "word:pep:4b:u2:bedroom", "lemma": "bedroom", "phonetic": "/ˈbedruːm/", "meaning": "卧室", "page": 19, "star": true},
+        {"id": "word:pep:4b:u2:kitchen", "lemma": "kitchen", "phonetic": "/ˈkɪtʃɪn/", "meaning": "厨房", "page": 19, "star": true},
+        {"id": "word:pep:4b:u2:study", "lemma": "study", "phonetic": "/ˈstʌdi/", "meaning": "书房", "page": 20, "star": true},
+        {"id": "word:pep:4b:u2:bathroom", "lemma": "bathroom", "phonetic": "/ˈbɑːθruːm/", "meaning": "浴室；洗手间", "page": 20, "star": true},
+        {"id": "word:pep:4b:u2:think", "lemma": "think", "phonetic": "/θɪŋk/", "meaning": "想；思考", "page": 21, "star": true},
+        {"id": "word:pep:4b:u2:work", "lemma": "work", "phonetic": "/wɜːk/", "meaning": "（花费时间和精力）做（某事）；工作", "page": 21, "star": true},
+        {"id": "word:pep:4b:u2:hard", "lemma": "hard", "phonetic": "/hɑːd/", "meaning": "努力地；费力地", "page": 21, "star": true},
+        {"id": "word:pep:4b:u2:follow", "lemma": "follow", "phonetic": "/ˈfɒləʊ/", "meaning": "遵循，听从（忠告、指示等）", "page": 21, "star": false},
+        {"id": "word:pep:4b:u2:feel", "lemma": "feel", "phonetic": "/fiːl/", "meaning": "觉得；感到", "page": 21, "star": true}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4b:03", "index": 3, "titleEn": "Time for school", "titleEnSource": "contents",
+      "pageStart": 26, "pageEnd": 37,
+      "words": [
+        {"id": "word:pep:4b:u3:over", "lemma": "over", "phonetic": "/ˈəʊvə(r)/", "meaning": "结束（的）", "page": 28, "star": true},
+        {"id": "word:pep:4b:u3:kid", "lemma": "kid", "phonetic": "/kɪd/", "meaning": "小孩", "page": 28, "star": true},
+        {"id": "word:pep:4b:u3:dinner", "lemma": "dinner", "phonetic": "/ˈdɪnə(r)/", "meaning": "（中午或晚上吃的）正餐", "page": 28, "star": true},
+        {"id": "word:pep:4b:u3:art", "lemma": "art", "phonetic": "/ɑːt/", "meaning": "美术；艺术", "page": 29, "star": true},
+        {"id": "word:pep:4b:u3:lunch", "lemma": "lunch", "phonetic": "/lʌntʃ/", "meaning": "午餐", "page": 29, "star": true},
+        {"id": "word:pep:4b:u3:maths", "lemma": "maths", "phonetic": "/mæθs/", "meaning": "数学", "page": 29, "star": true},
+        {"id": "word:pep:4b:u3:get-up", "lemma": "get up", "phonetic": null, "meaning": "起床", "page": 31, "star": false},
+        {"id": "word:pep:4b:u3:go-to-school", "lemma": "go to school", "phonetic": null, "meaning": "上学", "page": 31, "star": false},
+        {"id": "word:pep:4b:u3:go-home", "lemma": "go home", "phonetic": null, "meaning": "回家", "page": 32, "star": false},
+        {"id": "word:pep:4b:u3:go-to-bed", "lemma": "go to bed", "phonetic": null, "meaning": "上床睡觉", "page": 32, "star": false},
+        {"id": "word:pep:4b:u3:want", "lemma": "want", "phonetic": "/wɒnt/", "meaning": "想要", "page": 32, "star": true},
+        {"id": "word:pep:4b:u3:clock", "lemma": "clock", "phonetic": "/klɒk/", "meaning": "时钟", "page": 33, "star": true},
+        {"id": "word:pep:4b:u3:just", "lemma": "just", "phonetic": "/dʒʌst/", "meaning": "只是；仅仅；正要", "page": 33, "star": false},
+        {"id": "word:pep:4b:u3:minute", "lemma": "minute", "phonetic": "/ˈmɪnɪt/", "meaning": "分钟", "page": 33, "star": true}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4b:04", "index": 4, "titleEn": "Going shopping", "titleEnSource": "contents",
+      "pageStart": 38, "pageEnd": 49,
+      "words": [
+        {"id": "word:pep:4b:u4:trousers", "lemma": "trousers", "phonetic": "/ˈtraʊzəz/", "meaning": "裤子", "page": 40, "star": true},
+        {"id": "word:pep:4b:u4:pair", "lemma": "pair", "phonetic": "/peə(r)/", "meaning": "（由连在一起的相似两部分构成的）一条，一副", "page": 40, "star": true},
+        {"id": "word:pep:4b:u4:clothes", "lemma": "clothes", "phonetic": "/kləʊðz/", "meaning": "衣服；服装", "page": 40, "star": true},
+        {"id": "word:pep:4b:u4:those", "lemma": "those", "phonetic": "/ðəʊz/", "meaning": "（指较远的人或事物）那些", "page": 40, "star": true},
+        {"id": "word:pep:4b:u4:shorts", "lemma": "shorts", "phonetic": "/ʃɔːts/", "meaning": "短裤", "page": 40, "star": true},
+        {"id": "word:pep:4b:u4:jacket", "lemma": "jacket", "phonetic": "/ˈdʒækɪt/", "meaning": "夹克衫；短上衣", "page": 41, "star": false},
+        {"id": "word:pep:4b:u4:skirt", "lemma": "skirt", "phonetic": "/skɜːt/", "meaning": "裙子", "page": 41, "star": true},
+        {"id": "word:pep:4b:u4:dear", "lemma": "dear", "phonetic": "/dɪə(r)/", "meaning": "亲爱的", "page": 43, "star": true},
+        {"id": "word:pep:4b:u4:expensive", "lemma": "expensive", "phonetic": "/ɪkˈspensɪv/", "meaning": "昂贵的；价格高的", "page": 43, "star": true},
+        {"id": "word:pep:4b:u4:take", "lemma": "take", "phonetic": "/teɪk/", "meaning": "买下", "page": 43, "star": true},
+        {"id": "word:pep:4b:u4:cheap", "lemma": "cheap", "phonetic": "/tʃiːp/", "meaning": "便宜的", "page": 44, "star": false},
+        {"id": "word:pep:4b:u4:shoe", "lemma": "shoe", "phonetic": "/ʃuː/", "meaning": "鞋", "page": 44, "star": true},
+        {"id": "word:pep:4b:u4:beautiful", "lemma": "beautiful", "phonetic": "/ˈbjuːtɪfl/", "meaning": "美丽的", "page": 44, "star": true},
+        {"id": "word:pep:4b:u4:hat", "lemma": "hat", "phonetic": "/hæt/", "meaning": "帽子", "page": 44, "star": false},
+        {"id": "word:pep:4b:u4:sunglasses", "lemma": "sunglasses", "phonetic": "/ˈsʌŋɡlɑːsɪz/", "meaning": "太阳镜；墨镜", "page": 44, "star": false},
+        {"id": "word:pep:4b:u4:free", "lemma": "free", "phonetic": "/friː/", "meaning": "免费的", "page": 45, "star": true},
+        {"id": "word:pep:4b:u4:large", "lemma": "large", "phonetic": "/lɑːdʒ/", "meaning": "（服装、食物、日用品等）大型号的", "page": 45, "star": false},
+        {"id": "word:pep:4b:u4:size", "lemma": "size", "phonetic": "/saɪz/", "meaning": "尺码；号", "page": 45, "star": false},
+        {"id": "word:pep:4b:u4:list", "lemma": "list", "phonetic": "/lɪst/", "meaning": "清单；目录", "page": 45, "star": false},
+        {"id": "word:pep:4b:u4:try-on", "lemma": "try on", "phonetic": "/traɪ ɒn/", "meaning": "试穿", "page": 45, "star": false},
+        {"id": "word:pep:4b:u4:any", "lemma": "any", "phonetic": "/ˈeni/", "meaning": "任何的；任一的", "page": 45, "star": true}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4b:05", "index": 5, "titleEn": "Farms and us", "titleEnSource": "contents",
+      "pageStart": 50, "pageEnd": 61,
+      "words": [
+        {"id": "word:pep:4b:u5:cow", "lemma": "cow", "phonetic": "/kaʊ/", "meaning": "奶牛", "page": 52, "star": true},
+        {"id": "word:pep:4b:u5:horse", "lemma": "horse", "phonetic": "/hɔːs/", "meaning": "马", "page": 52, "star": true},
+        {"id": "word:pep:4b:u5:sheep", "lemma": "sheep", "phonetic": "/ʃiːp/", "meaning": "羊；绵羊", "page": 52, "star": true},
+        {"id": "word:pep:4b:u5:pig", "lemma": "pig", "phonetic": "/pɪɡ/", "meaning": "猪", "page": 52, "star": true},
+        {"id": "word:pep:4b:u5:chicken", "lemma": "chicken", "phonetic": "/ˈtʃɪkɪn/", "meaning": "鸡；鸡肉", "page": 52, "star": true},
+        {"id": "word:pep:4b:u5:tomato", "lemma": "tomato", "phonetic": "/təˈmɑːtəʊ/", "meaning": "西红柿", "page": 55, "star": true},
+        {"id": "word:pep:4b:u5:bee", "lemma": "bee", "phonetic": "/biː/", "meaning": "蜜蜂", "page": 55, "star": true},
+        {"id": "word:pep:4b:u5:mouse", "lemma": "mouse", "phonetic": "/maʊs/", "meaning": "老鼠（复数 mice /maɪs/）", "page": 56, "star": true},
+        {"id": "word:pep:4b:u5:carrot", "lemma": "carrot", "phonetic": "/ˈkærət/", "meaning": "胡萝卜", "page": 56, "star": true},
+        {"id": "word:pep:4b:u5:potato", "lemma": "potato", "phonetic": "/pəˈteɪtəʊ/", "meaning": "土豆", "page": 56, "star": true},
+        {"id": "word:pep:4b:u5:green-bean", "lemma": "green bean", "phonetic": "/ɡriːn biːn/", "meaning": "青刀豆；四季豆", "page": 57, "star": false},
+        {"id": "word:pep:4b:u5:can", "lemma": "can", "phonetic": "/kæn/", "meaning": "（盛食品或饮料的）金属罐", "page": 57, "star": true},
+        {"id": "word:pep:4b:u5:a-box-of", "lemma": "a box of", "phonetic": null, "meaning": "一盒，一箱（东西）", "page": 57, "star": false}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4b:06", "index": 6, "titleEn": "From farm to table", "titleEnSource": "contents",
+      "pageStart": 62, "pageEnd": 73,
+      "words": [
+        {"id": "word:pep:4b:u6:feed", "lemma": "feed", "phonetic": "/fiːd/", "meaning": "给（人或动物）食物；饲养", "page": 64, "star": false},
+        {"id": "word:pep:4b:u6:pass", "lemma": "pass", "phonetic": "/pɑːs/", "meaning": "给；递", "page": 64, "star": false},
+        {"id": "word:pep:4b:u6:pick", "lemma": "pick", "phonetic": "/pɪk/", "meaning": "采；摘", "page": 65, "star": false},
+        {"id": "word:pep:4b:u6:milk", "lemma": "milk", "phonetic": "/mɪlk/", "meaning": "挤奶", "page": 65, "star": true, "note": "本单元作动词；3b U4 的 milk（奶）为名词"},
+        {"id": "word:pep:4b:u6:knife", "lemma": "knife", "phonetic": "/naɪf/", "meaning": "刀", "page": 67, "star": false},
+        {"id": "word:pep:4b:u6:fork", "lemma": "fork", "phonetic": "/fɔːk/", "meaning": "餐叉", "page": 67, "star": false},
+        {"id": "word:pep:4b:u6:chopstick", "lemma": "chopstick", "phonetic": "/ˈtʃɒpstɪk/", "meaning": "（常用复数）筷子", "page": 67, "star": false},
+        {"id": "word:pep:4b:u6:waste", "lemma": "waste", "phonetic": "/weɪst/", "meaning": "浪费；废品", "page": 67, "star": false},
+        {"id": "word:pep:4b:u6:food", "lemma": "food", "phonetic": "/fuːd/", "meaning": "菜肴；食物", "page": 67, "star": true},
+        {"id": "word:pep:4b:u6:delicious", "lemma": "delicious", "phonetic": "/dɪˈlɪʃəs/", "meaning": "美味的；可口的", "page": 67, "star": false},
+        {"id": "word:pep:4b:u6:clear-the-table", "lemma": "clear the table", "phonetic": null, "meaning": "收拾餐桌", "page": 67, "star": false},
+        {"id": "word:pep:4b:u6:set-the-table", "lemma": "set the table", "phonetic": null, "meaning": "摆放餐具", "page": 68, "star": false},
+        {"id": "word:pep:4b:u6:bowl", "lemma": "bowl", "phonetic": "/bəʊl/", "meaning": "碗", "page": 68, "star": false},
+        {"id": "word:pep:4b:u6:spoon", "lemma": "spoon", "phonetic": "/spuːn/", "meaning": "勺；匙；调羹", "page": 68, "star": false},
+        {"id": "word:pep:4b:u6:supermarket", "lemma": "supermarket", "phonetic": "/ˈsuːpəmɑːkɪt/", "meaning": "超市", "page": 69, "star": false},
+        {"id": "word:pep:4b:u6:herself", "lemma": "herself", "phonetic": "/hɜːˈself/", "meaning": "（用作女性的反身代词）她自己，自己", "page": 69, "star": false},
+        {"id": "word:pep:4b:u6:week", "lemma": "week", "phonetic": "/wiːk/", "meaning": "周；星期", "page": 69, "star": true},
+        {"id": "word:pep:4b:u6:salad", "lemma": "salad", "phonetic": "/ˈsæləd/", "meaning": "蔬菜沙拉", "page": 69, "star": false}
+      ]
+    }
+  ]
+}

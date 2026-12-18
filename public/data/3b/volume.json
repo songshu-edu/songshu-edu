@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "0.3",
+  "generatedAt": "2026-12-13",
+  "volumeId": "volume:pep:3b",
+  "statusNote": "单元级结构版：单元标题与页范围来自课本目录页，已核；单元大问题（unitQuestion）标 pending，需逐页读单元首页后补。5b 为完整 verified 版，可作体例参照。",
+  "textbook": {
+    "id": "textbook:pep",
+    "stage": "primary",
+    "subject": "english",
+    "name": "人教版 英语（PEP）（三年级起点）",
+    "publisher": "人民教育出版社",
+    "editionYear": 2024,
+    "editionNote": "根据《义务教育英语课程标准（2022年版）》修订"
+  },
+  "volume": {
+    "id": "volume:pep:3b",
+    "textbookId": "textbook:pep",
+    "grade": 3,
+    "term": 2,
+    "title": "三年级下册",
+    "unitCount": 6,
+    "pdf": "content/books/_src/3b.pdf",
+    "pdfPages": 98,
+    "pageOffset": 5,
+    "pageOffsetNote": "PDF 页码 = 书页页码 + 5，七册一致（已逐册实测）"
+  },
+  "revision": {
+    "titleEn": "Going to a school fair",
+    "pageStart": 74,
+    "pageEnd": 77
+  },
+  "appendix": {
+    "songs": 78,
+    "words": 80,
+    "vocabulary": 83,
+    "usefulExpressions": 87,
+    "pronunciation": 89
+  },
+  "appendixNote": "Appendix 2 为 Words in each unit",
+  "volumeNotes": null,
+  "units": [
+    {
+      "id": "unit:pep:3b:01",
+      "index": 1,
+      "titleEn": "Meeting new people",
+      "titleCn": null,
+      "pageStart": 2,
+      "pageEnd": 13,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 2）核定，本轮未做，不猜测"
+      },
+      "wordCount": 23
+    },
+    {
+      "id": "unit:pep:3b:02",
+      "index": 2,
+      "titleEn": "Expressing yourself",
+      "titleCn": null,
+      "pageStart": 14,
+      "pageEnd": 25,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 14）核定，本轮未做，不猜测"
+      },
+      "wordCount": 24
+    },
+    {
+      "id": "unit:pep:3b:03",
+      "index": 3,
+      "titleEn": "Learning better",
+      "titleCn": null,
+      "pageStart": 26,
+      "pageEnd": 37,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 26）核定，本轮未做，不猜测"
+      },
+      "wordCount": 20
+    },
+    {
+      "id": "unit:pep:3b:04",
+      "index": 4,
+      "titleEn": "Healthy food",
+      "titleCn": null,
+      "pageStart": 38,
+      "pageEnd": 49,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 38）核定，本轮未做，不猜测"
+      },
+      "wordCount": 17
+    },
+    {
+      "id": "unit:pep:3b:05",
+      "index": 5,
+      "titleEn": "Old toys",
+      "titleCn": null,
+      "pageStart": 50,
+      "pageEnd": 61,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 50）核定，本轮未做，不猜测"
+      },
+      "wordCount": 17
+    },
+    {
+      "id": "unit:pep:3b:06",
+      "index": 6,
+      "titleEn": "Numbers in life",
+      "titleCn": null,
+      "pageStart": 62,
+      "pageEnd": 73,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 62）核定，本轮未做，不猜测"
+      },
+      "wordCount": 13
+    }
+  ]
+}

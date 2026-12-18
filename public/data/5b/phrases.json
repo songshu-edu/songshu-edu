@@ -1,0 +1,2628 @@
+{
+ "schemaVersion": "0.1",
+ "generatedAt": "2026-12-18T10:58:30+08:00",
+ "volumeId": "volume:pep:5b",
+ "source": {
+  "pdf": "D:\\A松鼠教育学习系统\\content\\books\\_src\\5b.pdf",
+  "textLayer": "absent(image-only; 全部条目由本地 RapidOCR 识别，verifyStatus=待核对)",
+  "ocrEngine": "rapidocr-onnxruntime",
+  "pages": [
+   89,
+   90
+  ],
+  "method": "附录 Useful expressions 双栏 OCR + 单元标题切分；未修改 words.json"
+ },
+ "counts": {
+  "total": 45,
+  "byUnit": {
+   "1": 7,
+   "2": 8,
+   "3": 6,
+   "4": 7,
+   "5": 8,
+   "6": 9
+  }
+ },
+ "phrases": [
+  {
+   "id": "phrase:pep:5b:u01:listen-carefully-you-muststay-in-thebus",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:01",
+   "unitIndex": 1,
+   "phraseEn": "Listen carefully: You must stay in the bus. Don't go outside.",
+   "phraseZh": "请认真听：你们必须待在（观光）巴士里。不要出去。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Listen",
+    "carefully",
+    "You",
+    "must",
+    "stay",
+    "in",
+    "the",
+    "bus",
+    "Don't",
+    "go",
+    "outside"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u01:yes-sir-canwetouch-theanimals",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:01",
+   "unitIndex": 1,
+   "phraseEn": "Yes, sir. Can we touch the animals?",
+   "phraseZh": "好的，先生。我们能摸动物吗？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes",
+    "sir",
+    "Can",
+    "we",
+    "touch",
+    "the",
+    "animals"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u01:no-donttouch-the-animals-you-mustkeepyourhandsinsidethebus",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:01",
+   "unitIndex": 1,
+   "phraseEn": "No. Don't touch the animals. You must keep your hands inside the bus.",
+   "phraseZh": "不可以。不要触碰动物。你们必须把手放在车内。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "No",
+    "Don't",
+    "touch",
+    "the",
+    "animals",
+    "You",
+    "must",
+    "keep",
+    "your",
+    "hands",
+    "inside",
+    "the",
+    "bus"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u01:whats-the-guard-doing",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:01",
+   "unitIndex": 1,
+   "phraseEn": "What's the guard doing?",
+   "phraseZh": "那位保安在干什么？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What's",
+    "the",
+    "guard",
+    "doing"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u01:hestellingpeoplewhattodo",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:01",
+   "unitIndex": 1,
+   "phraseEn": "He's telling people what to do.",
+   "phraseZh": "他在告诉人们（该）做什么。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "He's",
+    "telling",
+    "people",
+    "what",
+    "to",
+    "do"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u01:ishecomingoverhere",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:01",
+   "unitIndex": 1,
+   "phraseEn": "Is he coming over here?",
+   "phraseZh": "他是朝这边走来了吗？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Is",
+    "he",
+    "coming",
+    "over",
+    "here"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u01:yes-he-is",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:01",
+   "unitIndex": 1,
+   "phraseEn": "Yes, he is.",
+   "phraseZh": "是的，他是。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes",
+    "he",
+    "is"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:is-there-a-bookshop-nearhere",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "Is there a bookshop near here?",
+   "phraseZh": "附近有书店吗？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Is",
+    "there",
+    "a",
+    "bookshop",
+    "near",
+    "here"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:yes-thereis-walkalongthis-street-turnrightatthepolice-station",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "Yes, there is. Walk along this street. Turn right at the police station. The bookshop is on your right.",
+   "phraseZh": "是的，（附近）有。沿着这条街走。在警察局右转。书店在你的右侧。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes",
+    "there",
+    "is",
+    "Walk",
+    "along",
+    "this",
+    "street",
+    "Turn",
+    "right",
+    "at",
+    "the",
+    "police",
+    "station",
+    "The",
+    "bookshop",
+    "is",
+    "on",
+    "your",
+    "right"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:istherealsoalibrarynearhere",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "Is there also a library near here?",
+   "phraseZh": "附近也有图书馆吗？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Is",
+    "there",
+    "also",
+    "a",
+    "library",
+    "near",
+    "here"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:no-there-isnt",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "No, there isn't.",
+   "phraseZh": "不，（附近）没有。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "No",
+    "there",
+    "isn't"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:whatdoessheteach",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "What does she teach?",
+   "phraseZh": "她教什么？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "does",
+    "she",
+    "teach"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:sheteachesmaths",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "She teaches maths.",
+   "phraseZh": "她教数学。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "She",
+    "teaches",
+    "maths"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:whos-mr-zhang-whatdoeshedo",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "Who's Mr Zhang? What does he do?",
+   "phraseZh": "张先生是谁？他做什么工作？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Who's",
+    "Mr",
+    "Zhang",
+    "What",
+    "does",
+    "he",
+    "do"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u02:hesastreetcleaner",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:02",
+   "unitIndex": 2,
+   "phraseEn": "He's a street cleaner.",
+   "phraseZh": "他是街道清洁工。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "He's",
+    "a",
+    "street",
+    "cleaner"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u03:whichseasondoyou-likethe-best-children",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:03",
+   "unitIndex": 3,
+   "phraseEn": "Which season do you like the best, children?",
+   "phraseZh": "孩子们，你们最喜欢哪个季节？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Which",
+    "season",
+    "do",
+    "you",
+    "like",
+    "the",
+    "best",
+    "children"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u03:i-likespring-thebest-theweather-is-nice",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:03",
+   "unitIndex": 3,
+   "phraseEn": "I like spring the best. The weather is nice. I often fly a kite with my father in the park.",
+   "phraseZh": "我最喜欢春天。（春天）天气好。我经常和爸爸在公园里放风筝。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "like",
+    "spring",
+    "the",
+    "best",
+    "The",
+    "weather",
+    "is",
+    "nice",
+    "I",
+    "often",
+    "fly",
+    "a",
+    "kite",
+    "with",
+    "my",
+    "father",
+    "in",
+    "the",
+    "park"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u03:class-whatsthebesttimeofyear",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:03",
+   "unitIndex": 3,
+   "phraseEn": "Class, what's the best time of year?",
+   "phraseZh": "同学们，一年中最好的时节是什么时候？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Class",
+    "what's",
+    "the",
+    "best",
+    "time",
+    "of",
+    "year"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u03:i-thinkitsautumn",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:03",
+   "unitIndex": 3,
+   "phraseEn": "I think it's autumn.",
+   "phraseZh": "我认为是秋天。",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "think",
+    "it's",
+    "autumn"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u03:whens-dongzhi",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:03",
+   "unitIndex": 3,
+   "phraseEn": "When's Dongzhi?",
+   "phraseZh": "冬至在什么时候？",
+   "phonetic": null,
+   "sourcePage": 89,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "When's",
+    "Dongzhi"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 89,
+    "printedPage": 89,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p89（印刷 89）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u03:itsinwinter-wecelebrate-dongzhiinlate-december",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:03",
+   "unitIndex": 3,
+   "phraseEn": "It's in winter. We celebrate Dongzhi in late December.",
+   "phraseZh": "它在冬天。我们在十二月底过冬至。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "in",
+    "winter",
+    "We",
+    "celebrate",
+    "Dongzhi",
+    "in",
+    "late",
+    "December"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u04:whatsyourhometownfamousfor",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:04",
+   "unitIndex": 4,
+   "phraseEn": "What's your hometown famous for?",
+   "phraseZh": "你的家乡因什么而著名？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What's",
+    "your",
+    "hometown",
+    "famous",
+    "for"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u04:itsthehomeof-confucius",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:04",
+   "unitIndex": 4,
+   "phraseEn": "It's the home of Confucius.",
+   "phraseZh": "它是孔子的故乡。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "the",
+    "home",
+    "of",
+    "Confucius"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u04:whataresomeotherfamous-placesin-china",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:04",
+   "unitIndex": 4,
+   "phraseEn": "What are some other famous places in China?",
+   "phraseZh": "中国还有哪些著名的地方？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "are",
+    "some",
+    "other",
+    "famous",
+    "places",
+    "in",
+    "China"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u04:china-has-many-famous-places",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:04",
+   "unitIndex": 4,
+   "phraseEn": "China has many famous places.",
+   "phraseZh": "中国有许多有名的地方。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "China",
+    "has",
+    "many",
+    "famous",
+    "places"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "derivedFrom": "phrase:pep:5b:u04:china-hasmanyfamousplaces-sichuanisfamousforitspandas",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u04:sichuan-is-famous-for-its-pandas",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:04",
+   "unitIndex": 4,
+   "phraseEn": "Sichuan is famous for its pandas.",
+   "phraseZh": "四川因大熊猫而著名。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Sichuan",
+    "is",
+    "famous",
+    "for",
+    "its",
+    "pandas"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "derivedFrom": "phrase:pep:5b:u04:china-hasmanyfamousplaces-sichuanisfamousforitspandas",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u04:whatmakes-australiaspecial",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:04",
+   "unitIndex": 4,
+   "phraseEn": "What makes Australia special?",
+   "phraseZh": "什么让澳大利亚与众不同？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "makes",
+    "Australia",
+    "special"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u04:thegoodweatherandbeautiful-beaches",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:04",
+   "unitIndex": 4,
+   "phraseEn": "The good weather and beautiful beaches.",
+   "phraseZh": "好天气和美丽的海滩。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "The",
+    "good",
+    "weather",
+    "and",
+    "beautiful",
+    "beaches"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:howdoyou-come-toschool",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "How do you come to school?",
+   "phraseZh": "你怎么来上学？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "How",
+    "do",
+    "you",
+    "come",
+    "to",
+    "school"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:ioften-come-bybus",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "I often come by bus.",
+   "phraseZh": "我经常坐公交车来（上学）。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "often",
+    "come",
+    "by",
+    "bus"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:where-areyou-going",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "Where are you going?",
+   "phraseZh": "你要去哪里？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Where",
+    "are",
+    "you",
+    "going"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:imgoing-tomy-dance-class",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "I'm going to my dance class.",
+   "phraseZh": "我要去上舞蹈课。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I'm",
+    "going",
+    "to",
+    "my",
+    "dance",
+    "class"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:areyougoingbybus",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "Are you going by bus?",
+   "phraseZh": "你要乘公交车去吗？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Are",
+    "you",
+    "going",
+    "by",
+    "bus"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:yes",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "Yes.",
+   "phraseZh": "是的。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:what-areyou-going-to-do",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "What are you going to do?",
+   "phraseZh": "你打算做什么？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "are",
+    "you",
+    "going",
+    "to",
+    "do"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u05:im-going-to-visit-my-grandparents",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:05",
+   "unitIndex": 5,
+   "phraseEn": "I'm going to visit my grandparents.",
+   "phraseZh": "我打算去看望我的爷爷奶奶。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I'm",
+    "going",
+    "to",
+    "visit",
+    "my",
+    "grandparents"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:whereareyougoingin-the-summerholidays-zhang-peng",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "Where are you going in the summer holidays, Zhang Peng?",
+   "phraseZh": "张鹏，你暑假打算去哪里？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Where",
+    "are",
+    "you",
+    "going",
+    "in",
+    "the",
+    "summer",
+    "holidays",
+    "Zhang",
+    "Peng"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:imgoing-to-dalianwithmy-family",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "I'm going to Dalian with my family.",
+   "phraseZh": "我将和家人去大连。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I'm",
+    "going",
+    "to",
+    "Dalian",
+    "with",
+    "my",
+    "family"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:whenareyougoing-to-dalian",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "When are you going to Dalian?",
+   "phraseZh": "你打算什么时候去大连？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "When",
+    "are",
+    "you",
+    "going",
+    "to",
+    "Dalian"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:in-july",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "In July.",
+   "phraseZh": "在七月。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "In",
+    "July"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:howcanwemakeagoodtravel-plan",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "How can we make a good travel plan?",
+   "phraseZh": "我们如何制订一个好的旅游计划？",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "How",
+    "can",
+    "we",
+    "make",
+    "a",
+    "good",
+    "travel",
+    "plan"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:well-first-weneedtochoose-where-to-go",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "Well, first, we need to choose where to go.",
+   "phraseZh": "噢，首先，我们需要选择去哪里。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Well",
+    "first",
+    "we",
+    "need",
+    "to",
+    "choose",
+    "where",
+    "to",
+    "go"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:thenweneed-tochoosehow-to-get-there",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "Then we need to choose how to get there.",
+   "phraseZh": "然后我们需要选择如何到那里。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Then",
+    "we",
+    "need",
+    "to",
+    "choose",
+    "how",
+    "to",
+    "get",
+    "there"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:next-weshouldlookforhotels",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "Next, we should look for hotels.",
+   "phraseZh": "下一步，我们要找宾馆。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Next",
+    "we",
+    "should",
+    "look",
+    "for",
+    "hotels"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:5b:u06:finally-weshouldfindoutabout-theweather",
+   "volumeId": "volume:pep:5b",
+   "unitId": "unit:pep:5b:06",
+   "unitIndex": 6,
+   "phraseEn": "Finally, we should find out about the weather.",
+   "phraseZh": "最后，我们要查一查天气。",
+   "phonetic": null,
+   "sourcePage": 90,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Finally",
+    "we",
+    "should",
+    "find",
+    "out",
+    "about",
+    "the",
+    "weather"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/5b.pdf",
+    "pdfPage": 90,
+    "printedPage": 90,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/5b.pdf p90（印刷 90）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  }
+ ],
+ "extractionMeta": {
+  "source": "ocr_auto",
+  "status": "pending_review",
+  "verifyStatusMapping": "status=pending_review 为本轮新增审核状态字段；verifyStatus=待核对 与 3a/3b 口径保持一致，二者双写。人工核对后应同时更新。",
+  "extractedAt": "2026-12-18T11:05:53+08:00",
+  "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+  "scriptSha256": "c067ea58965e2f88f3bc3389f56b45b2ce6e4de36aacac52cd5553406df6e5e7",
+  "pageBasis": {
+   "pdf": "content/books/_src/5b.pdf",
+   "pdfPages": [
+    89,
+    90
+   ],
+   "printedPages": [
+    89,
+    90
+   ],
+   "printedPageOffset": 0,
+   "printedPageOffsetSource": "audit_raw.json 页脚 OCR printedPageGuess",
+   "printedPageVisuallyVerified": true,
+   "appendix": "Appendix 4 Useful expressions（常用表达法）",
+   "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+   "ocrDpi": 220,
+   "textLayer": "absent(image-only)",
+   "method": "extract_phrases.py extract --volume 5b --auto（audit_raw.json 定位附录，编号变化处停止）"
+  },
+  "reviewGate": "用户肉眼认可本册前不得放行音频合成；4a-6a 全部认可后才允许 621 个短语音频合成。本轮不合成音频。",
+  "note": "重跑 extract_phrases.py 会按 id 覆盖记录并清除本后处理标记，需重新执行本标注脚本。"
+ },
+ "qcMeta": {
+  "phase": "phase1-auto-qc",
+  "qcAt": "2026-12-18T11:30:45+08:00",
+  "qcEngine": "rapidocr-onnxruntime(local CPU, tools/_pylibs)",
+  "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+  "textbookFirst": "以教材 PDF 附录原文为唯一准绳；OCR 仅作本地交叉验证，不臆造。",
+  "originalCount": 44,
+  "originalByUnit": {
+   "1": 7,
+   "2": 8,
+   "3": 6,
+   "4": 6,
+   "5": 8,
+   "6": 9
+  },
+  "finalCount": 45,
+  "correctedCount": 37,
+  "enCorrected": 36,
+  "unitRemapped": 0,
+  "zhFilled": 0,
+  "splitCount": 1,
+  "phase1RunCorrected": 0,
+  "lowConfidenceCount": 0,
+  "mediumConfidenceCount": 0,
+  "exceptionListPath": "_analysis/短语库/自动质检异常清单-v0.1.md",
+  "correctionLogNote": "phraseEn 计数含 4a 2 条 2026-12-18 上午用户批准的历史人工订正；其余为阶段一自动质检订正。",
+  "audioGate": "文字自动质检完成且无 low 未决项后，由 organizer 统一写 _production_state.json；本轮不合成音频。"
+ },
+ "correctionLog": [
+  {
+   "id": "phrase:pep:5b:u01:listen-carefully-you-muststay-in-thebus",
+   "field": "phraseEn",
+   "before": "Listen carefully:You muststay in thebus.Don'tgooutside.",
+   "after": "Listen carefully: You must stay in the bus. Don't go outside.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89 印刷89；系统性粘连/冒号后缺空格"
+  },
+  {
+   "id": "phrase:pep:5b:u01:yes-sir-canwetouch-theanimals",
+   "field": "phraseEn",
+   "before": "Yes,sir.Canwetouch theanimals？",
+   "after": "Yes, sir. Can we touch the animals?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连+全角问号"
+  },
+  {
+   "id": "phrase:pep:5b:u01:no-donttouch-the-animals-you-mustkeepyourhandsinsidethebus",
+   "field": "phraseEn",
+   "before": "No.Don'ttouch the animals.You mustkeepyourhandsinsidethebus.",
+   "after": "No. Don't touch the animals. You must keep your hands inside the bus.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；多处粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u01:hestellingpeoplewhattodo",
+   "field": "phraseEn",
+   "before": "He'stellingpeoplewhattodo.",
+   "after": "He's telling people what to do.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u01:ishecomingoverhere",
+   "field": "phraseEn",
+   "before": "Ishecomingoverhere?",
+   "after": "Is he coming over here?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u02:is-there-a-bookshop-nearhere",
+   "field": "phraseEn",
+   "before": "Is there a bookshop nearhere?",
+   "after": "Is there a bookshop near here?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；nearhere 粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u02:yes-thereis-walkalongthis-street-turnrightatthepolice-station",
+   "field": "phraseEn",
+   "before": "Yes,thereis.Walkalongthis street.Turnrightatthepolice station.Thebookshopisonyour right.",
+   "after": "Yes, there is. Walk along this street. Turn right at the police station. The bookshop is on your right.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；多处粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u02:istherealsoalibrarynearhere",
+   "field": "phraseEn",
+   "before": "Istherealsoalibrarynearhere?",
+   "after": "Is there also a library near here?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u02:whatdoessheteach",
+   "field": "phraseEn",
+   "before": "Whatdoessheteach?",
+   "after": "What does she teach?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u02:sheteachesmaths",
+   "field": "phraseEn",
+   "before": "Sheteachesmaths.",
+   "after": "She teaches maths.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u02:whos-mr-zhang-whatdoeshedo",
+   "field": "phraseEn",
+   "before": "Who's Mr Zhang?Whatdoeshedo?",
+   "after": "Who's Mr Zhang? What does he do?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；句点后缺空格"
+  },
+  {
+   "id": "phrase:pep:5b:u02:hesastreetcleaner",
+   "field": "phraseEn",
+   "before": "He'sastreetcleaner.",
+   "after": "He's a street cleaner.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u03:whichseasondoyou-likethe-best-children",
+   "field": "phraseEn",
+   "before": "Whichseasondoyou Likethe best,children?",
+   "after": "Which season do you like the best, children?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连+Likethe 误大写"
+  },
+  {
+   "id": "phrase:pep:5b:u03:i-likespring-thebest-theweather-is-nice",
+   "field": "phraseEn",
+   "before": "I likespring thebest.Theweather is nice. I often fly akitewith my father in the park.",
+   "after": "I like spring the best. The weather is nice. I often fly a kite with my father in the park.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；多处粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u03:class-whatsthebesttimeofyear",
+   "field": "phraseEn",
+   "before": "Class,what'sthebesttimeofyear?",
+   "after": "Class, what's the best time of year?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u03:i-thinkitsautumn",
+   "field": "phraseEn",
+   "before": "I thinkit'sautumn.",
+   "after": "I think it's autumn.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u03:itsinwinter-wecelebrate-dongzhiinlate-december",
+   "field": "phraseEn",
+   "before": "It'sinwinter.Wecelebrate Dongzhiinlate December.",
+   "after": "It's in winter. We celebrate Dongzhi in late December.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p89；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u04:whatsyourhometownfamousfor",
+   "field": "phraseEn",
+   "before": "What'syourhometownfamousfor?",
+   "after": "What's your hometown famous for?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90 印刷90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u04:itsthehomeof-confucius",
+   "field": "phraseEn",
+   "before": "It'sthehomeof Confucius.",
+   "after": "It's the home of Confucius.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连（220dpi 探针未匹配，300dpi 交叉）"
+  },
+  {
+   "id": "phrase:pep:5b:u04:whataresomeotherfamous-placesin-china",
+   "field": "phraseEn",
+   "before": "Whataresomeotherfamous placesin China?",
+   "after": "What are some other famous places in China?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u04:china-hasmanyfamousplaces-sichuanisfamousforitspandas",
+   "field": "split",
+   "before": {
+    "phraseEn": "China hasmanyfamousplaces. Sichuanisfamousforitspandas.",
+    "phraseZh": "中国有许多有名的地方。四川因大熊猫而著名。"
+   },
+   "after": {
+    "newIds": [
+     "phrase:pep:5b:u04:china-has-many-famous-places",
+     "phrase:pep:5b:u04:sichuan-is-famous-for-its-pandas"
+    ]
+   },
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90 印刷90 左栏 U4 课本两条独立表达；300dpi 重 OCR 交叉",
+   "oldId": "phrase:pep:5b:u04:china-hasmanyfamousplaces-sichuanisfamousforitspandas",
+   "newIds": [
+    "phrase:pep:5b:u04:china-has-many-famous-places",
+    "phrase:pep:5b:u04:sichuan-is-famous-for-its-pandas"
+   ]
+  },
+  {
+   "id": "phrase:pep:5b:u04:whatmakes-australiaspecial",
+   "field": "phraseEn",
+   "before": "Whatmakes Australiaspecial?",
+   "after": "What makes Australia special?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连（探针未匹配，300dpi 交叉）"
+  },
+  {
+   "id": "phrase:pep:5b:u04:thegoodweatherandbeautiful-beaches",
+   "field": "phraseEn",
+   "before": "Thegoodweatherandbeautiful beaches.",
+   "after": "The good weather and beautiful beaches.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u05:howdoyou-come-toschool",
+   "field": "phraseEn",
+   "before": "Howdoyou come toschool?",
+   "after": "How do you come to school?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u05:ioften-come-bybus",
+   "field": "phraseEn",
+   "before": "Ioften come bybus.",
+   "after": "I often come by bus.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u05:where-areyou-going",
+   "field": "phraseEn",
+   "before": "Where areyou going?",
+   "after": "Where are you going?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u05:imgoing-tomy-dance-class",
+   "field": "phraseEn",
+   "before": "I'mgoing tomy dance class.",
+   "after": "I'm going to my dance class.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u05:areyougoingbybus",
+   "field": "phraseEn",
+   "before": "Areyougoingbybus?",
+   "after": "Are you going by bus?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u05:what-areyou-going-to-do",
+   "field": "phraseEn",
+   "before": "What areyou going to do?",
+   "after": "What are you going to do?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u06:whereareyougoingin-the-summerholidays-zhang-peng",
+   "field": "phraseEn",
+   "before": "Whereareyougoingin the summerholidays,Zhang Peng?",
+   "after": "Where are you going in the summer holidays, Zhang Peng?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u06:imgoing-to-dalianwithmy-family",
+   "field": "phraseEn",
+   "before": "I'mgoing to Dalianwithmy family.",
+   "after": "I'm going to Dalian with my family.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u06:whenareyougoing-to-dalian",
+   "field": "phraseEn",
+   "before": "Whenareyougoing to Dalian?",
+   "after": "When are you going to Dalian?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连（探针未匹配，300dpi 交叉）"
+  },
+  {
+   "id": "phrase:pep:5b:u06:howcanwemakeagoodtravel-plan",
+   "field": "phraseEn",
+   "before": "Howcanwemakeagoodtravel plan?",
+   "after": "How can we make a good travel plan?",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连（实际 id slug 为 goodtravel-plan）"
+  },
+  {
+   "id": "phrase:pep:5b:u06:well-first-weneedtochoose-where-to-go",
+   "field": "phraseEn",
+   "before": "Well,first,weneedtochoose where to go.",
+   "after": "Well, first, we need to choose where to go.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u06:thenweneed-tochoosehow-to-get-there",
+   "field": "phraseEn",
+   "before": "Thenweneed tochoosehow to get there.",
+   "after": "Then we need to choose how to get there.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u06:next-weshouldlookforhotels",
+   "field": "phraseEn",
+   "before": "Next,weshouldlookforhotels.",
+   "after": "Next, we should look for hotels.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连"
+  },
+  {
+   "id": "phrase:pep:5b:u06:finally-weshouldfindoutabout-theweather",
+   "field": "phraseEn",
+   "before": "Finally,weshouldfindoutabout theweather.",
+   "after": "Finally, we should find out about the weather.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p90；粘连（实际 id slug 为 theweather）"
+  }
+ ]
+}

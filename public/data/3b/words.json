@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "0.2",
+  "generatedAt": "2026-12-13",
+  "volumeId": "volume:pep:3b",
+  "statusNote": "已按课本附录 Appendix 2《Words in each unit》（书页 80-82）逐词核定，全部 verifyStatus=已核对。本册课本把词表编为 Appendix 2（3a 为 Appendix 3），Vocabulary 在 Appendix 3。",
+  "source": [
+    {
+      "name": "课本附录 Appendix 2 Words in each unit（书页 80-82，PDF 85-87）",
+      "purpose": "词条、音标、中文释义、课本页码、课标二级词标记的唯一权威来源",
+      "strength": "authoritative"
+    }
+  ],
+  "pageOffset": {
+    "note": "PDF 页码 = 书页页码 + 5。全书 98 页，正文至书页 82。",
+    "bookToPdf": 5
+  },
+  "verificationPolicy": {
+    "已核对": "须有课本页码",
+    "音标": "取自课本，不自行标注",
+    "星号": "课本标 * 的为《义务教育英语课程标准（2022年版）》二级词"
+  },
+  "counts": {"total": 114, "u1": 23, "u2": 24, "u3": 20, "u4": 17, "u5": 17, "u6": 13, "starred": 85, "verified": 114, "pending": 0},
+  "appendix": {
+    "songs": "Appendix 1 书页 78-79（PDF 83-84）",
+    "words": "Appendix 2 书页 80-82（PDF 85-87）",
+    "vocabulary": "Appendix 3 书页 83 起（PDF 88 起）",
+    "vocabularyLetterAStart": "同上"
+  },
+  "units": [
+    {
+      "unitId": "unit:pep:3b:01", "index": 1, "titleEn": "Meeting new people", "titleEnSource": "contents",
+      "pageStart": 2, "pageEnd": 13,
+      "words": [
+        {"id": "word:pep:3b:u1:where", "lemma": "where", "phonetic": "/weə(r)/", "meaning": "在哪里；到哪里", "page": 4, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:from", "lemma": "from", "phonetic": "/frəm/", "meaning": "（表示来源）来自，从……来", "page": 4, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:about", "lemma": "about", "phonetic": "/əˈbaʊt/", "meaning": "大约；左右", "page": 4, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:today", "lemma": "today", "phonetic": "/təˈdeɪ/", "meaning": "今天", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:teacher", "lemma": "teacher", "phonetic": "/ˈtiːtʃə(r)/", "meaning": "教师", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:student", "lemma": "student", "phonetic": "/ˈstjuːdnt/", "meaning": "学生", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:after", "lemma": "after", "phonetic": "/ˈɑːftə(r)/", "meaning": "在……后面", "page": 7, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:who", "lemma": "who", "phonetic": "/huː/", "meaning": "谁；什么人", "page": 7, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:girl", "lemma": "girl", "phonetic": "/ɡɜːl/", "meaning": "女孩", "page": 7, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:neighbour", "lemma": "neighbour", "phonetic": "/ˈneɪbə(r)/", "meaning": "邻居", "page": 7, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:boy", "lemma": "boy", "phonetic": "/bɔɪ/", "meaning": "男孩", "page": 8, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:woman", "lemma": "woman", "phonetic": "/ˈwʊmən/", "meaning": "成年女子；妇女", "page": 8, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:man", "lemma": "man", "phonetic": "/mæn/", "meaning": "成年男子；男人", "page": 8, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:mr", "lemma": "Mr", "phonetic": "/ˈmɪstə(r)/", "meaning": "（用于男子的姓氏或姓名前）先生", "page": 8, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:classmate", "lemma": "classmate", "phonetic": "/ˈklɑːsmeɪt/", "meaning": "同班同学", "page": 9, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:he", "lemma": "he", "phonetic": "/hiː/", "meaning": "他", "page": 9, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:english", "lemma": "English", "phonetic": "/ˈɪŋɡlɪʃ/", "meaning": "英语的；英语", "page": 9, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:she", "lemma": "she", "phonetic": "/ʃiː/", "meaning": "她", "page": 9, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:very", "lemma": "very", "phonetic": "/ˈveri/", "meaning": "很；非常；十分", "page": 9, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:uk", "lemma": "UK", "phonetic": "/ˌjuː ˈkeɪ/", "meaning": "英国", "page": 4, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:china", "lemma": "China", "phonetic": "/ˈtʃaɪnə/", "meaning": "中国", "page": 4, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:canada", "lemma": "Canada", "phonetic": "/ˈkænədə/", "meaning": "加拿大", "page": 5, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u1:usa", "lemma": "USA", "phonetic": "/ˌjuː es ˈeɪ/", "meaning": "美国", "page": 5, "star": false, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3b:02", "index": 2, "titleEn": "Expressing yourself",
+      "pageStart": 14, "pageEnd": 25,
+      "words": [
+        {"id": "word:pep:3b:u2:has", "lemma": "has", "phonetic": "/hæz/", "meaning": "（have的第三人称单数形式）具有（某种外表、特性或特征）", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:long", "lemma": "long", "phonetic": "/lɒŋ/", "meaning": "（长度或距离）长的", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:body", "lemma": "body", "phonetic": "/ˈbɒdi/", "meaning": "身体", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:short", "lemma": "short", "phonetic": "/ʃɔːt/", "meaning": "短的；个子矮的", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:leg", "lemma": "leg", "phonetic": "/leɡ/", "meaning": "腿", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:right", "lemma": "right", "phonetic": "/raɪt/", "meaning": "（意见或判断）准确，确切，恰当", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:fat", "lemma": "fat", "phonetic": "/fæt/", "meaning": "肥的；肥胖的", "page": 16, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:thin", "lemma": "thin", "phonetic": "/θɪn/", "meaning": "瘦的", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:slow", "lemma": "slow", "phonetic": "/sləʊ/", "meaning": "缓慢的；慢的", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:love", "lemma": "love", "phonetic": "/lʌv/", "meaning": "喜爱；爱", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:tail", "lemma": "tail", "phonetic": "/teɪl/", "meaning": "尾；尾巴", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:her", "lemma": "her", "phonetic": "/hɜː(r)/", "meaning": "她；她的", "page": 19, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:gift", "lemma": "gift", "phonetic": "/ɡɪft/", "meaning": "礼物", "page": 19, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:picture", "lemma": "picture", "phonetic": "/ˈpɪktʃə(r)/", "meaning": "图画；绘画", "page": 20, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:card", "lemma": "card", "phonetic": "/kɑːd/", "meaning": "贺卡；慰问卡；卡片", "page": 20, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:sing", "lemma": "sing", "phonetic": "/sɪŋ/", "meaning": "唱（歌）；演唱", "page": 20, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:dance", "lemma": "dance", "phonetic": "/dɑːns/", "meaning": "跳舞", "page": 20, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:face", "lemma": "face", "phonetic": "/feɪs/", "meaning": "脸；面孔", "page": 21, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:all", "lemma": "all", "phonetic": "/ɔːl/", "meaning": "所有；全部", "page": 21, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:so", "lemma": "so", "phonetic": "/səʊ/", "meaning": "（表示大小或数量）这么，那么", "page": 21, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:talk", "lemma": "talk", "phonetic": "/tɔːk/", "meaning": "（用某种语言）讲，说；说话", "page": 21, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:song", "lemma": "song", "phonetic": "/sɒŋ/", "meaning": "歌；歌曲", "page": 21, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:or", "lemma": "or", "phonetic": "/ɔː(r)/", "meaning": "或；或者；还是", "page": 21, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u2:much", "lemma": "much", "phonetic": "/mʌtʃ/", "meaning": "许多；大量", "page": 21, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3b:03", "index": 3, "titleEn": "Learning better",
+      "pageStart": 26, "pageEnd": 37,
+      "words": [
+        {"id": "word:pep:3b:u3:eraser", "lemma": "eraser", "phonetic": "/ɪˈreɪzə(r)/", "meaning": "橡皮", "page": 28, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:find", "lemma": "find", "phonetic": "/faɪnd/", "meaning": "找到；找回", "page": 28, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:ruler", "lemma": "ruler", "phonetic": "/ˈruːlə(r)/", "meaning": "直尺", "page": 28, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:pen", "lemma": "pen", "phonetic": "/pen/", "meaning": "钢笔", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:pencil", "lemma": "pencil", "phonetic": "/ˈpensl/", "meaning": "铅笔", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:book", "lemma": "book", "phonetic": "/bʊk/", "meaning": "书；书籍", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:bag", "lemma": "bag", "phonetic": "/bæɡ/", "meaning": "包；袋", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:paper", "lemma": "paper", "phonetic": "/ˈpeɪpə(r)/", "meaning": "纸", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:these", "lemma": "these", "phonetic": "/ðiːz/", "meaning": "这些", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:see", "lemma": "see", "phonetic": "/siː/", "meaning": "看见", "page": 32, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:smell", "lemma": "smell", "phonetic": "/smel/", "meaning": "闻（气味）", "page": 32, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:taste", "lemma": "taste", "phonetic": "/teɪst/", "meaning": "尝（味道）", "page": 32, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:hear", "lemma": "hear", "phonetic": "/hɪə(r)/", "meaning": "听见；听到", "page": 32, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:touch", "lemma": "touch", "phonetic": "/tʌtʃ/", "meaning": "触摸；碰", "page": 32, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:learn", "lemma": "learn", "phonetic": "/lɜːn/", "meaning": "学；学习", "page": 33, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:nose", "lemma": "nose", "phonetic": "/nəʊz/", "meaning": "鼻；鼻子", "page": 33, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:tongue", "lemma": "tongue", "phonetic": "/tʌŋ/", "meaning": "舌；舌头", "page": 33, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:class", "lemma": "class", "phonetic": "/klɑːs/", "meaning": "课；班级", "page": 33, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u3:in-class", "lemma": "in class", "phonetic": null, "meaning": "在课堂上", "page": 33, "star": false, "verifyStatus": "已核对", "note": "课本原样为 in /ɪn/ class，作短语词条处理"},
+        {"id": "word:pep:3b:u3:computer", "lemma": "computer", "phonetic": "/kəmˈpjuːtə(r)/", "meaning": "计算机；电脑", "page": 33, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3b:04", "index": 4, "titleEn": "Healthy food",
+      "pageStart": 38, "pageEnd": 49,
+      "words": [
+        {"id": "word:pep:3b:u4:breakfast", "lemma": "breakfast", "phonetic": "/ˈbrekfəst/", "meaning": "早餐；早饭", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:time", "lemma": "time", "phonetic": "/taɪm/", "meaning": "时间", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:bread", "lemma": "bread", "phonetic": "/bred/", "meaning": "面包", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:egg", "lemma": "egg", "phonetic": "/eɡ/", "meaning": "（作食物用的）蛋；鸡蛋", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:milk", "lemma": "milk", "phonetic": "/mɪlk/", "meaning": "（牛或羊等的）奶", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:noodle", "lemma": "noodle", "phonetic": "/ˈnuːdl/", "meaning": "（常用复数）面条", "page": 41, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:juice", "lemma": "juice", "phonetic": "/dʒuːs/", "meaning": "果汁", "page": 41, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:rice", "lemma": "rice", "phonetic": "/raɪs/", "meaning": "大米", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:meat", "lemma": "meat", "phonetic": "/miːt/", "meaning": "肉", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:vegetable", "lemma": "vegetable", "phonetic": "/ˈvedʒtəbl/", "meaning": "蔬菜", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:healthy", "lemma": "healthy", "phonetic": "/ˈhelθi/", "meaning": "健康的", "page": 44, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:plate", "lemma": "plate", "phonetic": "/pleɪt/", "meaning": "盘子", "page": 44, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:soup", "lemma": "soup", "phonetic": "/suːp/", "meaning": "汤", "page": 44, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:fruit", "lemma": "fruit", "phonetic": "/fruːt/", "meaning": "水果", "page": 44, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:colourful", "lemma": "colourful", "phonetic": "/ˈkʌləfl/", "meaning": "五彩缤纷的", "page": 45, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:candy", "lemma": "candy", "phonetic": "/ˈkændi/", "meaning": "糖果", "page": 45, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u4:yummy", "lemma": "yummy", "phonetic": "/ˈjʌmi/", "meaning": "很好吃的", "page": 45, "star": false, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3b:05", "index": 5, "titleEn": "Old toys", "titleEnSource": "contents",
+      "pageStart": 50, "pageEnd": 61,
+      "words": [
+        {"id": "word:pep:3b:u5:at", "lemma": "at", "phonetic": "/æt/", "meaning": "在（某处）", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:boat", "lemma": "boat", "phonetic": "/bəʊt/", "meaning": "小船；舟", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:cool", "lemma": "cool", "phonetic": "/kuːl/", "meaning": "（因时髦、漂亮且与众不同而）酷的，绝妙的", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:keep", "lemma": "keep", "phonetic": "/kiːp/", "meaning": "保有；留着", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:home", "lemma": "home", "phonetic": "/həʊm/", "meaning": "家；住所", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:ball", "lemma": "ball", "phonetic": "/bɔːl/", "meaning": "球", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:doll", "lemma": "doll", "phonetic": "/dɒl/", "meaning": "玩偶；玩具娃娃", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:car", "lemma": "car", "phonetic": "/kɑː(r)/", "meaning": "小汽车；轿车", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:on", "lemma": "on", "phonetic": "/ɒn/", "meaning": "（覆盖、附着）在……上", "page": 55, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:shelf", "lemma": "shelf", "phonetic": "/ʃelf/", "meaning": "（复数 shelves）架子", "page": 55, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:in", "lemma": "in", "phonetic": "/ɪn/", "meaning": "在……内；在……中", "page": 55, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:box", "lemma": "box", "phonetic": "/bɒks/", "meaning": "盒子", "page": 55, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:cap", "lemma": "cap", "phonetic": "/kæp/", "meaning": "帽子", "page": 55, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:map", "lemma": "map", "phonetic": "/mæp/", "meaning": "地图", "page": 56, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:under", "lemma": "under", "phonetic": "/ˈʌndə(r)/", "meaning": "在（或到、通过）……下面", "page": 56, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:still", "lemma": "still", "phonetic": "/stɪl/", "meaning": "还是；仍然", "page": 57, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u5:put", "lemma": "put", "phonetic": "/pʊt/", "meaning": "放；安置", "page": 57, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3b:06", "index": 6, "titleEn": "Numbers in life",
+      "pageStart": 62, "pageEnd": 73,
+      "words": [
+        {"id": "word:pep:3b:u6:eleven", "lemma": "eleven", "phonetic": "/ɪˈlevn/", "meaning": "十一", "page": 65, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:twelve", "lemma": "twelve", "phonetic": "/twelv/", "meaning": "十二", "page": 64, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:thirteen", "lemma": "thirteen", "phonetic": "/ˌθɜːˈtiːn/", "meaning": "十三", "page": 65, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:fourteen", "lemma": "fourteen", "phonetic": "/ˌfɔːˈtiːn/", "meaning": "十四", "page": 65, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:fifteen", "lemma": "fifteen", "phonetic": "/ˌfɪfˈtiːn/", "meaning": "十五", "page": 64, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:sixteen", "lemma": "sixteen", "phonetic": "/ˌsɪksˈtiːn/", "meaning": "十六", "page": 67, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:seventeen", "lemma": "seventeen", "phonetic": "/ˌsevnˈtiːn/", "meaning": "十七", "page": 67, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:eighteen", "lemma": "eighteen", "phonetic": "/ˌeɪˈtiːn/", "meaning": "十八", "page": 68, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:nineteen", "lemma": "nineteen", "phonetic": "/ˌnaɪnˈtiːn/", "meaning": "十九", "page": 68, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:twenty", "lemma": "twenty", "phonetic": "/ˈtwenti/", "meaning": "二十", "page": 67, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:piggy-bank", "lemma": "piggy bank", "phonetic": "/ˈpɪɡi bæŋk/", "meaning": "猪形储钱罐", "page": 69, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:pay", "lemma": "pay", "phonetic": "/peɪ/", "meaning": "付费", "page": 69, "star": false, "verifyStatus": "已核对"},
+        {"id": "word:pep:3b:u6:back", "lemma": "back", "phonetic": "/bæk/", "meaning": "回到原处", "page": 69, "star": true, "verifyStatus": "已核对"}
+      ]
+    }
+  ]
+}

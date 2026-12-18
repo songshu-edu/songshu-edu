@@ -1,0 +1,17 @@
+{
+  "name": "songshu-edu-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "松鼠教育学习系统 · 作业后端",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongodb": "^6.10.0"
+  }
+}

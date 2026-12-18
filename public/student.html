@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>松鼠英语 · 练习</title>
+<style>
+:root{
+  --green:#2e9e6b;--green-d:#1f7a51;--green-l:#e8f6ef;--green-xl:#f3faf6;
+  --amber:#f59e0b;--amber-l:#fef6e7;--red:#e5484d;--red-l:#fdecec;
+  --ink:#1f2d28;--ink-2:#5b6b65;--ink-3:#8a9791;--line:#e3ebe7;--bg:#f3f7f5;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overscroll-behavior:none}
+body{
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;
+  display:flex;flex-direction:column;height:100vh;height:100dvh;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+.top{
+  flex:none;background:#fff;border-bottom:1px solid var(--line);
+  padding:12px 16px;padding-top:calc(12px + env(safe-area-inset-top));
+  display:flex;align-items:center;gap:12px;
+}
+.top .back{font-size:20px;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--green-xl);flex:none}
+.top .ttl{font-size:16px;font-weight:700;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top .score{font-size:13px;color:var(--ink-2);background:var(--green-l);padding:5px 11px;border-radius:20px;font-weight:600;flex:none}
+
+.pbar{flex:none;height:4px;background:#e8eeeb}
+.pbar i{display:block;height:100%;width:0;background:var(--green);transition:width .25s ease}
+
+.main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:18px 16px calc(24px + env(safe-area-inset-bottom))}
+.screen{display:none;opacity:1}
+.screen.on{display:block;animation:slidein .18s ease}
+@keyframes slidein{from{transform:translateY(6px)}to{transform:none}}
+
+.sec{margin-bottom:22px}
+.sec h3{font-size:14px;color:var(--ink-2);margin-bottom:10px;font-weight:600}
+.opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.opt{
+  padding:15px 12px;border-radius:14px;background:#fff;border:2px solid var(--line);
+  text-align:center;font-size:15px;font-weight:600;transition:.15s;
+}
+.opt:active{transform:scale(.97)}
+.opt.sel{border-color:var(--green);background:var(--green-l);color:var(--green-d)}
+.opt small{display:block;font-size:11.5px;color:var(--ink-3);font-weight:400;margin-top:3px;line-height:1.3}
+.opt.sel small{color:var(--green-d);opacity:.75}
+
+.big{
+  width:100%;padding:17px;border-radius:16px;background:var(--green);color:#fff;
+  font-size:17px;font-weight:700;margin-top:8px;box-shadow:0 6px 18px rgba(46,158,107,.28);
+  transition:.15s;
+}
+.big:active{transform:scale(.98)}
+.big[disabled]{opacity:.4;box-shadow:none}
+
+.cacheline{
+  margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--ink-3);line-height:1.4;
+}
+.cacheline button{
+  margin-left:auto;flex:none;font-size:12.5px;color:var(--green-d);
+  background:var(--green-l);padding:6px 14px;border-radius:16px;font-weight:600;
+}
+
+.qbox{background:#fff;border-radius:20px;padding:26px 20px;text-align:center;margin-bottom:16px;box-shadow:0 2px 10px rgba(31,122,81,.06)}
+.qword{font-size:42px;font-weight:800;letter-spacing:.5px;word-break:break-word;line-height:1.2}
+.qphon{font-size:17px;color:var(--ink-3);margin-top:8px;font-family:Georgia,serif}
+.qhint{font-size:15px;color:var(--ink-2);margin-top:10px}
+.play{
+  width:88px;height:88px;border-radius:50%;background:var(--green-l);color:var(--green-d);
+  font-size:36px;display:flex;align-items:center;justify-content:center;margin:0 auto;
+  transition:.15s;border:2px solid #cde9db;
+}
+.play:active{transform:scale(.93);background:#d8f0e4}
+.play.playing{animation:pulse .9s ease infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(46,158,107,.35)}50%{box-shadow:0 0 0 14px rgba(46,158,107,0)}}
+
+.choices{display:grid;gap:10px}
+.ch{
+  padding:16px 18px;border-radius:14px;background:#fff;border:2px solid var(--line);
+  font-size:17px;text-align:left;transition:.15s;display:flex;align-items:center;gap:12px;
+}
+.ch:active{transform:scale(.99)}
+.ch .k{
+  width:26px;height:26px;border-radius:8px;background:var(--green-xl);color:var(--green-d);
+  font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none;
+}
+.ch.right{border-color:var(--green);background:var(--green-l)}
+.ch.wrong{border-color:var(--red);background:var(--red-l)}
+.ch.dim{opacity:.45}
+
+.input{
+  width:100%;padding:16px;border-radius:14px;border:2px solid var(--line);background:#fff;
+  font-size:22px;text-align:center;letter-spacing:1px;outline:none;font-family:inherit;
+}
+.input:focus{border-color:var(--green)}
+
+.fb{
+  margin-top:14px;padding:13px 16px;border-radius:12px;font-size:15px;font-weight:600;
+  display:none;align-items:center;gap:9px;flex-wrap:wrap;
+}
+.fb.on{display:flex}
+.fb.ok{background:var(--green-l);color:var(--green-d)}
+.fb.no{background:var(--red-l);color:var(--red)}
+.fb .ans{font-weight:400;color:var(--ink-2);font-size:14px}
+
+.rbig{text-align:center;padding:30px 0 22px}
+.rbig .n{font-size:64px;font-weight:800;color:var(--green-d);line-height:1}
+.rbig .n small{font-size:26px;color:var(--ink-3);font-weight:600}
+.rbig .t{font-size:15px;color:var(--ink-2);margin-top:8px}
+.wrongs{background:#fff;border-radius:16px;padding:16px 18px;margin-bottom:16px}
+.wrongs h4{font-size:14px;color:var(--ink-2);margin-bottom:12px}
+.wrow{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.wrow:last-child{border-bottom:none}
+.wrow b{font-size:16px}
+.wrow span{color:var(--ink-3);font-size:13.5px;margin-left:8px}
+
+.loading{text-align:center;padding:60px 0;color:var(--ink-3);font-size:14px}
+.spin{width:32px;height:32px;border:3px solid var(--line);border-top-color:var(--green);border-radius:50%;margin:0 auto 14px;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+.toast{
+  position:fixed;left:50%;bottom:40px;transform:translateX(-50%) translateY(20px);
+  background:rgba(31,45,40,.92);color:#fff;padding:11px 20px;border-radius:24px;
+  font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:99;white-space:nowrap;
+}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <button class="back" id="back">‹</button>
+  <div class="ttl" id="ttl">选择练习</div>
+  <div class="score" id="score" style="display:none">0/0</div>
+</div>
+<div class="pbar"><i id="pbar"></i></div>
+
+<div class="main">
+
+  <div class="screen on" id="s-setup">
+    <div class="sec">
+      <h3>选课本</h3>
+      <div class="opts" id="vols">
+        <div class="loading"><div class="spin"></div>正在加载题库…</div>
+      </div>
+    </div>
+    <div class="sec">
+      <h3>选单元</h3>
+      <div class="opts" id="units"></div>
+    </div>
+    <div class="sec">
+      <h3>选模式</h3>
+      <div class="opts" id="modes">
+        <div class="opt" data-mode="meaning">看词选义<small>看英文选中文</small></div>
+        <div class="opt" data-mode="listen">听音选词<small>听发音选单词</small></div>
+        <div class="opt" data-mode="spell">听写拼词<small>听发音拼出来</small></div>
+      </div>
+    </div>
+    <button class="big" id="start" disabled>开始练习</button>
+    <div class="cacheline" id="cacheline"></div>
+  </div>
+
+  <div class="screen" id="s-quiz">
+    <div class="qbox" id="qbox"></div>
+    <div class="choices" id="choices"></div>
+    <div class="fb" id="fb"></div>
+  </div>
+
+  <div class="screen" id="s-result">
+    <div class="rbig">
+      <div class="n"><span id="rRight">0</span><small>/<span id="rTotal">0</span></small></div>
+      <div class="t" id="rText">做完啦</div>
+    </div>
+    <div class="wrongs" id="wrongs" style="display:none">
+      <h4>错的这几个，再看一眼</h4>
+      <div id="wlist"></div>
+    </div>
+    <button class="big" id="again">再来一遍</button>
+    <button class="big" id="backsetup" style="background:#fff;color:var(--ink-2);box-shadow:none;border:2px solid var(--line);margin-top:10px">换个练法</button>
+  </div>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+
+const state = {
+  vols: [], vol: null, unit: null, mode: null,
+  queue: [], idx: 0, right: 0, wrong: [],
+  locked: false, audio: null, cache: {},
+  audioBlob: {},
+};
+
+function toast(msg, ms = 1600) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('on');
+  clearTimeout(t._t);
+  t._t = setTimeout(() => t.classList.remove('on'), ms);
+}
+
+function show(id) {
+  $$('.screen').forEach(s => s.classList.remove('on'));
+  $('#' + id).classList.add('on');
+  $('.main').scrollTop = 0;
+}
+
+/* ---------- 存储管理 ---------- */
+function touchVol(vol) {
+  try {
+    const u = JSON.parse(localStorage.getItem('sq_vol_usage') || '{}');
+    u[vol] = Date.now();
+    localStorage.setItem('sq_vol_usage', JSON.stringify(u));
+  } catch (e) { }
+}
+
+async function cleanupOldVolumes(keepDays) {
+  try {
+    const u = JSON.parse(localStorage.getItem('sq_vol_usage') || '{}');
+    const now = Date.now();
+    const dead = new Set();
+    for (const v in u) {
+      if (now - u[v] > keepDays * 86400000) dead.add(v);
+    }
+    if (state.vol) dead.delete(state.vol);
+    if (!dead.size) return 0;
+    const cache = await caches.open(AUDIO_CACHE);
+    const keys = await cache.keys();
+    let n = 0;
+    for (const req of keys) {
+      const m = req.url.match(/\/data\/([^/]+)\//);
+      if (m && dead.has(m[1])) { await cache.delete(req); n++; }
+    }
+    for (const v of dead) delete u[v];
+    localStorage.setItem('sq_vol_usage', JSON.stringify(u));
+    return n;
+  } catch (e) { return 0; }
+}
+
+async function clearAllAudio() {
+  try {
+    await caches.delete(AUDIO_CACHE);
+    state.audioBlob = {};
+    localStorage.removeItem('sq_vol_usage');
+    return true;
+  } catch (e) { return false; }
+}
+
+async function cacheStats() {
+  try {
+    const cache = await caches.open(AUDIO_CACHE);
+    const keys = await cache.keys();
+    const vols = new Set();
+    keys.forEach(k => {
+      const m = k.url.match(/\/data\/([^/]+)\//);
+      if (m) vols.add(m[1]);
+    });
+    return { files: keys.length, vols: vols.size };
+  } catch (e) { return { files: 0, vols: 0 }; }
+}
+
+async function renderCacheLine() {
+  const el = $('#cacheline');
+  if (!el) return;
+  const s = await cacheStats();
+  if (!s.files) {
+    el.innerHTML = '<span>本机还没存过发音</span>';
+    return;
+  }
+  el.innerHTML = '<span>本机已存 ' + s.vols + ' 册 · ' + s.files + ' 个发音（30 天不用自动清）</span>' +
+    '<button id="clr">清理</button>';
+  $('#clr').onclick = async () => {
+    await clearAllAudio();
+    await renderCacheLine();
+    toast('已清理');
+  };
+}
+
+async function init() {
+  cleanupOldVolumes(30);
+  try {
+    const r = await fetch('/data/index.json', { cache: 'no-store' });
+    const list = await r.json();
+    state.vols = list.filter(v => v.words > 0);
+    if (!state.vols.length) throw new Error('empty');
+    renderVols();
+  } catch (e) {
+    $('#vols').innerHTML = '<div class="loading">题库加载失败，检查网络后刷新</div>';
+  }
+}
+
+function renderVols() {
+  const box = $('#vols');
+  box.innerHTML = '';
+  const names = { '3a': '三上', '3b': '三下', '4a': '四上', '4b': '四下', '5a': '五上', '5b': '五下', '6a': '六上', '6b': '六下' };
+  state.vols.forEach(v => {
+    const d = document.createElement('div');
+    d.className = 'opt';
+    d.dataset.vol = v.id;
+    d.innerHTML = `${names[v.id] || v.id}<small>${v.words} 个单词</small>`;
+    d.onclick = () => selectVol(v.id);
+    box.appendChild(d);
+  });
+}
+
+async function selectVol(vol) {
+  state.vol = vol;
+  state.unit = null;
+  touchVol(vol);
+  $$('#vols .opt').forEach(o => o.classList.toggle('sel', o.dataset.vol === vol));
+  $('#units').innerHTML = '<div class="loading"><div class="spin"></div>加载单元…</div>';
+  updateStart();
+
+  try {
+    let data = state.cache[vol];
+    if (!data) {
+      const r = await fetch('/data/' + vol + '/words.json', { cache: 'force-cache' });
+      data = await r.json();
+      state.cache[vol] = data;
+    }
+    state.units = data.units || [];
+    renderUnits();
+    renderCacheLine();
+  } catch (e) {
+    $('#units').innerHTML = '<div class="loading">这册加载失败</div>';
+  }
+}
+
+function renderUnits() {
+  const box = $('#units');
+  box.innerHTML = '';
+  const all = document.createElement('div');
+  all.className = 'opt';
+  all.dataset.unit = 'all';
+  const total = state.units.reduce((s, u) => s + (u.words ? u.words.length : 0), 0);
+  all.innerHTML = '整册<small>' + total + ' 个单词</small>';
+  all.onclick = () => selectUnit('all');
+  box.appendChild(all);
+
+  state.units.forEach(u => {
+    const d = document.createElement('div');
+    d.className = 'opt';
+    d.dataset.unit = u.index;
+    const t = u.titleEn || '';
+    d.innerHTML = 'U' + u.index + '<small>' + t + (u.words ? ' · ' + u.words.length + '词' : '') + '</small>';
+    d.onclick = () => selectUnit(u.index);
+    box.appendChild(d);
+  });
+  updateStart();
+}
+
+function selectUnit(u) {
+  state.unit = u;
+  $$('#units .opt').forEach(o => o.classList.toggle('sel', String(o.dataset.unit) === String(u)));
+  updateStart();
+}
+
+$$('#modes .opt').forEach(o => {
+  o.onclick = () => {
+    state.mode = o.dataset.mode;
+    $$('#modes .opt').forEach(x => x.classList.toggle('sel', x === o));
+    updateStart();
+  };
+});
+
+function updateStart() {
+  $('#start').disabled = !(state.vol && state.unit !== null && state.mode);
+}
+
+function shuffle(a) {
+  const x = a.slice();
+  for (let i = x.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [x[i], x[j]] = [x[j], x[i]];
+  }
+  return x;
+}
+
+function pickWords() {
+  const data = state.cache[state.vol];
+  let pool = [];
+  if (state.unit === 'all') {
+    (data.units || []).forEach(u => pool.push(...(u.words || [])));
+  } else {
+    const u = (data.units || []).find(x => x.index === state.unit);
+    pool = (u && u.words) ? u.words.slice() : [];
+  }
+  return pool.filter(w => w.lemma && w.meaning);
+}
+
+function allWordsOfVol() {
+  const data = state.cache[state.vol];
+  const out = [];
+  (data.units || []).forEach(u => out.push(...(u.words || [])));
+  return out.filter(w => w.lemma && w.meaning);
+}
+
+function buildQueue() {
+  const pool = shuffle(pickWords());
+  const whole = allWordsOfVol();
+  const q = [];
+  pool.forEach(w => {
+    const item = { word: w };
+    if (state.mode === 'meaning' || state.mode === 'listen') {
+      const others = shuffle(whole.filter(x => x.lemma !== w.lemma && x.meaning !== w.meaning)).slice(0, 3);
+      item.options = shuffle([w, ...others]);
+    }
+    q.push(item);
+  });
+  return q;
+}
+
+function audioUrl(lemma, accent) {
+  return '/data/' + state.vol + '/audio/' + accent + '/' + encodeURIComponent(lemma) + '.mp3';
+}
+
+function playWord(lemma) {
+  try {
+    if (state.audio) { state.audio.pause(); state.audio = null; }
+    const src = state.audioBlob[lemma] || audioUrl(lemma, 'uk');
+    const a = new Audio(src);
+    state.audio = a;
+    const btn = $('#qbox .play');
+    if (btn) btn.classList.add('playing');
+    const done = () => { if (btn) btn.classList.remove('playing'); };
+    a.onended = done;
+    a.onerror = () => { done(); };
+    a.play().catch(() => { done(); });
+  } catch (e) { }
+}
+
+/* 音频持久缓存：存进浏览器 Cache，刷新和关页面都不丢 */
+const AUDIO_CACHE = 'sq-audio-v1';
+
+async function fetchAudioCached(url) {
+  try {
+    const cache = await caches.open(AUDIO_CACHE);
+    let res = await cache.match(url);
+    if (!res || !res.ok) {
+      res = await fetch(url, { cache: 'force-cache' });
+      if (res && res.ok) {
+        try { await cache.put(url, res.clone()); } catch (e) { }
+      }
+    }
+    if (res && res.ok) {
+      const b = await res.blob();
+      return URL.createObjectURL(b);
+    }
+  } catch (e) { }
+  return null;
+}
+
+/* 开练前把本单元音频拉进缓存和内存，之后播放不再走网络 */
+async function prepareAudio(words) {
+  const btn = $('#start');
+  const total = words.length;
+  const setP = n => { btn.textContent = '正在准备发音 ' + n + '/' + total; };
+  setP(0);
+  const todo = words.filter(w => !state.audioBlob[w.lemma]);
+  if (!todo.length) { btn.textContent = '开始练习'; return; }
+  const queue = todo.slice();
+  let done = total - todo.length;
+  setP(done);
+  async function worker() {
+    while (queue.length) {
+      const w = queue.shift();
+      const u = await fetchAudioCached(audioUrl(w.lemma, 'uk'));
+      if (u) state.audioBlob[w.lemma] = u;
+      done++;
+      setP(done);
+    }
+  }
+  await Promise.all([worker(), worker(), worker(), worker(), worker(), worker()]);
+  btn.textContent = '开始练习';
+}
+
+async function startQuiz() {
+  state.queue = buildQueue();
+  if (!state.queue.length) { toast('这单元还没词'); return; }
+  const words = state.queue.map(q => q.word);
+  if (state.mode === 'listen' || state.mode === 'spell') {
+    await prepareAudio(words);
+  }
+  state.idx = 0;
+  state.right = 0;
+  state.wrong = [];
+  state.locked = false;
+  $('#ttl').textContent = 'U' + (state.unit === 'all' ? '整册' : state.unit) + ' · ' + state.queue.length + ' 题';
+  $('#score').style.display = '';
+  renderQ();
+  show('s-quiz');
+}
+
+function renderQ() {
+  const q = state.queue[state.idx];
+  const w = q.word;
+  const total = state.queue.length;
+
+  $('#score').textContent = (state.idx + 1) + '/' + total;
+  $('#pbar').style.width = ((state.idx / total) * 100) + '%';
+  $('#fb').className = 'fb';
+  state.locked = false;
+
+  const box = $('#qbox');
+  const ch = $('#choices');
+  ch.innerHTML = '';
+
+  if (state.mode === 'meaning') {
+    box.innerHTML = '<div class="qword">' + w.lemma + '</div>' +
+                    '<div class="qphon">' + (w.phonetic || '') + '</div>';
+    q.options.forEach((o, i) => {
+      const b = document.createElement('div');
+      b.className = 'ch';
+      b.innerHTML = '<span class="k">' + 'ABCD'[i] + '</span><span>' + o.meaning + '</span>';
+      b.onclick = () => answer(b, o.lemma === w.lemma, w);
+      ch.appendChild(b);
+    });
+  }
+
+  if (state.mode === 'listen') {
+    box.innerHTML = '<button class="play" id="pbtn">🔊</button>' +
+                    '<div class="qhint">点喇叭听发音，选出听到的词</div>';
+    $('#pbtn').onclick = () => playWord(w.lemma);
+    setTimeout(() => playWord(w.lemma), 200);
+    q.options.forEach((o, i) => {
+      const b = document.createElement('div');
+      b.className = 'ch';
+      b.innerHTML = '<span class="k">' + 'ABCD'[i] + '</span><span>' + o.lemma + '</span>';
+      b.onclick = () => answer(b, o.lemma === w.lemma, w);
+      ch.appendChild(b);
+    });
+  }
+
+  if (state.mode === 'spell') {
+    box.innerHTML = '<button class="play" id="pbtn">🔊</button>' +
+                    '<div class="qhint">' + w.meaning + '</div>';
+    $('#pbtn').onclick = () => playWord(w.lemma);
+    setTimeout(() => playWord(w.lemma), 200);
+
+    const inp = document.createElement('input');
+    inp.className = 'input';
+    inp.id = 'spellIn';
+    inp.placeholder = '在这里拼出来';
+    inp.autocomplete = 'off';
+    inp.autocapitalize = 'off';
+    inp.spellcheck = false;
+    inp.onkeydown = e => { if (e.key === 'Enter') submitSpell(); };
+    ch.appendChild(inp);
+    const btn = document.createElement('button');
+    btn.className = 'big';
+    btn.textContent = '确认';
+    btn.onclick = submitSpell;
+    ch.appendChild(btn);
+    setTimeout(() => inp.focus(), 150);
+  }
+}
+
+function submitSpell() {
+  if (state.locked) return;
+  const w = state.queue[state.idx].word;
+  const inp = $('#spellIn');
+  const val = (inp.value || '').trim().toLowerCase().replace(/\s+/g, ' ');
+  if (!val) { toast('先写点什么'); return; }
+  const ok = val === w.lemma.toLowerCase().replace(/\s+/g, ' ');
+  state.locked = true;
+  inp.disabled = true;
+  inp.style.borderColor = ok ? 'var(--green)' : 'var(--red)';
+  inp.style.background = ok ? 'var(--green-l)' : 'var(--red-l)';
+  const btn = $('#choices .big');
+  if (btn) btn.style.display = 'none';
+  settle(ok, w);
+}
+
+function answer(el, ok, w) {
+  if (state.locked) return;
+  state.locked = true;
+  $$('#choices .ch').forEach(c => {
+    if (c === el) c.classList.add(ok ? 'right' : 'wrong');
+    else c.classList.add('dim');
+  });
+  const q = state.queue[state.idx];
+  if (q.options) {
+    const ci = q.options.findIndex(o => o.lemma === w.lemma);
+    if (ci >= 0) {
+      const el2 = $$('#choices .ch')[ci];
+      if (el2 && el2 !== el) el2.classList.add('right');
+    }
+  }
+  settle(ok, w);
+}
+
+function settle(ok, w) {
+  const fb = $('#fb');
+  if (ok) {
+    state.right++;
+    fb.className = 'fb on ok';
+    fb.innerHTML = '✓ 对了 <span class="ans">' + w.lemma + ' · ' + w.meaning + '</span>';
+  } else {
+    state.wrong.push(w);
+    fb.className = 'fb on no';
+    fb.innerHTML = '✗ 正确答案 <span class="ans">' + w.lemma + ' · ' + w.meaning + '</span>';
+  }
+  $('#score').textContent = (state.idx + 1) + '/' + state.queue.length;
+  setTimeout(nextQ, ok ? 700 : 1500);
+}
+
+function nextQ() {
+  state.idx++;
+  if (state.idx >= state.queue.length) finish();
+  else renderQ();
+}
+
+function finish() {
+  $('#pbar').style.width = '100%';
+  const total = state.queue.length;
+  $('#rRight').textContent = state.right;
+  $('#rTotal').textContent = total;
+  const rate = total ? state.right / total : 0;
+  $('#rText').textContent =
+    rate === 1 ? '全对，太厉害了' :
+    rate >= 0.8 ? '不错，就差一点点' :
+    rate >= 0.6 ? '还行，错的再看一遍' :
+    '这几个要多练练';
+  if (state.wrong.length) {
+    $('#wrongs').style.display = '';
+    $('#wlist').innerHTML = state.wrong
+      .map(w => '<div class="wrow"><b>' + w.lemma + '</b><span>' + w.meaning + '</span></div>')
+      .join('');
+  } else {
+    $('#wrongs').style.display = 'none';
+  }
+  $('#ttl').textContent = '结果';
+  show('s-result');
+}
+
+function backToSetup() {
+  if (state.audio) state.audio.pause();
+  show('s-setup');
+  $('#ttl').textContent = '选择练习';
+  $('#score').style.display = 'none';
+  $('#pbar').style.width = '0';
+}
+
+$('#back').onclick = () => {
+  const inQuiz = $('#s-quiz').classList.contains('on');
+  const inRes = $('#s-result').classList.contains('on');
+  if (inQuiz || inRes) backToSetup();
+  else location.href = '/';
+};
+
+$('#start').onclick = startQuiz;
+$('#again').onclick = startQuiz;
+$('#backsetup').onclick = backToSetup;
+
+init();
+</script>
+</body>
+</html>

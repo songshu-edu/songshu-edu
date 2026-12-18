@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>松鼠英语 · 学习系统</title>
+<style>
+:root{
+  --green:#2e9e6b;--green-d:#1f7a51;--green-l:#e8f6ef;--green-xl:#f3faf6;
+  --ink:#1f2d28;--ink-2:#5b6b65;--ink-3:#8a9791;--line:#e3ebe7;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:linear-gradient(165deg,#1f7a51 0%,#2e9e6b 45%,#e8f6ef 45.1%,#f3f7f5 100%);
+  color:var(--ink);display:flex;align-items:center;justify-content:center;
+  padding:20px;overflow-x:hidden;
+}
+.wrap{width:100%;max-width:720px}
+.head{text-align:center;color:#fff;margin-bottom:26px}
+.logo{
+  width:74px;height:74px;border-radius:22px;background:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:40px;
+  margin:0 auto 14px;box-shadow:0 8px 24px rgba(0,0,0,.18);
+}
+.head h1{font-size:26px;letter-spacing:1px;margin-bottom:6px}
+.head p{font-size:13.5px;color:#cdeadd}
+.card{
+  background:#fff;border-radius:20px;padding:26px 24px;
+  box-shadow:0 12px 40px rgba(31,122,81,.14);
+}
+.card h2{font-size:16px;margin-bottom:18px;color:var(--ink-2);font-weight:600}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.role.wide{grid-column:1 / -1;flex-direction:row;padding:18px 20px;gap:14px;justify-content:flex-start}
+.role.wide .ico{font-size:28px}
+.role.wide .ds{text-align:left}
+.role{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:9px;padding:26px 12px;border-radius:16px;border:2px solid var(--line);
+  background:var(--green-xl);cursor:pointer;transition:.18s;text-decoration:none;color:inherit;
+}
+.role:active{transform:scale(.97)}
+.role.t:hover{border-color:var(--green);background:var(--green-l)}
+.role .ico{font-size:34px;line-height:1}
+.role .nm{font-size:16px;font-weight:700}
+.role .ds{font-size:12px;color:var(--ink-3);text-align:center;line-height:1.4}
+.status{
+  margin-top:20px;padding-top:16px;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--ink-2);
+}
+.dot{width:9px;height:9px;border-radius:50%;background:#c3ccc8;flex:none}
+.dot.ok{background:var(--green);box-shadow:0 0 0 3px var(--green-l)}
+.dot.bad{background:#e5484d;box-shadow:0 0 0 3px #fdecec}
+.status .sp{flex:1}
+.status .ver{color:var(--ink-3);font-size:11.5px}
+.foot{text-align:center;font-size:11.5px;color:var(--ink-3);margin-top:18px}
+@media(max-width:420px){
+  .roles{grid-template-columns:1fr}
+  .head h1{font-size:22px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="logo">🐿️</div>
+    <h1>松鼠英语</h1>
+    <p>单词 · 听写 · 练习，一次都不卡</p>
+  </div>
+
+  <div class="card">
+    <h2>选择你的身份</h2>
+    <div class="roles">
+      <a class="role t" href="/teacher.html">
+        <span class="ico">👩‍🏫</span>
+        <span class="nm">老师</span>
+        <span class="ds">建班 · 布置作业<br>看班级成绩</span>
+      </a>
+      <a class="role" href="/homework.html">
+        <span class="ico">🎒</span>
+        <span class="nm">学生作业</span>
+        <span class="ds">输入班级码<br>做老师布置的题</span>
+      </a>
+      <a class="role wide" href="/student.html">
+        <span class="ico">📖</span>
+        <span class="nm">自由练习</span>
+        <span class="ds">不登录也能练，随便选册选题型</span>
+      </a>
+    </div>
+
+    <div class="status">
+      <span class="dot" id="dot"></span>
+      <span id="msg">正在连接服务器…</span>
+      <span class="sp"></span>
+      <span class="ver" id="ver"></span>
+    </div>
+  </div>
+
+  <div class="foot">松鼠教育 · 本地算力优先</div>
+</div>
+
+<script>
+(async function(){
+  const dot=document.getElementById('dot');
+  const msg=document.getElementById('msg');
+  const ver=document.getElementById('ver');
+  const t0=performance.now();
+  try{
+    const r=await fetch('/api/health',{cache:'no-store'});
+    if(r.ok){
+      const j=await r.json();
+      const ms=Math.round(performance.now()-t0);
+      const vs=(j.data&&j.data.volumes)||[];
+      const n=vs.filter(v=>v.words>0).length;
+      const total=vs.reduce((s,v)=>s+(v.words||0),0);
+      dot.className='dot ok';
+      msg.textContent='作业服务在线 · '+n+' 册 '+total+' 词 · '+ms+' 毫秒';
+      ver.textContent='v2';
+      return;
+    }
+  }catch(e){}
+  try{
+    const r=await fetch('/data/index.json',{cache:'force-cache'});
+    const ms=Math.round(performance.now()-t0);
+    const list=await r.json();
+    const n=list.filter(v=>v.words>0).length;
+    const total=list.reduce((s,v)=>s+(v.words||0),0);
+    dot.className='dot ok';
+    msg.textContent='只有题库 · '+n+' 册 '+total+' 词 · '+ms+' 毫秒（作业功能需要服务器）';
+    ver.textContent='v1';
+  }catch(e){
+    dot.className='dot bad';
+    msg.textContent='题库没加载出来，检查网络后刷新';
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "0.2",
+  "generatedAt": "2026-12-13",
+  "volumeId": "volume:pep:3a",
+  "statusNote": "已按教材附录 Appendix 3《Words in each unit》逐词核定，全部 verifyStatus=已核对。本文件替换 2026-12-13 早前的主题推定草稿（该草稿 81 词全部为待核对、音标为空，且 17 个词经证伪不在官方词表内）。",
+  "source": [
+    {
+      "name": "课本附录 Appendix 3 Words in each unit（书页 83-85）",
+      "purpose": "词条、音标、词性、中文释义、课本页码、课标二级词标记的唯一权威来源",
+      "strength": "authoritative"
+    }
+  ],
+  "pageOffset": {
+    "note": "本册 PDF 含 5 页前置（封面/扉页/目录等），PDF 页码 = 书页页码 + 5。全书 98 页。",
+    "bookToPdf": 5
+  },
+  "verificationPolicy": {
+    "已核对": "须有 sourcePage（课本印刷页）与 sourceName",
+    "音标": "取自课本，不自行标注",
+    "例句": "只允许取课本原句，本文件暂不收录例句"
+  },
+  "counts": {"total": 107, "u1": 15, "u2": 19, "u3": 22, "u4": 18, "u5": 17, "u6": 16, "starred": 105, "verified": 107, "pending": 0},
+  "corrections": [
+    {
+      "issue": "草稿按单元主题猜词，与官方词表大面积不符",
+      "draftWords": 81,
+      "draftFalsified": 17,
+      "draftFalsifiedList": ["hello", "hi", "my", "your", "morning", "afternoon", "meet", "too", "goodbye", "this", "wild", "know", "leaf", "seed", "grow", "see", "number"],
+      "note": "仅 U1 一单元，草稿 14 词中就有 10 词不在官方词表；同时官方有 11 词草稿完全没有。猜词路线彻底作废，一律以词表为准。"
+    },
+    {
+      "issue": "草稿单元标题与课本的差异（按目录页 Contents 核定）",
+      "detail": [
+        {"unit": "U2", "draft": "Different families", "textbook": "Different families", "verdict": "草稿正确"},
+        {"unit": "U3", "draft": "Amazing animals", "textbook": "Our animal friends", "verdict": "草稿错误，已按课本改正", "note": "与 _index.json 的 nameConflicts 记录一致"},
+        {"unit": "U4", "draft": "Plants around us", "textbook": "Plants around us", "verdict": "草稿正确"},
+        {"unit": "U6", "draft": "Useful numbers", "textbook": "Useful numbers", "verdict": "草稿正确"}
+      ],
+      "selfCorrection": "本轮曾按 Appendix 1 Songs 的歌名反推单元标题，导致 U2/U4/U6 被误改；随后读 PDF 第 5 页目录页改正。教训：单元标题只认目录页，不用歌名反推。"
+    }
+  ],
+  "units": [
+    {
+      "unitId": "unit:pep:3a:01", "index": 1, "titleEn": "Making friends",
+      "pageStart": 2, "pageEnd": 13,
+      "words": [
+        {"id": "word:pep:3a:u1:name", "lemma": "name", "phonetic": "/neɪm/", "meaning": "名字", "page": 4, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:nice", "lemma": "nice", "phonetic": "/naɪs/", "meaning": "令人愉快的；友好的", "page": 4, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:ear", "lemma": "ear", "phonetic": "/ɪə(r)/", "meaning": "耳朵", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:hand", "lemma": "hand", "phonetic": "/hænd/", "meaning": "手", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:eye", "lemma": "eye", "phonetic": "/aɪ/", "meaning": "眼睛", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:mouth", "lemma": "mouth", "phonetic": "/maʊθ/", "meaning": "嘴", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:arm", "lemma": "arm", "phonetic": "/ɑːm/", "meaning": "胳膊", "page": 5, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:can", "lemma": "can", "phonetic": "/kæn, kən/", "meaning": "可以", "page": 7, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:share", "lemma": "share", "phonetic": "/ʃeə(r)/", "meaning": "分享", "page": 7, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:smile", "lemma": "smile", "phonetic": "/smaɪl/", "meaning": "微笑；笑", "page": 8, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:listen", "lemma": "listen", "phonetic": "/ˈlɪsn/", "meaning": "听；倾听", "page": 8, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:help", "lemma": "help", "phonetic": "/help/", "meaning": "帮助", "page": 8, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:say", "lemma": "say", "phonetic": "/seɪ/", "meaning": "说；讲", "page": 9, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:friend", "lemma": "friend", "phonetic": "/frend/", "meaning": "朋友", "page": 9, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u1:good", "lemma": "good", "phonetic": "/ɡʊd/", "meaning": "好的", "page": 9, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3a:02", "index": 2, "titleEn": "Different families", "titleEnSource": "contents",
+      "pageStart": 14, "pageEnd": 25,
+      "words": [
+        {"id": "word:pep:3a:u2:mum", "lemma": "mum", "phonetic": "/mʌm/", "meaning": "（口语）妈妈", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:dad", "lemma": "dad", "phonetic": "/dæd/", "meaning": "（口语）爸爸；爹爹", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:grandma", "lemma": "grandma", "phonetic": "/ˈɡrænmɑː/", "meaning": "奶奶；姥姥", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:grandpa", "lemma": "grandpa", "phonetic": "/ˈɡrænpɑː/", "meaning": "爷爷；姥爷", "page": 16, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:grandfather", "lemma": "grandfather", "phonetic": "/ˈɡrænfɑːðə(r)/", "meaning": "（外）祖父；爷爷；姥爷；外公", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:grandmother", "lemma": "grandmother", "phonetic": "/ˈɡrænmʌðə(r)/", "meaning": "（外）祖母；奶奶；姥姥；外婆", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:mother", "lemma": "mother", "phonetic": "/ˈmʌðə(r)/", "meaning": "母亲；妈妈", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:father", "lemma": "father", "phonetic": "/ˈfɑːðə(r)/", "meaning": "父亲；爸爸", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:me", "lemma": "me", "phonetic": "/miː/", "meaning": "我", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:sister", "lemma": "sister", "phonetic": "/ˈsɪstə(r)/", "meaning": "姐；妹", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:family", "lemma": "family", "phonetic": "/ˈfæməli/", "meaning": "家；家庭", "page": 17, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:have", "lemma": "have", "phonetic": "/hæv/", "meaning": "有", "page": 19, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:big", "lemma": "big", "phonetic": "/bɪɡ/", "meaning": "大的", "page": 19, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:cousin", "lemma": "cousin", "phonetic": "/ˈkʌzn/", "meaning": "堂（表）兄弟；堂（表）姐妹", "page": 19, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:brother", "lemma": "brother", "phonetic": "/ˈbrʌðə(r)/", "meaning": "哥；弟", "page": 19, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:baby", "lemma": "baby", "phonetic": "/ˈbeɪbi/", "meaning": "婴儿", "page": 20, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:uncle", "lemma": "uncle", "phonetic": "/ˈʌŋkl/", "meaning": "伯父；叔父；舅父；姑父；姨父", "page": 20, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:aunt", "lemma": "aunt", "phonetic": "/ɑːnt/", "meaning": "伯母；婶母；舅母；姑母；姨母", "page": 20, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u2:small", "lemma": "small", "phonetic": "/smɔːl/", "meaning": "小的", "page": 21, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3a:03", "index": 3, "titleEn": "Our animal friends",
+      "pageStart": 26, "pageEnd": 37,
+      "words": [
+        {"id": "word:pep:3a:u3:like", "lemma": "like", "phonetic": "/laɪk/", "meaning": "喜欢", "page": 28, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:dog", "lemma": "dog", "phonetic": "/dɒɡ/", "meaning": "狗", "page": 28, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:pet", "lemma": "pet", "phonetic": "/pet/", "meaning": "宠物", "page": 28, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:cat", "lemma": "cat", "phonetic": "/kæt/", "meaning": "猫", "page": 28, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:fish", "lemma": "fish", "phonetic": "/fɪʃ/", "meaning": "鱼；鱼肉", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:bird", "lemma": "bird", "phonetic": "/bɜːd/", "meaning": "鸟", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:rabbit", "lemma": "rabbit", "phonetic": "/ˈræbɪt/", "meaning": "兔", "page": 29, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:go", "lemma": "go", "phonetic": "/ɡəʊ/", "meaning": "去；走", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:zoo", "lemma": "zoo", "phonetic": "/zuː/", "meaning": "动物园", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:fox", "lemma": "fox", "phonetic": "/fɒks/", "meaning": "狐狸", "page": 31, "star": false, "verifyStatus": "已核对", "note": "课本未标 *，为白体词"},
+        {"id": "word:pep:3a:u3:miss", "lemma": "Miss", "phonetic": "/mɪs/", "meaning": "（学生对女教师的称呼）老师；女士", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:panda", "lemma": "panda", "phonetic": "/ˈpændə/", "meaning": "大熊猫", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:red-panda", "lemma": "red panda", "phonetic": null, "meaning": "小熊猫", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:cute", "lemma": "cute", "phonetic": "/kjuːt/", "meaning": "可爱的", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:monkey", "lemma": "monkey", "phonetic": "/ˈmʌŋki/", "meaning": "猴子", "page": 31, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:tiger", "lemma": "tiger", "phonetic": "/ˈtaɪɡə(r)/", "meaning": "老虎", "page": 32, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:elephant", "lemma": "elephant", "phonetic": "/ˈelɪfənt/", "meaning": "大象", "page": 32, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:lion", "lemma": "lion", "phonetic": "/ˈlaɪən/", "meaning": "狮；狮子", "page": 32, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:animal", "lemma": "animal", "phonetic": "/ˈænɪml/", "meaning": "动物", "page": 32, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:giraffe", "lemma": "giraffe", "phonetic": "/dʒəˈrɑːf/", "meaning": "长颈鹿", "page": 33, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:tall", "lemma": "tall", "phonetic": "/tɔːl/", "meaning": "高的", "page": 33, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u3:fast", "lemma": "fast", "phonetic": "/fɑːst/", "meaning": "快的", "page": 33, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3a:04", "index": 4, "titleEn": "Plants around us", "titleEnSource": "contents",
+      "pageStart": 38, "pageEnd": 49,
+      "words": [
+        {"id": "word:pep:3a:u4:apple", "lemma": "apple", "phonetic": "/ˈæpl/", "meaning": "苹果", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:banana", "lemma": "banana", "phonetic": "/bəˈnɑːnə/", "meaning": "香蕉", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:farm", "lemma": "farm", "phonetic": "/fɑːm/", "meaning": "农场", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:air", "lemma": "air", "phonetic": "/eə(r)/", "meaning": "空气", "page": 40, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:orange", "lemma": "orange", "phonetic": "/ˈɒrɪndʒ/", "meaning": "橙子；柑橘", "page": 41, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:grape", "lemma": "grape", "phonetic": "/ɡreɪp/", "meaning": "葡萄", "page": 41, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:school", "lemma": "school", "phonetic": "/skuːl/", "meaning": "学校", "page": 41, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:garden", "lemma": "garden", "phonetic": "/ˈɡɑːdn/", "meaning": "花园", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:need", "lemma": "need", "phonetic": "/niːd/", "meaning": "需要", "page": 43, "star": false, "verifyStatus": "已核对", "note": "课本未标 *，为白体词"},
+        {"id": "word:pep:3a:u4:water", "lemma": "water", "phonetic": "/ˈwɔːtə(r)/", "meaning": "给……浇水；水", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:flower", "lemma": "flower", "phonetic": "/ˈflaʊə(r)/", "meaning": "花；花朵", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:grass", "lemma": "grass", "phonetic": "/ɡrɑːs/", "meaning": "草；草地", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:plant", "lemma": "plant", "phonetic": "/plɑːnt/", "meaning": "种植；植物", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:new", "lemma": "new", "phonetic": "/njuː/", "meaning": "新的", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:tree", "lemma": "tree", "phonetic": "/triː/", "meaning": "树", "page": 43, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:sun", "lemma": "sun", "phonetic": "/sʌn/", "meaning": "阳光；太阳", "page": 44, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:give", "lemma": "give", "phonetic": "/ɡɪv/", "meaning": "给", "page": 45, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u4:them", "lemma": "them", "phonetic": "/ðəm, ðem/", "meaning": "它们；他们；她们", "page": 45, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3a:05", "index": 5, "titleEn": "The colourful world",
+      "pageStart": 50, "pageEnd": 61,
+      "words": [
+        {"id": "word:pep:3a:u5:colour", "lemma": "colour", "phonetic": "/ˈkʌlə(r)/", "meaning": "颜色", "page": 52, "star": true, "verifyStatus": "已核对", "note": "课本用英式拼写 colour"},
+        {"id": "word:pep:3a:u5:orange-colour", "lemma": "orange", "phonetic": "/ˈɒrɪndʒ/", "meaning": "橙红色；橙红色的", "page": 52, "star": true, "verifyStatus": "已核对", "note": "同形异义，与 U4 的 orange（橙子）分列两条"},
+        {"id": "word:pep:3a:u5:green", "lemma": "green", "phonetic": "/ɡriːn/", "meaning": "绿色；绿色的", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:red", "lemma": "red", "phonetic": "/red/", "meaning": "红色；红色的", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:blue", "lemma": "blue", "phonetic": "/bluː/", "meaning": "蓝色；蓝色的", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:make", "lemma": "make", "phonetic": "/meɪk/", "meaning": "使出现；做", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:purple", "lemma": "purple", "phonetic": "/ˈpɜːpl/", "meaning": "紫色；紫色的", "page": 52, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:brown", "lemma": "brown", "phonetic": "/braʊn/", "meaning": "棕色；棕色的", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:bear", "lemma": "bear", "phonetic": "/beə(r)/", "meaning": "熊", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:yellow", "lemma": "yellow", "phonetic": "/ˈjeləʊ/", "meaning": "黄色；黄色的", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:duck", "lemma": "duck", "phonetic": "/dʌk/", "meaning": "鸭", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:sea", "lemma": "sea", "phonetic": "/siː/", "meaning": "海；海洋", "page": 53, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:some", "lemma": "some", "phonetic": "/səm, sʌm/", "meaning": "一些", "page": 55, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:pink", "lemma": "pink", "phonetic": "/pɪŋk/", "meaning": "粉色；粉色的", "page": 55, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:draw", "lemma": "draw", "phonetic": "/drɔː/", "meaning": "画", "page": 55, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:white", "lemma": "white", "phonetic": "/waɪt/", "meaning": "白色；白色的", "page": 56, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u5:black", "lemma": "black", "phonetic": "/blæk/", "meaning": "黑色；黑色的", "page": 56, "star": true, "verifyStatus": "已核对"}
+      ]
+    },
+    {
+      "unitId": "unit:pep:3a:06", "index": 6, "titleEn": "Useful numbers", "titleEnSource": "contents",
+      "pageStart": 62, "pageEnd": 73,
+      "words": [
+        {"id": "word:pep:3a:u6:old", "lemma": "old", "phonetic": "/əʊld/", "meaning": "（多少）岁；年纪；旧的", "page": 64, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:five", "lemma": "five", "phonetic": "/faɪv/", "meaning": "五", "page": 64, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:year", "lemma": "year", "phonetic": "/jɪə(r)/", "meaning": "年纪；年", "page": 64, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:one", "lemma": "one", "phonetic": "/wʌn/", "meaning": "一", "page": 65, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:two", "lemma": "two", "phonetic": "/tuː/", "meaning": "二", "page": 65, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:three", "lemma": "three", "phonetic": "/θriː/", "meaning": "三", "page": 65, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:four", "lemma": "four", "phonetic": "/fɔː(r)/", "meaning": "四", "page": 65, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:ten", "lemma": "ten", "phonetic": "/ten/", "meaning": "十", "page": 67, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:six", "lemma": "six", "phonetic": "/sɪks/", "meaning": "六", "page": 67, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:seven", "lemma": "seven", "phonetic": "/ˈsevn/", "meaning": "七", "page": 68, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:eight", "lemma": "eight", "phonetic": "/eɪt/", "meaning": "八", "page": 68, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:nine", "lemma": "nine", "phonetic": "/naɪn/", "meaning": "九", "page": 68, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:oclock", "lemma": "o'clock", "phonetic": "/əˈklɒk/", "meaning": "（表示整点）……点钟", "page": 69, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:cut", "lemma": "cut", "phonetic": "/kʌt/", "meaning": "切块", "page": 69, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:eat", "lemma": "eat", "phonetic": "/iːt/", "meaning": "吃", "page": 69, "star": true, "verifyStatus": "已核对"},
+        {"id": "word:pep:3a:u6:cake", "lemma": "cake", "phonetic": "/keɪk/", "meaning": "蛋糕", "page": 69, "star": true, "verifyStatus": "已核对"}
+      ]
+    }
+  ]
+}

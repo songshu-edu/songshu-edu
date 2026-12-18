@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "0.3",
+  "generatedAt": "2026-12-13",
+  "volumeId": "volume:pep:5a",
+  "statusNote": "单元级结构版：单元标题与页范围来自课本目录页，已核；单元大问题（unitQuestion）标 pending，需逐页读单元首页后补。5b 为完整 verified 版，可作体例参照。",
+  "textbook": {
+    "id": "textbook:pep",
+    "stage": "primary",
+    "subject": "english",
+    "name": "人教版 英语（PEP）（三年级起点）",
+    "publisher": "人民教育出版社",
+    "editionYear": 2024,
+    "editionNote": "根据《义务教育英语课程标准（2022年版）》修订"
+  },
+  "volume": {
+    "id": "volume:pep:5a",
+    "textbookId": "textbook:pep",
+    "grade": 5,
+    "term": 1,
+    "title": "五年级上册",
+    "unitCount": 6,
+    "pdf": "content/books/_src/5a.pdf",
+    "pdfPages": 95,
+    "pageOffset": 5,
+    "pageOffsetNote": "PDF 页码 = 书页页码 + 5，七册一致（已逐册实测）"
+  },
+  "revision": {
+    "titleEn": "New Year's party",
+    "pageStart": 74,
+    "pageEnd": 77
+  },
+  "appendix": {
+    "songs": 78,
+    "words": 80,
+    "vocabulary": 83,
+    "usefulExpressions": 87
+  },
+  "appendixNote": "Appendix 2 为 Words in each unit",
+  "volumeNotes": null,
+  "units": [
+    {
+      "id": "unit:pep:5a:01",
+      "index": 1,
+      "titleEn": "Different friends",
+      "titleCn": null,
+      "pageStart": 2,
+      "pageEnd": 13,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 2）核定，本轮未做，不猜测"
+      },
+      "wordCount": 18
+    },
+    {
+      "id": "unit:pep:5a:02",
+      "index": 2,
+      "titleEn": "My feelings",
+      "titleCn": null,
+      "pageStart": 14,
+      "pageEnd": 25,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 14）核定，本轮未做，不猜测"
+      },
+      "wordCount": 17
+    },
+    {
+      "id": "unit:pep:5a:03",
+      "index": 3,
+      "titleEn": "Work and play",
+      "titleCn": null,
+      "pageStart": 26,
+      "pageEnd": 37,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 26）核定，本轮未做，不猜测"
+      },
+      "wordCount": 20
+    },
+    {
+      "id": "unit:pep:5a:04",
+      "index": 4,
+      "titleEn": "Healthy habits",
+      "titleCn": null,
+      "pageStart": 38,
+      "pageEnd": 49,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 38）核定，本轮未做，不猜测"
+      },
+      "wordCount": 21
+    },
+    {
+      "id": "unit:pep:5a:05",
+      "index": 5,
+      "titleEn": "Food we eat",
+      "titleCn": null,
+      "pageStart": 50,
+      "pageEnd": 61,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 50）核定，本轮未做，不猜测"
+      },
+      "wordCount": 20
+    },
+    {
+      "id": "unit:pep:5a:06",
+      "index": 6,
+      "titleEn": "Nature and us",
+      "titleCn": null,
+      "pageStart": 62,
+      "pageEnd": 73,
+      "titleVerifyStatus": "verified",
+      "titleEvidence": "课本目录页 Contents（PDF 5）",
+      "unitQuestion": {
+        "en": null,
+        "cn": null,
+        "verifyStatus": "pending",
+        "note": "需读该单元首页（书页 62）核定，本轮未做，不猜测"
+      },
+      "wordCount": 23
+    }
+  ]
+}

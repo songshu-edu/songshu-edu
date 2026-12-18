@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>松鼠英语 · 教师端高保真原型 v1.1</title>
+<style>
+:root{
+  --green:#2e9e6b; --green-d:#1f7a51; --green-l:#e8f6ef; --green-xl:#f3faf6;
+  --amber:#f59e0b; --amber-l:#fef6e7; --red:#e5484d; --red-l:#fdecec;
+  --blue:#3b82f6; --blue-l:#ebf2fe; --ink:#1f2d28; --ink-2:#5b6b65; --ink-3:#8a9791;
+  --line:#e3ebe7; --bg:#f3f7f5; --card:#ffffff; --radius:14px; --shadow:0 2px 10px rgba(31,122,81,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.55}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+input,select,textarea{font-family:inherit;font-size:14px;color:var(--ink)}
+::-webkit-scrollbar{width:9px;height:9px}::-webkit-scrollbar-thumb{background:#cdd8d3;border-radius:6px}
+/* ===== 布局 ===== */
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:236px;background:linear-gradient(180deg,#1f7a51,#17603f);color:#dff3e9;display:flex;flex-direction:column;z-index:30;overflow-y:auto}
+.brand{padding:20px 18px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,.12)}
+.brand .logo{width:38px;height:38px;border-radius:11px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:21px}
+.brand b{font-size:17px;color:#fff;display:block;letter-spacing:.5px}
+.brand span{font-size:11px;color:#a9d8c2}
+.nav-group{padding:12px 10px 2px}
+.nav-group .g-title{font-size:11px;color:#8fc7ad;padding:4px 10px 7px;letter-spacing:1px}
+.nav-item{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;margin:2px 0;border-radius:10px;color:#d6ecdf;font-size:14.5px;text-align:left;transition:.15s}
+.nav-item .ico{font-size:17px;width:22px;text-align:center}
+.nav-item:hover{background:rgba(255,255,255,.09);color:#fff}
+.nav-item.active{background:#fff;color:var(--green-d);font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+.side-foot{margin-top:auto;padding:14px 18px;font-size:11px;color:#9ccbb5;border-top:1px solid rgba(255,255,255,.12)}
+.main{margin-left:236px;min-height:100vh}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:11px 26px}
+.topbar h1{font-size:18px;font-weight:800}
+.topbar .sub{font-size:12px;color:var(--ink-3);margin-top:1px}
+.topbar .spacer{flex:1}
+.class-switch{display:flex;align-items:center;gap:7px;background:var(--green-l);border:1px solid #cde9db;border-radius:10px;padding:6px 10px;font-size:13px;font-weight:600;color:var(--green-d)}
+.class-switch select{border:none;background:transparent;font-weight:700;color:var(--green-d);outline:none;cursor:pointer}
+.sync-dot{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-2);background:#f4f8f6;border:1px solid var(--line);padding:6px 11px;border-radius:20px}
+.sync-dot i{width:8px;height:8px;border-radius:50%;background:var(--green);display:inline-block}
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.content{padding:24px 26px 60px;max-width:1280px}
+.view{display:none;animation:fade .22s ease}.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+/* ===== 通用组件 ===== */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin-bottom:18px}
+.card h3{font-size:15.5px;font-weight:800;margin-bottom:13px;display:flex;align-items:center;gap:8px}
+.card h3 .more{margin-left:auto;font-size:12.5px;font-weight:600;color:var(--green);cursor:pointer}
+.grid{display:grid;gap:16px}
+.g5{grid-template-columns:repeat(5,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:1.35fr 1fr}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px 17px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.stat .lab{font-size:12.5px;color:var(--ink-2);display:flex;align-items:center;gap:6px}
+.stat .num{font-size:27px;font-weight:800;margin-top:5px;color:var(--ink)}
+.stat .num small{font-size:13px;font-weight:600;color:var(--ink-3)}
+.stat .delta{font-size:11.5px;margin-top:4px;color:var(--green-d)}
+.stat .ico-b{position:absolute;right:13px;top:13px;width:38px;height:38px;border-radius:11px;background:var(--green-l);display:flex;align-items:center;justify-content:center;font-size:19px}
+.btn{display:inline-flex;align-items:center;gap:6px;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:700;transition:.15s;border:1px solid transparent}
+.btn-primary{background:var(--green);color:#fff}.btn-primary:hover{background:var(--green-d)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}.btn-ghost:hover{border-color:var(--green);color:var(--green-d)}
+.btn-warn{background:var(--amber-l);color:#9a6200;border-color:#f3ddb0}
+.btn-danger{background:var(--red-l);color:var(--red);border-color:#f3c9ca}
+.btn-sm{padding:5px 11px;font-size:12.5px;border-radius:8px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.b-green{background:var(--green-l);color:var(--green-d)}.b-amber{background:var(--amber-l);color:#9a6200}.b-red{background:var(--red-l);color:var(--red)}
+.b-blue{background:var(--blue-l);color:#2463d6}.b-gray{background:#eef2f0;color:var(--ink-2)}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--green-xl);border:1px solid #cde9db;color:var(--green-d);font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:20px;margin:0 7px 7px 0}
+.chip .role{font-size:10.5px;background:var(--green);color:#fff;border-radius:10px;padding:1px 7px}
+.bar{height:10px;background:#eef3f0;border-radius:6px;overflow:hidden}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#46b985,#2e9e6b);border-radius:6px;transition:width .5s}
+.bar.amber>i{background:linear-gradient(90deg,#f7c35c,#f59e0b)}
+.bar.red>i{background:linear-gradient(90deg,#f08a8d,#e5484d)}
+.bar.blue>i{background:linear-gradient(90deg,#7aaef7,#3b82f6)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-size:12px;color:var(--ink-3);font-weight:700;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:11px 12px;border-bottom:1px solid #f0f4f2;vertical-align:middle}
+tr:hover td{background:#fafcfb}
+.searchbox{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 13px;width:260px}
+.searchbox input{border:none;outline:none;flex:1;background:transparent}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tab{padding:7px 15px;border-radius:20px;font-size:13px;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line)}
+.tab.active{background:var(--green);color:#fff;border-color:var(--green)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 20px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;font-weight:700;color:var(--ink-2)}
+.field label .req{color:var(--red)}
+.field input[type=text],.field input[type=date],.field input[type=datetime-local],.field select,.field textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;outline:none;background:#fff}
+.field input:focus,.field select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(46,158,107,.12)}
+.check-grid{display:flex;flex-wrap:wrap;gap:9px}
+.check-pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:10px;padding:8px 13px;font-size:13px;font-weight:600;background:#fff;cursor:pointer;user-select:none}
+.check-pill.on{background:var(--green-l);border-color:var(--green);color:var(--green-d)}
+.unit-checks{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.unit-check{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:12.5px;cursor:pointer;background:#fff}
+.unit-check.on{border-color:var(--green);background:var(--green-xl)}
+.unit-check b{display:block;font-size:13px}.unit-check small{color:var(--ink-3)}
+.switch{position:relative;width:42px;height:24px;background:#cfd9d4;border-radius:20px;transition:.2s;flex:none;cursor:pointer}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.switch.on{background:var(--green)}.switch.on::after{left:21px}
+/* 二维码 */
+.qr{display:grid;grid-template-columns:repeat(21,1fr);gap:1px;width:150px;height:150px;background:#fff;padding:8px;border:1px solid var(--line);border-radius:12px}
+.qr i{background:#1f2d28;border-radius:1px}.qr i.w{background:transparent}
+/* 热力图 */
+.heat{border-collapse:separate;border-spacing:3px;width:100%}
+.heat th{font-size:11.5px;text-align:center;padding:4px 2px;color:var(--ink-2)}
+.heat td{width:34px;height:27px;border-radius:6px;text-align:center;font-size:11px;font-weight:700;color:#fff;cursor:pointer;padding:0}
+.heat td.l0{background:#e9efec;color:var(--ink-3)}.heat td.l1{background:#cdebd9;color:#236b49}.heat td.l2{background:#8fd3ae;color:#14532d}.heat td.l3{background:#4fb583}.heat td.l4{background:#1f8a5b}
+.heat td.name{background:transparent;color:var(--ink-2);font-size:12px;text-align:left;cursor:default;white-space:nowrap;padding-left:6px}
+/* 月历 */
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .dow{text-align:center;font-size:12px;color:var(--ink-3);font-weight:700;padding:4px 0}
+.cal .day{aspect-ratio:1.25;border-radius:10px;background:#f6f9f7;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px;font-weight:700;gap:2px}
+.cal .day .c{font-size:10.5px;font-weight:600;color:var(--ink-2)}
+.cal .day.d0{background:#eef2f0;color:var(--ink-3)}.cal .day.d1{background:#dcefe5}.cal .day.d2{background:#bfe3cf}.cal .day.d3{background:#8fd3ae;color:#14532d}.cal .day.d4{background:#4fb583;color:#fff}
+.cal .day.today{outline:2px solid var(--amber);outline-offset:1px}
+/* 弹窗 */
+.overlay{position:fixed;inset:0;background:rgba(20,35,29,.45);z-index:60;display:none;align-items:center;justify-content:center;padding:30px}
+.overlay.show{display:flex}
+.modal{background:#fff;border-radius:16px;width:760px;max-width:100%;max-height:88vh;overflow-y:auto;box-shadow:0 18px 50px rgba(0,0,0,.25);animation:pop .18s ease}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+.modal-head{padding:17px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px;position:sticky;top:0;background:#fff;border-radius:16px 16px 0 0;z-index:2}
+.modal-head h3{font-size:16px;font-weight:800}.modal-head .x{margin-left:auto;font-size:20px;color:var(--ink-3);padding:4px 9px;border-radius:8px}.modal-head .x:hover{background:#f2f5f4}
+.modal-body{padding:20px 22px}.modal-foot{padding:14px 22px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:10px;position:sticky;bottom:0;background:#fff;border-radius:0 0 16px 16px}
+/* toast */
+.toasts{position:fixed;top:18px;right:22px;z-index:90;display:flex;flex-direction:column;gap:10px}
+.toast{background:#1f2d28;color:#fff;padding:11px 17px;border-radius:11px;font-size:13.5px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.22);animation:slide .25s ease;display:flex;gap:9px;align-items:center;max-width:380px}
+.toast.ok{background:var(--green-d)}.toast.warn{background:#9a6200}.toast.err{background:var(--red)}
+@keyframes slide{from{transform:translateX(30px);opacity:0}to{transform:none;opacity:1}}
+.muted{color:var(--ink-3);font-size:12.5px}.hint{font-size:12px;color:var(--ink-3);margin-top:6px}
+.kv{display:grid;grid-template-columns:110px 1fr;gap:9px 14px;font-size:13.5px}.kv dt{color:var(--ink-3)}.kv dd{font-weight:600}
+.mini-list{display:flex;flex-direction:column;gap:9px}
+.mini-row{display:flex;align-items:center;gap:11px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;background:#fbfdfc}
+.mini-row .grow{flex:1}.mini-row .t{font-weight:700;font-size:13.5px}.mini-row .s{font-size:12px;color:var(--ink-3)}
+.progress-line{display:flex;align-items:center;gap:11px;margin:9px 0}
+.progress-line .lab{width:150px;font-size:13px;font-weight:600;flex:none}
+.progress-line .bar{flex:1}.progress-line .v{width:52px;text-align:right;font-size:12.5px;font-weight:700;flex:none}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink-2);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.foot-note{position:fixed;right:14px;bottom:10px;z-index:40;font-size:11px;color:#9aa8a2;background:rgba(255,255,255,.85);padding:4px 10px;border-radius:14px;border:1px solid var(--line)}
+.two-col-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rule-card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fbfdfc}
+.rule-card h4{font-size:14px;margin-bottom:7px;display:flex;gap:8px;align-items:center}
+.rule-card p{font-size:12.5px;color:var(--ink-2)}
+.point-num{font-size:22px;font-weight:800;color:var(--green-d)}
+@media (max-width:1100px){.g5{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(2,1fr)}.g2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<!-- ============ 侧边导航 ============ -->
+<aside class="sidebar">
+  <div class="brand"><div class="logo">🐿️</div><div><b>松鼠英语 · 教师端</b><span>高保真交互原型 v1.1</span></div></div>
+  <div class="nav-group">
+    <div class="g-title">教学总览</div>
+    <button class="nav-item active" data-view="overview"><span class="ico">🏠</span>班级总览</button>
+    <button class="nav-item" data-view="progress"><span class="ico">📅</span>教学进度打卡</button>
+  </div>
+  <div class="nav-group">
+    <div class="g-title">教学组织</div>
+    <button class="nav-item" data-view="create"><span class="ico">➕</span>创建班级</button>
+    <button class="nav-item" data-view="homework"><span class="ico">📝</span>班级作业</button>
+    <button class="nav-item" data-view="assign"><span class="ico">🧩</span>作业布置</button>
+    <button class="nav-item" data-view="roster"><span class="ico">👥</span>学生名单</button>
+  </div>
+  <div class="nav-group">
+    <div class="g-title">学情与评价</div>
+    <button class="nav-item" data-view="dashboard"><span class="ico">📊</span>学情看板</button>
+    <button class="nav-item" data-view="calendar"><span class="ico">🗓️</span>学习日历</button>
+    <button class="nav-item" data-view="test"><span class="ico">📋</span>单词测评</button>
+    <button class="nav-item" data-view="student"><span class="ico">🧒</span>学生详情</button>
+  </div>
+  <div class="nav-group">
+    <div class="g-title">激励与系统</div>
+    <button class="nav-item" data-view="reward"><span class="ico">⭐</span>奖励激励</button>
+    <button class="nav-item" data-view="settings"><span class="ico">⚙️</span>设置</button>
+  </div>
+  <div class="side-foot">本地局域网原型 · 数据均为 mock<br>未改动 android 工程</div>
+</aside>
+
+<div class="main">
+  <header class="topbar">
+    <div><h1 id="pageTitle">班级总览</h1><div class="sub" id="pageSub">四（1）班 · 人教 PEP 三年级起点 · 教师 PC Web</div></div>
+    <div class="spacer"></div>
+    <div class="class-switch">🏫 班级
+      <select id="classSwitch" onchange="switchClass(this.value)">
+        <option value="4a1">四（1）班（4a 主教材）</option>
+        <option value="3a2">三（2）班（3a 主教材）</option>
+      </select>
+    </div>
+    <span class="sync-dot"><i></i>本地服务已连接（mock）</span>
+    <div class="avatar">王</div>
+  </header>
+
+  <main class="content">
+  <!-- ============ ① 班级总览 ============ -->
+  <section class="view active" id="view-overview">
+    <div class="grid g5" id="ovStats"></div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="card">
+        <h3>📈 作业完成率（当前批次）<span class="more" onclick="showView('homework')">全部作业 →</span></h3>
+        <div id="ovCompletion"></div>
+      </div>
+      <div class="card">
+        <h3>🔥 卡点 Top5（未达 Familiar 比例最高）<span class="more" onclick="showView('dashboard')">学情看板 →</span></h3>
+        <div id="ovTop5"></div>
+      </div>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <h3>📚 本班绑定教材（多册 · 跨学期）<span class="more" onclick="showView('progress')">教学进度 →</span></h3>
+        <div id="ovVolumes"></div>
+        <div class="hint">班级绑定册是作业与看板的权威上下文；学生本地自选册为自由练习（source=self），不锁死。</div>
+      </div>
+      <div class="card">
+        <h3>⚡ 快捷操作</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button class="btn btn-primary" onclick="showView('assign')">🧩 布置作业</button>
+          <button class="btn btn-ghost" onclick="showView('create')">➕ 创建班级</button>
+          <button class="btn btn-ghost" onclick="showView('roster')">👥 审批名单</button>
+          <button class="btn btn-ghost" onclick="showView('progress')">📅 教学打卡</button>
+          <button class="btn btn-ghost" onclick="showView('dashboard')">📊 学情看板</button>
+          <button class="btn btn-ghost" onclick="showView('calendar')">🗓️ 学习日历</button>
+        </div>
+        <div style="margin-top:14px;padding:12px 14px;background:var(--green-xl);border-radius:11px;font-size:13px">
+          📌 当前教学单元：<b>4a-U3 Places we live in</b> <span class="badge b-green">老师已打卡 2026-12-16</span>
+          <div class="hint" style="margin-top:5px">教师打卡＝教学推进动作；学生完成度＝学习事件汇总，两者分开统计。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ② 教学进度 ============ -->
+  <section class="view" id="view-progress">
+    <div class="card">
+      <h3>📅 教学进度与教师单元打卡
+        <span class="badge b-blue">教师打卡 ≠ 学生完成度</span>
+      </h3>
+      <div class="hint" style="margin-bottom:12px">按「册 → 单元」设置计划日期；点击 开始 / 完成 / 打卡 会记录教师教学动作与时间。学生完成度在右侧并列展示，来自作业与学习事件汇总。</div>
+      <div class="tabs" id="progVolTabs"></div>
+      <div id="progUnits"></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h3>🕘 教师打卡记录（TeacherCheckIn）</h3><div class="mini-list" id="progRecords"></div></div>
+      <div class="card"><h3>🧒 学生完成度（按单元汇总，mock）</h3><div id="progStudent"></div>
+        <div class="hint">数据来源：Submission / StudyEvent 聚合；教师打卡不代表学生已掌握。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ③ 创建班级 ============ -->
+  <section class="view" id="view-create">
+    <div class="card">
+      <h3>➕ 创建班级（年级 + 多册绑定 · 可跨学期）</h3>
+      <div class="form-grid">
+        <div class="field"><label>学校 <span class="req">*</span></label><input type="text" id="crSchool" value="周口市实验小学（mock）"></div>
+        <div class="field"><label>年级 <span class="req">*</span></label>
+          <select id="crGrade"><option value="">请选择年级</option><option>三年级</option><option selected>四年级</option><option>五年级</option><option>六年级</option></select>
+        </div>
+        <div class="field"><label>班级名称 <span class="req">*</span></label><input type="text" id="crName" placeholder="如：四（1）班" value="四（1）班"></div>
+        <div class="field"><label>教材版本</label><input type="text" value="人教版 PEP（三年级起点 · 2024 版）" disabled></div>
+        <div class="field full"><label>绑定教材册（多选，至少 1 册；可跨学期，如 4a+4b；6b 暂缺）<span class="req">*</span></label>
+          <div id="crVolumes" class="check-grid"></div>
+        </div>
+        <div class="field"><label>加入方式</label>
+          <div style="display:flex;align-items:center;gap:10px;padding-top:6px">
+            <div class="switch on" id="crApprovalSw" onclick="toggleSwitch(this)"></div>
+            <span id="crApprovalLab" style="font-size:13.5px;font-weight:700">教师审批（学生提交后需通过）</span>
+          </div>
+        </div>
+        <div class="field"><label>班级码有效期</label>
+          <select id="crValid"><option>1 天</option><option selected>7 天</option><option>30 天</option><option>长期有效</option></select>
+        </div>
+      </div>
+      <div style="margin-top:18px;display:flex;gap:12px">
+        <button class="btn btn-primary" onclick="submitCreateClass()">✅ 提交并生成班级码</button>
+        <button class="btn btn-ghost" onclick="resetCreateForm()">重置表单</button>
+      </div>
+    </div>
+    <div class="card" id="crResult" style="display:none">
+      <h3>🎉 班级创建成功（mock）</h3>
+      <div style="display:flex;gap:30px;align-items:center;flex-wrap:wrap">
+        <div style="text-align:center">
+          <div class="qr" id="crQr"></div>
+          <div class="hint" style="margin-top:6px">示意二维码 · 正式版本地生成 QR</div>
+        </div>
+        <div>
+          <div class="muted">6 位班级码（去除 0/O/1/I 易混字符）</div>
+          <div style="font-size:38px;font-weight:800;letter-spacing:8px;color:var(--green-d);margin:6px 0 12px" id="crCode">882614</div>
+          <button class="btn btn-primary" onclick="copyText(document.getElementById('crCode').textContent)">📋 复制班级码</button>
+          <button class="btn btn-ghost" onclick="showView('overview')">完成并进入班级总览 →</button>
+          <div class="hint" style="margin-top:10px">学生在 App 首页点「加入班级」，输入此码 + 昵称 + 座位号。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ④ 班级作业 ============ -->
+  <section class="view" id="view-homework">
+    <div class="card">
+      <h3>📝 班级作业 <span class="more" onclick="showView('assign')">＋ 布置新作业</span></h3>
+      <div class="tabs" id="hwTabs"></div>
+      <div id="hwList"></div>
+    </div>
+  </section>
+
+  <!-- ============ ⑤ 作业布置 ============ -->
+  <section class="view" id="view-assign">
+    <div class="card">
+      <h3>🧩 作业布置（册 → 单元 → 题型/条目）</h3>
+      <div class="form-grid">
+        <div class="field"><label>作业标题</label><input type="text" id="asgTitle" placeholder="默认：册 · 单元 · 题型"></div>
+        <div class="field"><label>选择册（volumeId）<span class="req">*</span></label>
+          <select id="asgVolume" onchange="renderAssignUnits()"></select>
+        </div>
+        <div class="field full"><label>选择单元（可多选，显示真实单元名与词数）<span class="req">*</span></label><div class="unit-checks" id="asgUnits"></div></div>
+        <div class="field"><label>内容范围</label>
+          <div class="check-grid">
+            <label class="check-pill on"><input type="radio" name="scope" checked> 整单元布置</label>
+            <label class="check-pill"><input type="radio" name="scope"> 勾选具体条目（P1）</label>
+          </div>
+        </div>
+        <div class="field"><label>截止时间 <span class="req">*</span></label><input type="datetime-local" id="asgDue" value="2026-12-18T20:00"></div>
+        <div class="field full"><label>题型多选（对齐学生端已有五功能 ×2）<span class="req">*</span></label><div class="check-grid" id="asgTypes"></div></div>
+        <div class="field"><label>布置班级</label>
+          <div class="check-grid"><label class="check-pill on"><input type="checkbox" checked> 四（1）班</label><label class="check-pill"><input type="checkbox"> 三（2）班</label></div>
+        </div>
+        <div class="field"><label>预计时长（按题量估算，可调）</label><input type="text" id="asgMinutes" value="约 12 分钟"></div>
+        <div class="field full">
+          <label style="display:flex;align-items:center;gap:10px;cursor:pointer">
+            <div class="switch" id="crossSw" onclick="toggleSwitch(this);toggleCrossVol()"></div>
+            <span>允许跨册临时作业（选择非本班绑定册，作业打「跨册临时作业」标，不计入绑定册单元进度）</span>
+          </label>
+          <select id="asgCrossVol" style="margin-top:8px;display:none;max-width:260px"></select>
+        </div>
+      </div>
+      <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+        <button class="btn btn-primary" onclick="submitAssignment()">🚀 发布作业</button>
+        <span class="muted" id="asgEstimate">请先选择册、单元与题型</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>📋 作业列表（发布后即时出现在顶部，mock 内存）</h3>
+      <div id="asgList"></div>
+    </div>
+  </section>
+
+  <!-- ============ ⑥ 学生名单 ============ -->
+  <section class="view" id="view-roster">
+    <div class="card">
+      <h3>👥 学生名单（四（1）班 · 16 已加入 / 3 待审批 / 1 已移出）</h3>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
+        <div class="searchbox">🔍<input id="rosterSearch" placeholder="搜索昵称 / 座位号 / deviceId 尾号" oninput="renderRoster()"></div>
+        <div class="tabs" style="margin:0" id="rosterTabs"></div>
+        <div style="margin-left:auto"><button class="btn btn-ghost btn-sm" onclick="toast('已导出名单 CSV（mock，正式版本地生成）','ok')">⬇️ 导出 CSV</button></div>
+      </div>
+      <table>
+        <thead><tr><th>座位号</th><th>昵称</th><th>状态</th><th>最近活跃</th><th>掌握度</th><th>设备（脱敏）</th><th>操作</th></tr></thead>
+        <tbody id="rosterBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ============ ⑦ 学情看板 ============ -->
+  <section class="view" id="view-dashboard">
+    <div class="card">
+      <h3>📊 班级学情看板
+        <select id="dashVol" style="margin-left:10px;border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-weight:700" onchange="renderDashboard()"></select>
+        <span class="more" onclick="toast('时间范围切换为「近 7 天」（mock）','ok')">近 7 天 ▾</span>
+      </h3>
+      <div class="grid g4" id="dashKpis"></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h3>📊 掌握度分布（0–4 档，当前册）</h3><div id="dashDist"></div>
+        <div class="legend"><span><i style="background:#e9efec"></i>0 未尝试</span><span><i style="background:#cdebd9"></i>1 尝试过</span><span><i style="background:#8fd3ae"></i>2 熟悉</span><span><i style="background:#4fb583"></i>3 熟练</span><span><i style="background:#1f8a5b"></i>4 掌握</span></div>
+      </div>
+      <div class="card"><h3>🔁 错题回流率 / 作业完成 / 活跃</h3><div id="dashSide"></div></div>
+    </div>
+    <div class="card">
+      <h3>🔥 学生 × 单元热力图（列＝册-单元，点击学生格看详情，点列头看单元下钻）</h3>
+      <div style="overflow-x:auto"><table class="heat" id="dashHeat"></table></div>
+      <div class="hint">色阶＝masteryLevel 0–4（演示口径）；skill 层落地后单元为 skill 聚合容器。</div>
+    </div>
+  </section>
+
+  <!-- ============ ⑧ 学习日历 ============ -->
+  <section class="view" id="view-calendar">
+    <div class="grid g2">
+      <div class="card">
+        <h3>🗓️ 学生学习打卡（2026 年 12 月 · 班级打卡率色阶）</h3>
+        <div class="cal" id="calGrid"></div>
+        <div class="legend"><span><i style="background:#eef2f0"></i>0 人</span><span><i style="background:#dcefe5"></i>少</span><span><i style="background:#bfe3cf"></i>中</span><span><i style="background:#8fd3ae"></i>多</span><span><i style="background:#4fb583"></i>满</span></div>
+      </div>
+      <div class="card">
+        <h3>🏆 连续学习天数榜（mock）</h3>
+        <div class="mini-list" id="calStreak"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>🔔 今日未打卡学生（可一键提醒，mock 站内通知）</h3>
+      <div class="mini-list" id="calUnchecked"></div>
+    </div>
+    <div class="card">
+      <h3>👩‍🏫 教师单元教学打卡（与学生打卡分离）<span class="more" onclick="showView('progress')">去教学进度 →</span></h3>
+      <div class="mini-list" id="calTeacher"></div>
+      <div class="hint">教师打卡＝教学推进动作（TeacherCheckIn）；学生打卡＝学习事件汇总，两者不混用。</div>
+    </div>
+  </section>
+
+  <!-- ============ ⑨ 单词测评 ============ -->
+  <section class="view" id="view-test">
+    <div class="card">
+      <h3>📋 发起单词测评（定级测 / 单元测）</h3>
+      <div class="form-grid">
+        <div class="field"><label>测评类型</label>
+          <div class="check-grid">
+            <label class="check-pill on"><input type="radio" name="testType" value="placement" checked> 定级测（入班建议册，不锁册）</label>
+            <label class="check-pill"><input type="radio" name="testType" value="unit"> 单元测（按册→单元）</label>
+          </div>
+        </div>
+        <div class="field"><label>选择册</label><select id="testVol"></select></div>
+        <div class="field"><label>单元（单元测必选）</label><select id="testUnit"></select></div>
+        <div class="field"><label>题量</label><select id="testCount"><option>20 题</option><option selected>30 题</option><option>50 题</option></select></div>
+        <div class="field"><label>截止时间</label><input type="datetime-local" value="2026-12-20T20:00"></div>
+        <div class="field"><label>布置班级</label><select><option>四（1）班</option><option>三（2）班</option></select></div>
+      </div>
+      <div style="margin-top:16px"><button class="btn btn-primary" onclick="submitTest()">🚀 发起测评</button>
+        <span class="hint" style="margin-left:12px">测评结果进班级掌握度（source=test），不直接改写学生 FSRS 复习队列。</span></div>
+    </div>
+    <div class="grid g2">
+      <div class="card"><h3>📊 最近测评成绩分布（mock）</h3><div id="testDist"></div></div>
+      <div class="card"><h3>📚 测评记录</h3><div class="mini-list" id="testList"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ ⑩ 学生详情 ============ -->
+  <section class="view" id="view-student">
+    <div class="card">
+      <h3>🧒 学生详情
+        <select id="stuSelect" style="margin-left:10px;border:1px solid var(--line);border-radius:9px;padding:6px 10px;font-weight:700" onchange="renderStudent()"></select>
+      </h3>
+      <div id="stuDetail"></div>
+    </div>
+  </section>
+
+  <!-- ============ ⑪ 奖励激励 ============ -->
+  <section class="view" id="view-reward">
+    <div class="card" style="background:linear-gradient(120deg,#fff8e8,#fffdf7);border-color:#f3ddb0">
+      <h3>⭐ 奖励激励（可选模块 · 纯本地）</h3>
+      <div style="font-size:14px;font-weight:800;color:#9a6200">🛡️ 纯本地激励 · 无付费钻石 · 无诱导分享 · 奖励与掌握度分离</div>
+      <div class="hint">竞品「邀请好友得钻石」banner 明确不抄；不做现金、不做跨班付费榜。</div>
+      <div style="display:flex;align-items:center;gap:12px;margin-top:14px">
+        <div class="switch" id="rankSw" onclick="toggleRewardRank()"></div>
+        <b id="rankLab" style="font-size:14px">班级榜：默认关闭（开启后仅本班内展示）</b>
+      </div>
+    </div>
+    <div class="grid g4">
+      <div class="rule-card"><h4>📝 完成作业</h4><p>每完成 1 份班级作业 +10 星；按时提交额外 +2。</p></div>
+      <div class="rule-card"><h4>🔥 连续打卡</h4><p>连续学习打卡 3 天 +5 星，7 天获「坚持小松鼠」徽章。</p></div>
+      <div class="rule-card"><h4>✏️ 错题订正</h4><p>错题复习并答对 +3 星/题；连续 2 次复习正确毕业。</p></div>
+      <div class="rule-card"><h4>📈 测评进步</h4><p>单元测较上次进步 +8 星；教师表扬 +2 星。</p></div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>🏅 本班星星/徽章榜（mock，班级榜关闭时学生端不展示排名）</h3>
+      <table><thead><tr><th>排名</th><th>昵称</th><th>星星</th><th>徽章</th><th>连续天数</th></tr></thead><tbody id="rewardBody"></tbody></table>
+    </div>
+  </section>
+
+  <!-- ============ ⑫ 设置 ============ -->
+  <section class="view" id="view-settings">
+    <div class="grid g2">
+      <div class="card">
+        <h3>🔑 班级码策略</h3>
+        <div class="kv">
+          <dt>当前班级码</dt><dd><span id="setCode" style="font-size:22px;letter-spacing:5px;color:var(--green-d)">882614</span>
+            <button class="btn btn-ghost btn-sm" style="margin-left:10px" onclick="copyText(document.getElementById('setCode').textContent)">复制</button></dd>
+          <dt>有效期</dt><dd><select style="border:1px solid var(--line);border-radius:8px;padding:6px 10px"><option>7 天</option><option>1 天</option><option>30 天</option><option>长期</option></select></dd>
+          <dt>加入方式</dt><dd><div style="display:flex;align-items:center;gap:9px"><div class="switch on" onclick="toggleSwitch(this)"></div>教师审批</div></dd>
+          <dt>轮换班级码</dt><dd><button class="btn btn-warn btn-sm" onclick="rotateCode()">🔄 轮换（旧码立即失效）</button></dd>
+        </div>
+        <div class="hint">轮换不影响已加入学生；新学生须使用新码。正式版轮换需二次确认并留痕 codeRotatedAt。</div>
+      </div>
+      <div class="card">
+        <h3>🗄️ 数据导出与删除（本地，不上云）</h3>
+        <div class="mini-list">
+          <div class="mini-row"><div class="grow"><div class="t">导出班级数据</div><div class="s">名单 / 作业 / 成绩 / 学习事件聚合（CSV·JSON）</div></div><button class="btn btn-ghost btn-sm" onclick="toast('导出任务已创建（mock，正式版本地生成文件）','ok')">导出</button></div>
+          <div class="mini-row"><div class="grow"><div class="t">导出学情报告</div><div class="s">PDF / Excel（P1）</div></div><button class="btn btn-ghost btn-sm" onclick="toast('学情报告导出（mock）','ok')">导出</button></div>
+          <div class="mini-row" style="border-color:#f3c9ca;background:#fffafa"><div class="grow"><div class="t" style="color:var(--red)">删除班级数据</div><div class="s">正式版需输入班级名二次确认，软删除并保留备份；原型不会真删。</div></div><button class="btn btn-danger btn-sm" onclick="deleteData()">删除</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>👤 教师账号（mock）</h3>
+      <div class="form-grid">
+        <div class="field"><label>姓名</label><input type="text" value="王老师"></div>
+        <div class="field"><label>工号</label><input type="text" value="T-2026-001"></div>
+        <div class="field"><label>新密码</label><input type="password" placeholder="留空则不修改"></div>
+        <div class="field"><label>确认新密码</label><input type="password" placeholder="再次输入"></div>
+      </div>
+      <div style="margin-top:14px"><button class="btn btn-primary" onclick="saveTeacher()">保存账号修改</button></div>
+    </div>
+    <div class="card">
+      <h3>🧩 服务与同步（P1/P2）</h3>
+      <div class="kv">
+        <dt>本地服务</dt><dd>http://127.0.0.1:8080（mock 已连接）</dd>
+        <dt>局域网地址</dt><dd>http://192.168.1.20:8080（学生平板同 Wi-Fi 访问）</dd>
+        <dt>中枢形态</dt><dd>Kolibri 优先验证 / 自建 FastAPI+SQLite 兜底（共用契约，学生端无感切换）</dd>
+        <dt>数据存储</dt><dd>教师机本地 SQLite，不经过外网；断网可在局域网内使用</dd>
+      </div>
+    </div>
+  </section>
+  </main>
+</div>
+
+<div class="foot-note">高保真交互原型 · 数据均为演示 · 非最终视觉 · 未改动 android 工程</div>
+<div class="toasts" id="toasts"></div>
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeModal()"><div class="modal" id="modalBox"></div></div>
+
+<script>
+/* ================= 基础数据（照抄 volumes.json 真实册单元） ================= */
+const VOLUMES=[
+ {id:'3a',label:'3a 三年级上册',grade:3,term:'上',count:107,units:[['U1','Making friends',15],['U2','Different families',19],['U3','Our animal friends',22],['U4','Plants around us',18],['U5','The colourful world',17],['U6','Useful numbers',16]]},
+ {id:'3b',label:'3b 三年级下册',grade:3,term:'下',count:114,units:[['U1','Meeting new people',23],['U2','Expressing yourself',24],['U3','Learning better',20],['U4','Healthy food',17],['U5','Old toys',17],['U6','Numbers in life',13]]},
+ {id:'4a',label:'4a 四年级上册',grade:4,term:'上',count:110,units:[['U1','Helping at home',19],['U2','My friends',14],['U3','Places we live in',18],['U4','Helping in the community',13],['U5','The weather and us',25],['U6','Changing for the seasons',21]]},
+ {id:'4b',label:'4b 四年级下册',grade:4,term:'下',count:111,units:[['U1','Class rules',23],['U2','Family rules',22],['U3','Time for school',14],['U4','Going shopping',21],['U5','Farms and us',13],['U6','From farm to table',18]]},
+ {id:'5a',label:'5a 五年级上册',grade:5,term:'上',count:119,units:[['U1','Different friends',18],['U2','My feelings',17],['U3','Work and play',20],['U4','Healthy habits',21],['U5','Food we eat',20],['U6','Nature and us',23]]},
+ {id:'5b',label:'5b 五年级下册',grade:5,term:'下',count:141,units:[['U1','Following the rules',16],['U2','Our community',27],['U3','Life in different seasons',32],['U4','My hometown',30],['U5','Travelling around',15],['U6','Making a travel plan',21]]},
+ {id:'6a',label:'6a 六年级上册',grade:6,term:'上',count:131,units:[['U1','Amazing places',26],['U2','Getting together',25],['U3','Healthy life',20],['U4','Managing money well',17],['U5','Exploring space',29],['U6','Energy, nature and us',14]]}
+];
+const TYPES=['单词跟读','看图识词','看词识图','单词挖空','单词听写','短语双语跟读','看图识短语','看短语识图','短语挖空选词','短语听写排序'];
+const NAMES=['李一诺','王梓涵','张浩然','刘思彤','陈雨泽','杨欣怡','赵宇航','黄诗涵','周子墨','吴佳琪','徐若曦','孙铭泽','马艺涵','朱俊熙','胡可欣','郭沐宸','林梦瑶','何俊杰','高语桐','罗天佑'];
+const state={
+  class:{name:'四（1）班',code:'882614',bound:[{v:'4a',r:'主教材'},{v:'3b',r:'复习'},{v:'4b',r:'预习'}]},
+  roster:[],
+  assignments:[
+    {id:'a1',title:'4a · U3 · 单词听写',vol:'4a',unit:'U3',type:'单词听写',due:'2026-12-18 20:00',status:'in_progress',sub:9,total:16,avg:78,cross:false},
+    {id:'a2',title:'4a · U3 · 看图识词',vol:'4a',unit:'U3',type:'看图识词',due:'2026-12-17 20:00',status:'submitted',sub:16,total:16,avg:82,cross:false},
+    {id:'a3',title:'4a · U2 · 短语双语跟读',vol:'4a',unit:'U2',type:'短语双语跟读',due:'2026-12-16 20:00',status:'graded',sub:16,total:16,avg:85,cross:false},
+    {id:'a4',title:'3b · U1 · 单词挖空（跨册复习）',vol:'3b',unit:'U1',type:'单词挖空',due:'2026-12-15 20:00',status:'overdue',sub:10,total:16,avg:64,cross:true},
+    {id:'a5',title:'4a · U4 · 看词识图',vol:'4a',unit:'U4',type:'看词识图',due:'2026-12-20 20:00',status:'published',sub:0,total:16,avg:null,cross:false}
+  ],
+  tests:[
+    {id:'t1',name:'4a-U3 单元测',type:'单元测',vol:'4a',unit:'U3',due:'2026-12-15 20:00',sub:15,total:16,avg:76,status:'已批改'},
+    {id:'t2',name:'定级测（3a–6a 范围）',type:'定级测',vol:'4a',unit:'全部',due:'2026-12-10 20:00',sub:16,total:16,avg:71,status:'已批改'}
+  ],
+  checkins:[
+    {t:'2026-12-16 10:22',text:'4a-U3 Places we live in · 完成打卡',who:'王老师'},
+    {t:'2026-12-15 09:05',text:'4a-U3 Places we live in · 开始打卡',who:'王老师'},
+    {t:'2026-12-12 10:40',text:'4a-U2 My friends · 完成打卡',who:'王老师'},
+    {t:'2026-12-10 09:12',text:'4a-U2 My friends · 开始打卡',who:'王老师'},
+    {t:'2026-12-08 10:03',text:'4a-U1 Helping at home · 完成打卡',who:'王老师'}
+  ],
+  progVol:'4a',
+  prog:{
+    '4a':[['U1','done','2026-12-08'],['U2','done','2026-12-12'],['U3','doing','2026-12-16'],['U4','planned','2026-12-22'],['U5','planned','2026-12-29'],['U6','planned','2027-01-05']],
+    '3b':[['U1','done','2026-12-15'],['U2','planned','2026-12-23'],['U3','planned','2026-12-30'],['U4','planned','2027-01-06'],['U5','planned','2027-01-13'],['U6','planned','2027-01-20']],
+    '4b':[['U1','planned','2027-02-23'],['U2','planned','2027-03-02'],['U3','planned','2027-03-09'],['U4','planned','2027-03-16'],['U5','planned','2027-03-23'],['U6','planned','2027-03-30']]
+  },
+  rosterFilter:'all', rosterQ:'', selectedSeat:1, rewardOn:false
+};
+/* 生成 20 名学生：16 active / 3 pending / 1 removed */
+(function initRoster(){
+  const pending=new Set([3,7,12]), removed=new Set([18]);
+  for(let s=1;s<=20;s++){
+    const st=pending.has(s)?'pending':removed.has(s)?'removed':'active';
+    const mas=st==='active'?40+((s*13)%55):st==='pending'?0:35;
+    state.roster.push({seat:s,name:NAMES[s-1],status:st,last:st==='active'?`${(s*7)%23+1} 小时前`:st==='pending'?'待审批':'已移出',mastery:mas,device:st==='active'?`HUAWEI MatePad · 尾号 ${String(1000+s*37).slice(-4)}`:'—'});
+  }
+})();
+
+/* ================= 通用 ================= */
+const $=s=>document.querySelector(s);
+function showView(id){
+  document.querySelectorAll('.nav-item').forEach(b=>b.classList.toggle('active',b.dataset.view===id));
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id==='view-'+id));
+  const titles={overview:['班级总览','四（1）班 · 人教 PEP 三年级起点 · 教师 PC Web'],progress:['教学进度打卡','教师单元打卡 vs 学生完成度'],create:['创建班级','年级 + 多册绑定 + 班级码'],homework:['班级作业','作业生命周期与批改'],assign:['作业布置','册 → 单元 → 题型/条目'],roster:['学生名单','审批 / 座位号 / 重置 / 移出'],dashboard:['学情看板','册 → 单元 → 学生下钻'],calendar:['学习日历','学生打卡与教师打卡分离'],test:['单词测评','定级测 / 单元测'],student:['学生详情','掌握度 / 错题 / 作业 / 同步'],reward:['奖励激励','纯本地 · 无付费 · 榜默认关'],settings:['设置','班级码 / 数据 / 账号']};
+  $('#pageTitle').textContent=titles[id][0];$('#pageSub').textContent=titles[id][1];
+  window.scrollTo(0,0);
+  if(id==='overview')renderOverview();
+  if(id==='progress')renderProgress();
+  if(id==='homework')renderHomework();
+  if(id==='roster')renderRoster();
+  if(id==='dashboard')renderDashboard();
+  if(id==='calendar')renderCalendar();
+  if(id==='test')renderTest();
+  if(id==='student')renderStudent();
+  if(id==='reward')renderReward();
+  if(id==='settings')renderSettings();
+}
+document.querySelectorAll('.nav-item').forEach(b=>b.onclick=()=>showView(b.dataset.view));
+function toast(msg,type='ok'){
+  const d=document.createElement('div');d.className='toast '+type;d.innerHTML=`<span>${type==='ok'?'✅':type==='err'?'⚠️':'ℹ️'}</span><span>${msg}</span>`;
+  $('#toasts').appendChild(d);setTimeout(()=>{d.style.opacity='0';d.style.transition='.3s';setTimeout(()=>d.remove(),320)},2600);
+}
+function openModal(html){$('#modalBox').innerHTML=html;$('#overlay').classList.add('show')}
+function closeModal(){$('#overlay').classList.remove('show')}
+function confirmDialog(title,msg,onOk,danger){
+  openModal(`<div class="modal-head"><h3>${title}</h3><button class="x" onclick="closeModal()">✕</button></div>
+  <div class="modal-body"><p style="font-size:14px;line-height:1.8">${msg}</p></div>
+  <div class="modal-foot"><button class="btn btn-ghost" onclick="closeModal()">取消</button>
+  <button class="btn ${danger?'btn-danger':'btn-primary'}" id="cfOk">确认</button></div>`);
+  $('#cfOk').onclick=()=>{closeModal();onOk&&onOk()};
+}
+function copyText(t){
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(()=>toast('已复制：'+t)).catch(()=>fallbackCopy(t));}
+  else fallbackCopy(t);
+}
+function fallbackCopy(t){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('已复制：'+t)}catch(e){toast('复制失败，请手动选择文本复制','err')}ta.remove();}
+function toggleSwitch(el){el.classList.toggle('on');}
+function qrHTML(seed){
+  let h=0;for(const c of seed)h=(h*31+c.charCodeAt(0))>>>0;
+  const cells=[];const N=21;
+  const finder=(r,c)=>{const inF=(r<7&&c<7)||(r<7&&c>=N-7)||(r>=N-7&&c<7);if(!inF)return null;
+    const lr=r<7?r:r-(N-7),lc=c<7?c:c-(N-7);
+    const edge=lr===0||lr===6||lc===0||lc===6,core=lr>=2&&lr<=4&&lc>=2&&lc<=4;return edge||core;};
+  for(let r=0;r<N;r++)for(let c=0;c<N;c++){const f=finder(r,c);let on;
+    if(f!==null)on=f;else{h=(h*1103515245+12345)>>>0;on=(h%100)<48;}
+    cells.push(`<i class="${on?'':'w'}"></i>`);}
+  return cells.join('');
+}
+function statusBadge(s){const m={published:['b-gray','待完成'],in_progress:['b-blue','进行中'],submitted:['b-amber','已提交'],graded:['b-green','已批改'],overdue:['b-red','逾期']};const[x,t]=m[s]||m.published;return `<span class="badge ${x}">${t}</span>`;}
+function volLabel(id){const v=VOLUMES.find(v=>v.id===id);return v?v.label:id;}
+
+/* ================= ① 总览 ================= */
+function renderOverview(){
+  const active=state.roster.filter(s=>s.status==='active').length;
+  const pend=state.roster.filter(s=>s.status==='pending').length;
+  const today=state.assignments.filter(a=>['published','in_progress','submitted'].includes(a.status)).length;
+  $('#ovStats').innerHTML=[
+    ['👥','在册学生',active+'<small> 人</small>',`待审批 ${pend} 人`,''],
+    ['📝','今日作业',today+'<small> 份</small>','2 份进行中',''],
+    ['📈','平均掌握度','68<small>%</small>','较上周 +4%',''],
+    ['✅','作业完成率','76<small>%</small>','按时率 81%',''],
+    ['🔔','待办事项',pend+2+'<small> 项</small>','审批 3 · 催交 2','']
+  ].map(([ic,l,n,d])=>`<div class="stat"><div class="ico-b">${ic}</div><div class="lab">${l}</div><div class="num">${n}</div><div class="delta">${d}</div></div>`).join('');
+  const comp=[['已提交/已批改',13,16,''],['进行中',2,16,'blue'],['未开始',1,16,'amber']];
+  $('#ovCompletion').innerHTML=comp.map(([l,v,t,c])=>`<div class="progress-line"><span class="lab">${l}</span><div class="bar ${c}"><i style="width:${v/t*100}%"></i></div><span class="v">${v}/${t}</span></div>`).join('')
+    +`<div class="hint">按当前批次作业聚合（mock）；逾期 1 份见「班级作业」。</div>`;
+  const top=[['4a-U3 Places we live in',62],['4a-U2 My friends',48],['3b-U1 Meeting new people',41],['4a-U4 Helping in the community',33],['4a-U1 Helping at home',27]];
+  $('#ovTop5').innerHTML=top.map(([n,v],i)=>`<div class="progress-line"><span class="lab" style="width:210px">${i+1}. ${n}</span><div class="bar red"><i style="width:${v}%"></i></div><span class="v">${v}%</span></div>`).join('')
+    +`<div class="hint">未达 Familiar（masteryLevel&lt;2）比例；点击「学情看板」可下钻单元。</div>`;
+  $('#ovVolumes').innerHTML=state.class.bound.map(b=>`<span class="chip">${volLabel(b.v)}<span class="role">${b.r}</span></span>`).join('')
+    +`<div class="hint" style="margin-top:8px">班级绑定册＝作业/看板权威上下文；学生自选册为自由练习（source=self）。</div>`;
+}
+
+/* ================= ② 教学进度 ================= */
+function renderProgress(){
+  $('#progVolTabs').innerHTML=state.class.bound.map(b=>`<button class="tab ${state.progVol===b.v?'active':''}" onclick="state.progVol='${b.v}';renderProgress()">${volLabel(b.v)} · ${b.r}</button>`).join('');
+  const rows=state.prog[state.progVol]||[];
+  const stMap={planned:['b-gray','未开始'],doing:['b-blue','进行中'],done:['b-green','已完成']};
+  $('#progUnits').innerHTML=rows.map(([u,st,plan])=>{
+    const v=VOLUMES.find(x=>x.id===state.progVol),uinfo=v.units.find(x=>x[0]===u);
+    return `<div class="mini-row" style="margin-bottom:10px">
+      <div style="width:150px"><b>${state.progVol}-${u}</b><div class="s">${uinfo?uinfo[1]:''} · ${uinfo?uinfo[2]:''}词</div></div>
+      <div style="width:120px" class="muted">计划 ${plan}</div>
+      <span class="badge ${stMap[st][0]}">${stMap[st][1]}</span>
+      <div class="grow"></div>
+      ${st==='planned'?`<button class="btn btn-ghost btn-sm" onclick="progAction('${u}','start')">▶️ 开始</button>`:''}
+      ${st==='doing'?`<button class="btn btn-primary btn-sm" onclick="progAction('${u}','done')">✅ 完成</button>`:''}
+      <button class="btn btn-warn btn-sm" onclick="progCheckIn('${u}')">📌 打卡</button>
+    </div>`;
+  }).join('');
+  $('#progRecords').innerHTML=state.checkins.map(c=>`<div class="mini-row"><span>🕘</span><div class="grow"><div class="t">${c.text}</div><div class="s">${c.who} · ${c.t}</div></div></div>`).join('');
+  const stu=[['4a-U1',16,16],['4a-U2',15,16],['4a-U3',12,16],['4a-U4',0,16],['4a-U5',0,16],['4a-U6',0,16]];
+  $('#progStudent').innerHTML=stu.map(([u,d,t])=>`<div class="progress-line"><span class="lab">${u}</span><div class="bar ${d/t<0.5?'amber':''}"><i style="width:${d/t*100}%"></i></div><span class="v">${d}/${t}</span></div>`).join('');
+}
+function progAction(u,act){
+  const row=state.prog[state.progVol].find(r=>r[0]===u);if(!row)return;
+  row[1]=act==='start'?'doing':'done';
+  toast(`${state.progVol}-${u} 已${act==='start'?'开始':'完成'}（mock）`);renderProgress();
+}
+function progCheckIn(u){
+  const now=new Date();const ts=`2026-12-17 ${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}`;
+  state.checkins.unshift({t:ts,text:`${state.progVol}-${u} · 教师打卡`,who:'王老师'});
+  toast(`已记录教师打卡：${state.progVol}-${u}（时间 ${ts}）`);renderProgress();
+}
+
+/* ================= ③ 创建班级 ================= */
+function renderCreateVolumes(){
+  $('#crVolumes').innerHTML=VOLUMES.map(v=>`<label class="check-pill" style="flex-direction:column;align-items:flex-start;gap:5px;min-width:190px">
+    <span style="display:flex;align-items:center;gap:8px"><input type="checkbox" class="cr-vol" value="${v.id}" onchange="onCrVolChange(this)"> ${v.label}</span>
+    <select class="cr-role" disabled style="margin-left:24px;border:1px solid var(--line);border-radius:8px;padding:4px 8px;font-size:12px">
+      <option value="main">主教材</option><option value="review">复习</option><option value="preview">预习</option>
+    </select></label>`).join('');
+}
+function onCrVolChange(cb){const sel=cb.closest('label').querySelector('.cr-role');sel.disabled=!cb.checked;cb.closest('label').classList.toggle('on',cb.checked);}
+function submitCreateClass(){
+  const grade=$('#crGrade').value,name=$('#crName').value.trim();
+  const checked=[...document.querySelectorAll('.cr-vol:checked')];
+  if(!grade)return toast('请选择年级','err');if(!name)return toast('请填写班级名称','err');if(!checked.length)return toast('请至少绑定一册教材','err');
+  const code=genCode();$('#crCode').textContent=code;$('#crQr').innerHTML=qrHTML(code);
+  $('#crResult').style.display='block';toast('班级创建成功（mock）');
+  $('#crResult').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function resetCreateForm(){$('#crName').value='';$('#crGrade').value='';document.querySelectorAll('.cr-vol').forEach(c=>{c.checked=false;c.closest('label').classList.remove('on');c.closest('label').querySelector('.cr-role').disabled=true});$('#crResult').style.display='none';}
+function genCode(){const A='23456789ABCDEFGHJKLMNPQRSTUVWXYZ';let s='';for(let i=0;i<6;i++)s+=A[Math.floor(Math.random()*A.length)];return s;}
+
+/* ================= ④ 班级作业 ================= */
+let hwFilter='all';
+function renderHomework(){
+  const tabs=[['all','全部'],['published','待完成'],['in_progress','进行中'],['submitted','已提交'],['graded','已批改'],['overdue','逾期']];
+  $('#hwTabs').innerHTML=tabs.map(([k,t])=>`<button class="tab ${hwFilter===k?'active':''}" onclick="hwFilter='${k}';renderHomework()">${t}</button>`).join('');
+  const list=state.assignments.filter(a=>hwFilter==='all'||a.status===hwFilter);
+  $('#hwList').innerHTML=list.length?list.map(a=>`
+    <div class="mini-row" style="margin-bottom:11px;cursor:pointer" onclick="openHomework('${a.id}')">
+      <div style="font-size:22px">${a.cross?'🔁':'📝'}</div>
+      <div class="grow"><div class="t">${a.title} ${a.cross?'<span class="badge b-amber">跨册临时作业</span>':''}</div>
+      <div class="s">截止 ${a.due} · ${a.type} · 四（1）班</div></div>
+      <div style="width:150px"><div class="bar ${a.status==='overdue'?'red':''}"><i style="width:${a.total?a.sub/a.total*100:0}%"></i></div>
+      <div class="s" style="margin-top:3px">${a.sub}/${a.total} 提交${a.avg?` · 均分 ${a.avg}`:''}</div></div>
+      ${statusBadge(a.status)}
+      <button class="btn btn-ghost btn-sm" onclick="event.stopPropagation();openHomework('${a.id}')">详情/批改</button>
+    </div>`).join(''):'<div class="muted" style="padding:24px;text-align:center">该状态下暂无作业</div>';
+}
+function openHomework(id){
+  const a=state.assignments.find(x=>x.id===id);if(!a)return;
+  const active=state.roster.filter(s=>s.status==='active');
+  const rows=active.map((s,i)=>{
+    const done=(i*7+parseInt(id.slice(1))*3)%10< a.sub/ a.total*10;
+    const score=done?55+((s.seat*11)%43):null;
+    const st=!done?'未提交':(a.status==='graded'||a.status==='submitted'?'已提交':'进行中');
+    return `<tr><td>${s.seat}</td><td>${s.name}</td><td><span class="badge ${done?'b-green':'b-gray'}">${st}</span></td><td>${score??'—'}</td><td>${done?`${3+((s.seat*3)%9)} 分钟`:'—'}</td><td>${done?`<button class="btn btn-ghost btn-sm" onclick="toast('打开 ${s.name} 的作答详情（mock）')">批改</button>`:'<button class="btn btn-warn btn-sm" onclick="toast(\'已向 '+s.name+' 发送催交提醒（mock）\')">催交</button>'}</td></tr>`;
+  }).join('');
+  openModal(`<div class="modal-head"><h3>${a.title}</h3><button class="x" onclick="closeModal()">✕</button></div>
+  <div class="modal-body">
+    <div class="kv" style="margin-bottom:14px">
+      <dt>状态</dt><dd>${statusBadge(a.status)} ${a.cross?'<span class="badge b-amber">跨册临时作业</span>':''}</dd>
+      <dt>截止时间</dt><dd>${a.due}</dd><dt>提交进度</dt><dd>${a.sub}/${a.total} · 均分 ${a.avg??'—'}</dd>
+    </div>
+    <table><thead><tr><th>座位</th><th>学生</th><th>状态</th><th>得分</th><th>用时</th><th>操作</th></tr></thead><tbody>${rows}</tbody></table>
+  </div>
+  <div class="modal-foot"><button class="btn btn-ghost" onclick="closeModal()">关闭</button>
+  <button class="btn btn-warn" onclick="toast('已向全部未交学生发送催交（mock 站内通知）','ok')">📣 一键催交未交学生</button>
+  <button class="btn btn-primary" onclick="toast('成绩已导出 CSV（mock）','ok')">导出成绩</button></div>`);
+}
+
+/* ================= ⑤ 作业布置 ================= */
+function renderAssignVolumes(){
+  $('#asgVolume').innerHTML=VOLUMES.map(v=>`<option value="${v.id}">${v.label}</option>`).join('');
+  $('#asgCrossVol').innerHTML=VOLUMES.map(v=>`<option value="${v.id}">${v.label}</option>`).join('');
+  $('#asgTypes').innerHTML=TYPES.map(t=>`<label class="check-pill"><input type="checkbox" class="atype" value="${t}" onchange="updateEstimate()"> ${t}</label>`).join('');
+  renderAssignUnits();
+}
+function renderAssignUnits(){
+  const v=VOLUMES.find(x=>x.id===$('#asgVolume').value);
+  $('#asgUnits').innerHTML=v.units.map(([c,t,n])=>`<label class="unit-check"><input type="checkbox" class="ucheck" value="${c}" onchange="updateEstimate()"><span><b>${v.id}-${c} ${t}</b><small>${n} 词</small></span></label>`).join('');
+  updateEstimate();
+}
+function toggleCrossVol(){$('#asgCrossVol').style.display=$('#crossSw').classList.contains('on')?'block':'none';}
+function updateEstimate(){
+  const u=document.querySelectorAll('.ucheck:checked').length,t=document.querySelectorAll('.atype:checked').length;
+  const m=u*t*4;
+  $('#asgEstimate').textContent=(u&&t)?`已选 ${u} 个单元 × ${t} 种题型 · 预计约 ${m} 分钟（按每词约 1.5 分钟估算，教师可调）`:'请先选择册、单元与题型';
+  $('#asgMinutes').value=(u&&t)?`约 ${m} 分钟`:'约 12 分钟';
+}
+function submitAssignment(){
+  const vol=$('#asgVolume').value;const units=[...document.querySelectorAll('.ucheck:checked')].map(c=>c.value);
+  const types=[...document.querySelectorAll('.atype:checked')].map(c=>c.value);
+  if(!units.length)return toast('请至少选择一个单元','err');
+  if(!types.length)return toast('请至少选择一种题型','err');
+  const cross=$('#crossSw').classList.contains('on');
+  const v=VOLUMES.find(x=>x.id===(cross?$('#asgCrossVol').value:vol));
+  const title=`${v.id} · ${units.join('/')} · ${types[0]}${types.length>1?' 等':''}`;
+  state.assignments.unshift({id:'a'+Date.now(),title,vol:v.id,unit:units[0],type:types.join('+'),due:$('#asgDue').value.replace('T',' '),status:'published',sub:0,total:16,avg:null,cross});
+  toast('作业已发布并加入列表（mock 内存）');renderHomework();renderAssignList();
+  showView('homework');
+}
+function renderAssignList(){
+  $('#asgList').innerHTML=state.assignments.slice(0,5).map(a=>`<div class="mini-row"><div class="grow"><div class="t">${a.title} ${a.cross?'<span class="badge b-amber">跨册临时</span>':''}</div><div class="s">截止 ${a.due} · ${a.sub}/${a.total} 提交</div></div>${statusBadge(a.status)}</div>`).join('');
+}
+
+/* ================= ⑥ 学生名单 ================= */
+function renderRoster(){
+  const q=state.rosterQ.trim();
+  const list=state.roster.filter(s=>(state.rosterFilter==='all'||s.status===state.rosterFilter)&&(!q||s.name.includes(q)||String(s.seat).includes(q)||s.device.includes(q)));
+  const tabs=[['all','全部'],['active','已加入'],['pending','待审批'],['removed','已移出']];
+  $('#rosterTabs').innerHTML=tabs.map(([k,t])=>`<button class="tab ${state.rosterFilter===k?'active':''}" onclick="state.rosterFilter='${k}';renderRoster()">${t}</button>`).join('');
+  $('#rosterBody').innerHTML=list.length?list.map(s=>{
+    const badge=s.status==='active'?'<span class="badge b-green">已加入</span>':s.status==='pending'?'<span class="badge b-amber">待审批</span>':'<span class="badge b-gray">已移出</span>';
+    const ops=s.status==='pending'
+      ?`<button class="btn btn-primary btn-sm" onclick="approveStudent(${s.seat},true)">通过</button> <button class="btn btn-danger btn-sm" onclick="approveStudent(${s.seat},false)">拒绝</button>`
+      :s.status==='active'
+      ?`<button class="btn btn-ghost btn-sm" onclick="seatEdit(${s.seat})">座位号</button> <button class="btn btn-ghost btn-sm" onclick="toast('已生成一次性重入码（mock）','ok')">重置</button> <button class="btn btn-danger btn-sm" onclick="removeStudent(${s.seat})">移出</button>`
+      :`<span class="muted">历史数据保留</span>`;
+    return `<tr><td><b>${s.seat}</b></td><td>${s.name}</td><td>${badge}</td><td>${s.last}</td>
+      <td style="min-width:110px"><div class="bar ${s.mastery<50?'amber':''}"><i style="width:${s.mastery}%"></i></div><div class="s">${s.mastery}%</div></td>
+      <td class="muted">${s.device}</td><td>${ops}</td></tr>`;
+  }).join(''):'<tr><td colspan="7" style="text-align:center;color:var(--ink-3);padding:26px">没有匹配的学生</td></tr>';
+}
+function approveStudent(seat,ok){
+  const s=state.roster.find(x=>x.seat===seat);s.status=ok?'active':'removed';s.last=ok?'刚刚':'—';
+  toast(ok?`已通过 ${s.name} 的加入申请（座位号 ${s.seat}）`:`已拒绝 ${s.name} 的申请（mock）`,ok?'ok':'warn');renderRoster();
+}
+function seatEdit(seat){const s=state.roster.find(x=>x.seat===seat);openModal(`<div class="modal-head"><h3>修改座位号 · ${s.name}</h3><button class="x" onclick="closeModal()">✕</button></div>
+  <div class="modal-body"><div class="field"><label>新座位号（1–45，班内唯一）</label><input type="number" id="seatInput" min="1" max="45" value="${s.seat}"></div></div>
+  <div class="modal-foot"><button class="btn btn-ghost" onclick="closeModal()">取消</button><button class="btn btn-primary" onclick="saveSeat(${seat})">保存</button></div>`);}
+function saveSeat(seat){const v=parseInt($('#seatInput').value);if(!v||v<1||v>45)return toast('座位号需在 1–45','err');const dup=state.roster.find(s=>s.seat===v&&s.status==='active'&&s.seat!==seat);if(dup)return toast(`座位号 ${v} 已被 ${dup.name} 占用`,'err');const s=state.roster.find(x=>x.seat===seat);s.seat=v;closeModal();toast('座位号已更新（mock）');renderRoster();}
+function removeStudent(seat){const s=state.roster.find(x=>x.seat===seat);confirmDialog('移出班级',`确定将 <b>${s.name}</b> 移出四（1）班吗？<br>移出后该生不再收到作业与通知；<b>历史学习事件与错题保留</b>，30 天内可恢复（正式版软删除）。`,()=>{s.status='removed';toast(`已移出 ${s.name}（mock，数据保留）`,'warn');renderRoster();},true);}
+
+/* ================= ⑦ 学情看板 ================= */
+function renderDashboard(){
+  if(!$('#dashVol').options.length)$('#dashVol').innerHTML=state.class.bound.map(b=>`<option value="${b.v}">${volLabel(b.v)}（${b.r}）</option>`).join('')+'<option value="all">全部绑定册</option>';
+  $('#dashKpis').innerHTML=[['作业完成率','76%','按时 81%'],['平均掌握度','68%','较上周 +4%'],['错题回流率','58%','7 天内复习答对'],['今日活跃','14/16','连续 ≥3 天 9 人']].map(([l,n,d])=>`<div class="stat"><div class="lab">${l}</div><div class="num">${n}</div><div class="delta">${d}</div></div>`).join('');
+  const dist=[[2,1,0],[3,2,1],[5,4,2],[4,6,3],[2,3,4]];
+  $('#dashDist').innerHTML=dist.map(([n,c],i)=>`<div class="progress-line"><span class="lab">${['0 未尝试','1 尝试过','2 熟悉','3 熟练','4 掌握'][i]}</span><div class="bar"><i style="width:${n*18}%;background:${['#e9efec','#cdebd9','#8fd3ae','#4fb583','#1f8a5b'][i]}"></i></div><span class="v">${c} 人</span></div>`).join('');
+  $('#dashSide').innerHTML=`
+    <div class="progress-line"><span class="lab">错题回流率</span><div class="bar"><i style="width:58%"></i></div><span class="v">58%</span></div>
+    <div class="progress-line"><span class="lab">作业按时率</span><div class="bar blue"><i style="width:81%"></i></div><span class="v">81%</span></div>
+    <div class="progress-line"><span class="lab">今日活跃</span><div class="bar green"><i style="width:88%"></i></div><span class="v">14/16</span></div>
+    <div class="progress-line"><span class="lab">连续 3 天+</span><div class="bar amber"><i style="width:56%"></i></div><span class="v">9/16</span></div>
+    <div class="hint" style="margin-top:8px">回流率＝进错题本后 7 天内复习并答对比例；invalid/空答不计入。</div>`;
+  const vol=$('#dashVol').value||'4a';const v=VOLUMES.find(x=>x.id===vol)||VOLUMES[2];
+  const active=state.roster.filter(s=>s.status==='active');
+  let html='<thead><tr><th>学生</th>'+v.units.map(u=>`<th onclick="openUnitDrill('${v.id}','${u[0]}')" style="cursor:pointer;color:var(--green-d)">${v.id}-${u[0]}</th>`).join('')+'</tr></thead><tbody>';
+  active.forEach(s=>{html+=`<tr><td class="name">${s.seat} ${s.name}</td>`;
+    v.units.forEach((u,ui)=>{const lv=levelFor(s.seat,ui);html+=`<td class="l${lv}" onclick="openStudent(${s.seat})" title="${s.name} · ${v.id}-${u[0]}：${['未尝试','尝试过','熟悉','熟练','掌握'][lv]}">${lv}</td>`;});
+    html+='</tr>';});
+  $('#dashHeat').innerHTML=html+'</tbody>';
+}
+function levelFor(seat,ui){const x=(seat*7+ui*13)%10;return x<2?0:x<4?1:x<6?2:x<8?3:4;}
+function openUnitDrill(vol,unit){
+  const v=VOLUMES.find(x=>x.id===vol),u=v.units.find(x=>x[0]===unit);
+  openModal(`<div class="modal-head"><h3>单元下钻 · ${vol}-${unit} ${u[1]}</h3><button class="x" onclick="closeModal()">✕</button></div>
+  <div class="modal-body">
+    <div class="grid g3" style="margin-bottom:14px">
+      <div class="stat"><div class="lab">单元完成率</div><div class="num" style="font-size:22px">12/16</div></div>
+      <div class="stat"><div class="lab">单元掌握度均值</div><div class="num" style="font-size:22px">64%</div></div>
+      <div class="stat"><div class="lab">跟读完成</div><div class="num" style="font-size:22px">9/16</div></div>
+    </div>
+    <h4 style="font-size:14px;margin:10px 0 8px">掌握度分布（0–4 档）</h4>
+    <div class="progress-line"><span class="lab">0 未尝试</span><div class="bar"><i style="width:12%"></i></div><span class="v">2</span></div>
+    <div class="progress-line"><span class="lab">1 尝试过</span><div class="bar"><i style="width:19%"></i></div><span class="v">3</span></div>
+    <div class="progress-line"><span class="lab">2 熟悉</span><div class="bar"><i style="width:31%"></i></div><span class="v">5</span></div>
+    <div class="progress-line"><span class="lab">3 熟练</span><div class="bar"><i style="width:38%"></i></div><span class="v">6</span></div>
+    <div class="progress-line"><span class="lab">4 掌握</span><div class="bar"><i style="width:19%"></i></div><span class="v">3</span></div>
+    <h4 style="font-size:14px;margin:14px 0 8px">该单元错词 / 错短语 Top（按 volumeId+itemId 聚合，mock）</h4>
+    <table><thead><tr><th>条目</th><th>类型</th><th>错次</th><th>错因</th><th>操作</th></tr></thead><tbody>
+      <tr><td>teacher</td><td>单词</td><td>9</td><td>拼写错</td><td><button class="btn btn-primary btn-sm" onclick="toast('已布置 ${vol}-${unit} 专项练（mock）')">布置专项练</button></td></tr>
+      <tr><td>living room</td><td>短语</td><td>7</td><td>概念不清</td><td><button class="btn btn-primary btn-sm" onclick="toast('已布置专项练（mock）')">布置专项练</button></td></tr>
+      <tr><td>study</td><td>单词</td><td>6</td><td>粗心</td><td><button class="btn btn-primary btn-sm" onclick="toast('已布置专项练（mock）')">布置专项练</button></td></tr>
+      <tr><td>go shopping</td><td>短语</td><td>5</td><td>没听懂</td><td><button class="btn btn-primary btn-sm" onclick="toast('已布置专项练（mock）')">布置专项练</button></td></tr>
+    </tbody></table>
+  </div>
+  <div class="modal-foot"><button class="btn btn-ghost" onclick="closeModal()">关闭</button><button class="btn btn-primary" onclick="closeModal();showView('assign')">按本单元布置作业</button></div>`);
+}
+function openStudent(seat){state.selectedSeat=seat;showView('student');}
+
+/* ================= ⑧ 学习日历 ================= */
+function renderCalendar(){
+  const y=2026,m=11;const first=new Date(y,m,1).getDay();const lead=(first+6)%7;const days=31;
+  let html='';['一','二','三','四','五','六','日'].forEach(d=>html+=`<div class="dow">${d}</div>`);
+  for(let i=0;i<lead;i++)html+='<div class="day" style="background:transparent;border:none"></div>';
+  for(let d=1;d<=days;d++){const cnt=10+((d*3)%7);const lvl=cnt>=15?4:cnt>=13?3:cnt>=11?2:1;const today=d===17?'today':'';
+    html+=`<div class="day d${lvl} ${today}"><span>${d}</span><span class="c">${cnt}人</span></div>`;}
+  $('#calGrid').innerHTML=html;
+  const streak=[['周子墨',12],['吴佳琪',9],['徐若曦',8],['李一诺',7],['陈雨泽',6]];
+  $('#calStreak').innerHTML=streak.map(([n,d],i)=>`<div class="mini-row"><div style="font-size:18px">${['🥇','🥈','🥉'][i]||'🏅'}</div><div class="grow"><div class="t">${n}</div><div class="s">连续学习 ${d} 天</div></div><span class="badge b-green">${d} 天</span></div>`).join('');
+  const un=[['罗天佑','近 3 天未打卡'],['高语桐','今日未打卡'],['何俊杰','今日未打卡'],['林梦瑶','近 2 天未打卡']];
+  $('#calUnchecked').innerHTML=un.map(([n,r])=>`<div class="mini-row"><div class="grow"><div class="t">${n}</div><div class="s">${r}</div></div><button class="btn btn-warn btn-sm" onclick="toast('已向 ${n} 发送站内提醒（mock）')">🔔 提醒</button></div>`).join('');
+  $('#calTeacher').innerHTML=state.checkins.slice(0,4).map(c=>`<div class="mini-row"><span>👩‍🏫</span><div class="grow"><div class="t">${c.text}</div><div class="s">${c.who} · ${c.t}</div></div></div>`).join('');
+}
+
+/* ================= ⑨ 单词测评 ================= */
+function renderTest(){
+  if(!$('#testVol').options.length){$('#testVol').innerHTML=VOLUMES.map(v=>`<option value="${v.id}">${v.label}</option>`).join('');renderTestUnits();}
+  $('#testVol').onchange=renderTestUnits;
+  const t=state.tests[0];
+  $('#testDist').innerHTML=[['90–100',2],['80–89',5],['70–79',6],['60–69',2],['<60',1]].map(([r,n])=>`<div class="progress-line"><span class="lab">${r}</span><div class="bar blue"><i style="width:${n*16}%"></i></div><span class="v">${n} 人</span></div>`).join('')
+    +`<div class="hint">最近测评：${t.name} · 完成 ${t.sub}/${t.total} · 均分 ${t.avg}（mock）。单元测结果与单元掌握度联动，不直接改写 FSRS。</div>`;
+  $('#testList').innerHTML=state.tests.map(t=>`<div class="mini-row"><div style="font-size:20px">${t.type==='定级测'?'🧭':'📝'}</div><div class="grow"><div class="t">${t.name}</div><div class="s">${t.type} · 截止 ${t.due} · ${t.sub}/${t.total} 完成 · 均分 ${t.avg}</div></div><span class="badge b-green">${t.status}</span></div>`).join('');
+}
+function renderTestUnits(){const v=VOLUMES.find(x=>x.id===$('#testVol').value);$('#testUnit').innerHTML=v.units.map(u=>`<option value="${u[0]}">${v.id}-${u[0]} ${u[1]}</option>`).join('');}
+function submitTest(){
+  const type=document.querySelector('input[name=testType]:checked').value;
+  const vol=$('#testVol').value,unit=$('#testUnit').value;
+  state.tests.unshift({id:'t'+Date.now(),name:`${vol}-${unit} ${type==='定级测'?'定级测':'单元测'}`,type:type==='定级测'?'定级测':'单元测',vol,unit,due:'2026-12-20 20:00',sub:0,total:16,avg:null,status:'待完成'});
+  toast('测评已发起（mock），记录已加入列表');renderTest();
+}
+
+/* ================= ⑩ 学生详情 ================= */
+function renderStudent(){
+  if(!$('#stuSelect').options.length)$('#stuSelect').innerHTML=state.roster.filter(s=>s.status==='active').map(s=>`<option value="${s.seat}">${s.seat}号 ${s.name}</option>`).join('');
+  $('#stuSelect').value=state.selectedSeat;
+  const s=state.roster.find(x=>x.seat===state.selectedSeat)||state.roster[0];
+  const units=[['4a-U1',82],['4a-U2',74],['4a-U3',61],['4a-U4',45],['4a-U5',0],['4a-U6',0]];
+  const wrong=[['teacher','单词','拼写错','key','2026-12-18'],['living room','短语','概念不清','reviewing','2026-12-19'],['study','单词','粗心','new','2026-12-18'],['go shopping','短语','没听懂','reviewing','2026-12-20']];
+  const works=[['4a · U3 · 单词听写','2026-12-17 19:40','78 分','已批改'],['4a · U3 · 看图识词','2026-12-17 18:02','85 分','已批改'],['4a · U2 · 短语双语跟读','2026-12-16 20:11','88 分','已批改']];
+  $('#stuDetail').innerHTML=`
+  <div class="grid g4" style="margin-bottom:16px">
+    <div class="stat"><div class="lab">昵称 / 座位</div><div class="num" style="font-size:20px">${s.name} · ${s.seat}号</div><div class="delta">四（1）班 · 2026-09-01 加入</div></div>
+    <div class="stat"><div class="lab">最近活跃</div><div class="num" style="font-size:20px">${s.last}</div><div class="delta">连续学习 6 天</div></div>
+    <div class="stat"><div class="lab">同步状态</div><div class="num" style="font-size:18px">已同步</div><div class="delta">离线队列 0 条 · 最后 12:05</div></div>
+    <div class="stat"><div class="lab">设备（脱敏）</div><div class="num" style="font-size:15px;line-height:1.5">${s.device}</div><div class="delta">不展示完整 deviceId</div></div>
+  </div>
+  <div class="grid g2">
+    <div><h4 style="font-size:14px;margin-bottom:10px">个人掌握度（按册→单元，演示口径）</h4>
+      ${units.map(([u,v])=>`<div class="progress-line"><span class="lab">${u}</span><div class="bar ${v<50?'amber':''}"><i style="width:${v}%"></i></div><span class="v">${v}%</span></div>`).join('')}
+      <h4 style="font-size:14px;margin:16px 0 10px">错题本（volumeId+itemId 归集）</h4>
+      <table><thead><tr><th>条目</th><th>类型</th><th>错因</th><th>阶段</th><th>下次复习</th></tr></thead><tbody>
+      ${wrong.map(w=>`<tr><td>${w[0]}</td><td>${w[1]}</td><td>${w[2]}</td><td><span class="badge ${w[3]==='key'?'b-red':w[3]==='mastered'?'b-green':'b-blue'}">${w[3]}</span></td><td>${w[4]}</td></tr>`).join('')}
+      </tbody></table>
+    </div>
+    <div><h4 style="font-size:14px;margin-bottom:10px">作业记录</h4>
+      <div class="mini-list">${works.map(w=>`<div class="mini-row"><div class="grow"><div class="t">${w[0]}</div><div class="s">${w[1]} · ${w[3]}</div></div><b>${w[2]}</b></div>`).join('')}</div>
+      <h4 style="font-size:14px;margin:16px 0 10px">教师动作</h4>
+      <div style="display:flex;gap:9px;flex-wrap:wrap">
+        <button class="btn btn-primary btn-sm" onclick="toast('已向 ${s.name} 发送站内提醒（mock）')">🔔 提醒/表扬</button>
+        <button class="btn btn-ghost btn-sm" onclick="showView('assign')">🎯 布置专项练</button>
+        <button class="btn btn-ghost btn-sm" onclick="toast('已生成重置绑定码（mock）')">🔄 重置设备绑定</button>
+        <button class="btn btn-danger btn-sm" onclick="removeStudent(${s.seat})">移出班级</button>
+      </div>
+      <div class="hint" style="margin-top:12px">退班/移出不删本地学习进度；FSRS、错题本与自选册记录保留在学生本机。</div>
+    </div>
+  </div>`;
+}
+
+/* ================= ⑪ 奖励 ================= */
+function renderReward(){
+  const top=[['周子墨',128,6,12],['吴佳琪',116,5,9],['徐若曦',104,5,8],['李一诺',96,4,7],['陈雨泽',88,4,6],['杨欣怡',80,3,5]];
+  $('#rewardBody').innerHTML=top.map((r,i)=>`<tr><td><b>${i+1}</b></td><td>${r[0]}</td><td>⭐ ${r[1]}</td><td>🏅 ${r[2]}</td><td>${r[3]} 天</td></tr>`).join('');
+}
+function toggleRewardRank(){state.rewardOn=!state.rewardOn;$('#rankSw').classList.toggle('on',state.rewardOn);$('#rankLab').textContent=state.rewardOn?'班级榜：已开启（仅本班内展示，默认关闭）':'班级榜：默认关闭（开启后仅本班内展示）';toast(state.rewardOn?'班级榜已开启（mock，仅本班可见）':'班级榜已关闭（mock）');}
+
+/* ================= ⑫ 设置 ================= */
+function renderSettings(){$('#setCode').textContent=state.class.code;}
+function rotateCode(){confirmDialog('轮换班级码','轮换后 <b>旧码立即失效</b>，已加入学生不受影响；新学生须使用新码。确定轮换吗？',()=>{state.class.code=genCode();$('#setCode').textContent=state.class.code;toast('已生成新班级码：'+state.class.code,'ok');},true);}
+function exportData(){toast('班级数据导出任务已创建（mock，正式版本地生成 CSV/JSON，不过外网）','ok');}
+function deleteData(){confirmDialog('删除班级数据','<b style="color:var(--red)">演示环境不会真的删除。</b><br>正式版将要求输入班级名二次确认，先软删除并保留备份，删除范围：名单/作业/成绩/事件聚合。',()=>toast('演示环境：未执行任何删除','warn'),true);}
+function saveTeacher(){toast('教师账号修改已保存（mock）');}
+function switchClass(v){toast('演示：已切换到 '+($('#classSwitch option:selected').textContent)+'（mock 数据仍为四（1）班）');}
+
+/* ================= 初始化 ================= */
+renderCreateVolumes();
+renderAssignVolumes();
+renderAssignList();
+renderOverview();
+renderRoster();
+renderDashboard();
+renderCalendar();
+renderTest();
+renderStudent();
+renderReward();
+renderSettings();
+</script>
+</body>
+</html>

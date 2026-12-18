@@ -1,0 +1,50 @@
+[
+  {
+    "id": "3a",
+    "title": "3a",
+    "words": 107,
+    "phrases": 50
+  },
+  {
+    "id": "3b",
+    "title": "3b",
+    "words": 114,
+    "phrases": 43
+  },
+  {
+    "id": "4a",
+    "title": "4a",
+    "words": 110,
+    "phrases": 40
+  },
+  {
+    "id": "4b",
+    "title": "4b",
+    "words": 111,
+    "phrases": 31
+  },
+  {
+    "id": "5a",
+    "title": "5a",
+    "words": 119,
+    "phrases": 38
+  },
+  {
+    "id": "5b",
+    "title": "5b",
+    "words": 141,
+    "phrases": 45
+  },
+  {
+    "id": "6a",
+    "title": "6a",
+    "words": 131,
+    "phrases": 54
+  },
+  {
+    "id": "6b",
+    "title": "6b",
+    "words": 0,
+    "phrases": 0
+  }
+]

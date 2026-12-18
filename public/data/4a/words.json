@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "0.2",
+  "generatedAt": "2026-12-13",
+  "volumeId": "volume:pep:4a",
+  "statusNote": "词条已按课本附录 Appendix 2《Words in each unit》（书页 80-82，PDF 85-87）逐词核定，全部 verified=true。单元英文标题取自 Appendix 1 Songs 的歌名，尚未对照目录页核定，仅作显示用，不影响题库与音频。",
+  "source": [
+    {
+      "name": "课本附录 Appendix 2 Words in each unit（书页 80-82）",
+      "strength": "authoritative",
+      "purpose": "词条、音标、中文释义、课本页码、二级词标记"
+    }
+  ],
+  "pageOffset": {"note": "PDF 页码 = 书页页码 + 5。全书 94 页。", "bookToPdf": 5},
+  "verifiedAll": true,
+  "counts": {"total": 110, "u1": 19, "u2": 14, "u3": 18, "u4": 13, "u5": 25, "u6": 21, "starred": 85},
+  "units": [
+    {
+      "unitId": "unit:pep:4a:01", "index": 1, "titleEn": "Helping at home", "titleEnSource": "song",
+      "pageStart": 2, "pageEnd": 13,
+      "words": [
+        {"id": "word:pep:4a:u1:pe", "lemma": "PE", "phonetic": "/ˌpiː ˈiː/", "meaning": "体育（课）", "page": 4, "star": true},
+        {"id": "word:pep:4a:u1:job", "lemma": "job", "phonetic": "/dʒɒb/", "meaning": "工作；职业", "page": 4, "star": true},
+        {"id": "word:pep:4a:u1:doctor", "lemma": "doctor", "phonetic": "/ˈdɒktə(r)/", "meaning": "医生", "page": 4, "star": true},
+        {"id": "word:pep:4a:u1:farmer", "lemma": "farmer", "phonetic": "/ˈfɑːmə(r)/", "meaning": "农场主；农民", "page": 5, "star": true},
+        {"id": "word:pep:4a:u1:nurse", "lemma": "nurse", "phonetic": "/nɜːs/", "meaning": "护士", "page": 5, "star": true},
+        {"id": "word:pep:4a:u1:office-worker", "lemma": "office worker", "phonetic": "/ˈɒfɪs ˈwɜːkə(r)/", "meaning": "公司职员", "page": 5, "star": false},
+        {"id": "word:pep:4a:u1:factory-worker", "lemma": "factory worker", "phonetic": "/ˈfæktri ˈwɜːkə(r)/", "meaning": "工厂工人", "page": 5, "star": false},
+        {"id": "word:pep:4a:u1:busy", "lemma": "busy", "phonetic": "/ˈbɪzi/", "meaning": "忙碌的", "page": 7, "star": true},
+        {"id": "word:pep:4a:u1:tired", "lemma": "tired", "phonetic": "/ˈtaɪəd/", "meaning": "疲倦的", "page": 7, "star": true},
+        {"id": "word:pep:4a:u1:chore", "lemma": "chore", "phonetic": "/tʃɔː(r)/", "meaning": "家庭杂务", "page": 7, "star": true},
+        {"id": "word:pep:4a:u1:cook-verb", "lemma": "cook", "phonetic": "/kʊk/", "meaning": "烹饪；煮", "page": 7, "star": true, "note": "同形异义，与 U4 的 cook（厨师）分列两条"},
+        {"id": "word:pep:4a:u1:clean", "lemma": "clean", "phonetic": "/kliːn/", "meaning": "打扫；干净的", "page": 7, "star": true},
+        {"id": "word:pep:4a:u1:room", "lemma": "room", "phonetic": "/ruːm/", "meaning": "房间", "page": 7, "star": true},
+        {"id": "word:pep:4a:u1:look-after", "lemma": "look after", "phonetic": null, "meaning": "照顾", "page": 8, "star": false},
+        {"id": "word:pep:4a:u1:sweep", "lemma": "sweep", "phonetic": "/swiːp/", "meaning": "扫", "page": 8, "star": true},
+        {"id": "word:pep:4a:u1:floor", "lemma": "floor", "phonetic": "/flɔː(r)/", "meaning": "地板；地面", "page": 8, "star": true},
+        {"id": "word:pep:4a:u1:together", "lemma": "together", "phonetic": "/təˈɡeðə(r)/", "meaning": "在一起；共同", "page": 8, "star": false},
+        {"id": "word:pep:4a:u1:people", "lemma": "people", "phonetic": "/ˈpiːpl/", "meaning": "人；人们", "page": 9, "star": true},
+        {"id": "word:pep:4a:u1:child", "lemma": "child", "phonetic": "/tʃaɪld/", "meaning": "儿童；小孩（复数 children /ˈtʃɪldrən/）", "page": 9, "star": true}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4a:02", "index": 2, "titleEn": "My friends", "titleEnSource": "song",
+      "pageStart": 14, "pageEnd": 25,
+      "words": [
+        {"id": "word:pep:4a:u2:his", "lemma": "his", "phonetic": "/hɪz/", "meaning": "他的", "page": 16, "star": true},
+        {"id": "word:pep:4a:u2:strong", "lemma": "strong", "phonetic": "/strɒŋ/", "meaning": "强壮的", "page": 16, "star": true},
+        {"id": "word:pep:4a:u2:hair", "lemma": "hair", "phonetic": "/heə(r)/", "meaning": "头发", "page": 16, "star": true},
+        {"id": "word:pep:4a:u2:also", "lemma": "also", "phonetic": "/ˈɔːlsəʊ/", "meaning": "也", "page": 16, "star": true},
+        {"id": "word:pep:4a:u2:kind", "lemma": "kind", "phonetic": "/kaɪnd/", "meaning": "友好的", "page": 16, "star": true},
+        {"id": "word:pep:4a:u2:quiet", "lemma": "quiet", "phonetic": "/ˈkwaɪət/", "meaning": "文静的", "page": 17, "star": true},
+        {"id": "word:pep:4a:u2:best", "lemma": "best", "phonetic": "/best/", "meaning": "最好的", "page": 19, "star": true},
+        {"id": "word:pep:4a:u2:read", "lemma": "read", "phonetic": "/riːd/", "meaning": "阅读", "page": 20, "star": true},
+        {"id": "word:pep:4a:u2:chinese", "lemma": "Chinese", "phonetic": "/ˌtʃaɪˈniːz/", "meaning": "中文；中国人；中国的", "page": 20, "star": true},
+        {"id": "word:pep:4a:u2:play", "lemma": "play", "phonetic": "/pleɪ/", "meaning": "玩耍", "page": 20, "star": true},
+        {"id": "word:pep:4a:u2:game", "lemma": "game", "phonetic": "/ɡeɪm/", "meaning": "游戏", "page": 20, "star": true},
+        {"id": "word:pep:4a:u2:football", "lemma": "football", "phonetic": "/ˈfʊtbɔːl/", "meaning": "足球运动", "page": 20, "star": true},
+        {"id": "word:pep:4a:u2:basketball", "lemma": "basketball", "phonetic": "/ˈbɑːskɪtbɔːl/", "meaning": "篮球运动", "page": 21, "star": true},
+        {"id": "word:pep:4a:u2:always", "lemma": "always", "phonetic": "/ˈɔːlweɪz/", "meaning": "总是", "page": 21, "star": true}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4a:03", "index": 3, "titleEn": "Places we live in", "titleEnSource": "contents",
+      "pageStart": 26, "pageEnd": 37,
+      "words": [
+        {"id": "word:pep:4a:u3:afternoon", "lemma": "afternoon", "phonetic": "/ˌɑːftəˈnuːn/", "meaning": "下午", "page": 28, "star": true},
+        {"id": "word:pep:4a:u3:there", "lemma": "there", "phonetic": "/ðeə(r)/", "meaning": "（表示存在或发生）；在那里", "page": 28, "star": true},
+        {"id": "word:pep:4a:u3:playground", "lemma": "playground", "phonetic": "/ˈpleɪɡraʊnd/", "meaning": "游乐场；操场", "page": 28, "star": true},
+        {"id": "word:pep:4a:u3:park", "lemma": "park", "phonetic": "/pɑːk/", "meaning": "公园", "page": 28, "star": true},
+        {"id": "word:pep:4a:u3:over", "lemma": "over", "phonetic": "/ˈəʊvə(r)/", "meaning": "在……的远端（或对面）", "page": 28, "star": true},
+        {"id": "word:pep:4a:u3:hospital", "lemma": "hospital", "phonetic": "/ˈhɒspɪtl/", "meaning": "医院", "page": 29, "star": true},
+        {"id": "word:pep:4a:u3:shop", "lemma": "shop", "phonetic": "/ʃɒp/", "meaning": "商店", "page": 29, "star": true},
+        {"id": "word:pep:4a:u3:toilet", "lemma": "toilet", "phonetic": "/ˈtɔɪlət/", "meaning": "厕所；卫生间", "page": 29, "star": true},
+        {"id": "word:pep:4a:u3:bus-stop", "lemma": "bus stop", "phonetic": "/bʌs stɒp/", "meaning": "公共汽车站", "page": 29, "star": false},
+        {"id": "word:pep:4a:u3:library", "lemma": "library", "phonetic": "/ˈlaɪbrəri/", "meaning": "图书馆", "page": 31, "star": true},
+        {"id": "word:pep:4a:u3:sport", "lemma": "sport", "phonetic": "/spɔːt/", "meaning": "体育运动", "page": 31, "star": true},
+        {"id": "word:pep:4a:u3:walk", "lemma": "walk", "phonetic": "/wɔːk/", "meaning": "散步；行走", "page": 32, "star": true},
+        {"id": "word:pep:4a:u3:community", "lemma": "community", "phonetic": "/kəˈmjuːnəti/", "meaning": "社区", "page": 32, "star": false},
+        {"id": "word:pep:4a:u3:favourite", "lemma": "favourite", "phonetic": "/ˈfeɪvərɪt/", "meaning": "最喜欢的", "page": 33, "star": true},
+        {"id": "word:pep:4a:u3:place", "lemma": "place", "phonetic": "/pleɪs/", "meaning": "地方；场所", "page": 33, "star": true},
+        {"id": "word:pep:4a:u3:photo", "lemma": "photo", "phonetic": "/ˈfəʊtəʊ/", "meaning": "照片", "page": 33, "star": true},
+        {"id": "word:pep:4a:u3:story", "lemma": "story", "phonetic": "/ˈstɔːri/", "meaning": "故事", "page": 33, "star": true},
+        {"id": "word:pep:4a:u3:buy", "lemma": "buy", "phonetic": "/baɪ/", "meaning": "购买", "page": 33, "star": true}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4a:04", "index": 4, "titleEn": "Helping in the community", "titleEnSource": "song",
+      "pageStart": 38, "pageEnd": 49,
+      "words": [
+        {"id": "word:pep:4a:u4:firefighter", "lemma": "firefighter", "phonetic": "/ˈfaɪəfaɪtə(r)/", "meaning": "消防队员", "page": 40, "star": false},
+        {"id": "word:pep:4a:u4:driver", "lemma": "driver", "phonetic": "/ˈdraɪvə(r)/", "meaning": "司机", "page": 40, "star": true},
+        {"id": "word:pep:4a:u4:why", "lemma": "why", "phonetic": "/waɪ/", "meaning": "为什么", "page": 41, "star": true},
+        {"id": "word:pep:4a:u4:cleaner", "lemma": "cleaner", "phonetic": "/ˈkliːnə(r)/", "meaning": "清洁工", "page": 41, "star": false},
+        {"id": "word:pep:4a:u4:cook-noun", "lemma": "cook", "phonetic": "/kʊk/", "meaning": "厨师", "page": 41, "star": true, "note": "同形异义，与 U1 的 cook（烹饪）分列两条"},
+        {"id": "word:pep:4a:u4:delivery-worker", "lemma": "delivery worker", "phonetic": "/dɪˈlɪvəri ˈwɜːkə(r)/", "meaning": "快递员", "page": 41, "star": false},
+        {"id": "word:pep:4a:u4:police-officer", "lemma": "police officer", "phonetic": "/pəˈliːs ˈɒfɪsə(r)/", "meaning": "警察；警员", "page": 41, "star": false},
+        {"id": "word:pep:4a:u4:a-lot-of", "lemma": "a lot of", "phonetic": "/ə lɒt əv/", "meaning": "大量；许多", "page": 41, "star": false},
+        {"id": "word:pep:4a:u4:now", "lemma": "now", "phonetic": "/naʊ/", "meaning": "现在", "page": 43, "star": true},
+        {"id": "word:pep:4a:u4:make-the-bed", "lemma": "make the bed", "phonetic": null, "meaning": "铺床", "page": 43, "star": false},
+        {"id": "word:pep:4a:u4:old", "lemma": "old", "phonetic": "/əʊld/", "meaning": "过去的；年纪大的；老的", "page": 43, "star": true},
+        {"id": "word:pep:4a:u4:tell", "lemma": "tell", "phonetic": "/tel/", "meaning": "讲述；告诉", "page": 43, "star": true},
+        {"id": "word:pep:4a:u4:everyone", "lemma": "everyone", "phonetic": "/ˈevriwʌn/", "meaning": "每人", "page": 43, "star": false}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4a:05", "index": 5, "titleEn": "The weather and us", "titleEnSource": "song",
+      "pageStart": 50, "pageEnd": 61,
+      "words": [
+        {"id": "word:pep:4a:u5:ms", "lemma": "Ms", "phonetic": "/mɪz/", "meaning": "（用于女子的姓氏或姓名前，不指明婚否）女士", "page": 45, "star": true},
+        {"id": "word:pep:4a:u5:sydney", "lemma": "Sydney", "phonetic": "/ˈsɪdni/", "meaning": "悉尼", "page": 52, "star": false},
+        {"id": "word:pep:4a:u5:speak", "lemma": "speak", "phonetic": "/spiːk/", "meaning": "说话；发言", "page": 52, "star": true},
+        {"id": "word:pep:4a:u5:weather", "lemma": "weather", "phonetic": "/ˈweðə(r)/", "meaning": "天气", "page": 52, "star": true},
+        {"id": "word:pep:4a:u5:sunny", "lemma": "sunny", "phonetic": "/ˈsʌni/", "meaning": "阳光充足的", "page": 52, "star": true},
+        {"id": "word:pep:4a:u5:hot", "lemma": "hot", "phonetic": "/hɒt/", "meaning": "热的", "page": 52, "star": true},
+        {"id": "word:pep:4a:u5:bad", "lemma": "bad", "phonetic": "/bæd/", "meaning": "令人不快的；坏的", "page": 52, "star": true},
+        {"id": "word:pep:4a:u5:cold", "lemma": "cold", "phonetic": "/kəʊld/", "meaning": "冷的", "page": 52, "star": true},
+        {"id": "word:pep:4a:u5:windy", "lemma": "windy", "phonetic": "/ˈwɪndi/", "meaning": "多风的", "page": 53, "star": true},
+        {"id": "word:pep:4a:u5:cloudy", "lemma": "cloudy", "phonetic": "/ˈklaʊdi/", "meaning": "多云的", "page": 53, "star": true},
+        {"id": "word:pep:4a:u5:rainy", "lemma": "rainy", "phonetic": "/ˈreɪni/", "meaning": "阴雨的", "page": 53, "star": false},
+        {"id": "word:pep:4a:u5:snowy", "lemma": "snowy", "phonetic": "/ˈsnəʊi/", "meaning": "多雪的", "page": 53, "star": false},
+        {"id": "word:pep:4a:u5:cool", "lemma": "cool", "phonetic": "/kuːl/", "meaning": "凉爽的", "page": 53, "star": true},
+        {"id": "word:pep:4a:u5:warm", "lemma": "warm", "phonetic": "/wɔːm/", "meaning": "温暖的", "page": 53, "star": true},
+        {"id": "word:pep:4a:u5:tomorrow", "lemma": "tomorrow", "phonetic": "/təˈmɒrəʊ/", "meaning": "在明天", "page": 53, "star": true},
+        {"id": "word:pep:4a:u5:rain", "lemma": "rain", "phonetic": "/reɪn/", "meaning": "下雨；雨", "page": 55, "star": true},
+        {"id": "word:pep:4a:u5:closed", "lemma": "closed", "phonetic": "/kləʊzd/", "meaning": "关闭的", "page": 55, "star": false},
+        {"id": "word:pep:4a:u5:film", "lemma": "film", "phonetic": "/fɪlm/", "meaning": "电影", "page": 55, "star": true},
+        {"id": "word:pep:4a:u5:idea", "lemma": "idea", "phonetic": "/aɪˈdɪə/", "meaning": "想法；主意", "page": 55, "star": true},
+        {"id": "word:pep:4a:u5:fly", "lemma": "fly", "phonetic": "/flaɪ/", "meaning": "操纵（飞行器等）；飞", "page": 56, "star": true},
+        {"id": "word:pep:4a:u5:kite", "lemma": "kite", "phonetic": "/kaɪt/", "meaning": "风筝", "page": 56, "star": true},
+        {"id": "word:pep:4a:u5:snowman", "lemma": "snowman", "phonetic": "/ˈsnəʊmæn/", "meaning": "雪人", "page": 56, "star": false},
+        {"id": "word:pep:4a:u5:fun", "lemma": "fun", "phonetic": "/fʌn/", "meaning": "享乐；乐趣", "page": 57, "star": false},
+        {"id": "word:pep:4a:u5:their", "lemma": "their", "phonetic": "/ðeə(r)/", "meaning": "他们的；它们的", "page": 57, "star": true},
+        {"id": "word:pep:4a:u5:swim", "lemma": "swim", "phonetic": "/swɪm/", "meaning": "游泳", "page": 57, "star": true}
+      ]
+    },
+    {
+      "unitId": "unit:pep:4a:06", "index": 6, "titleEn": "Changing for the seasons", "titleEnSource": "contents",
+      "pageStart": 62, "pageEnd": 73,
+      "words": [
+        {"id": "word:pep:4a:u6:whose", "lemma": "whose", "phonetic": "/huːz/", "meaning": "谁的", "page": 64, "star": true},
+        {"id": "word:pep:4a:u6:sweater", "lemma": "sweater", "phonetic": "/ˈswetə(r)/", "meaning": "毛衣", "page": 64, "star": true},
+        {"id": "word:pep:4a:u6:sock", "lemma": "sock", "phonetic": "/sɒk/", "meaning": "短袜", "page": 64, "star": true},
+        {"id": "word:pep:4a:u6:mine", "lemma": "mine", "phonetic": "/maɪn/", "meaning": "我的", "page": 64, "star": false},
+        {"id": "word:pep:4a:u6:wear", "lemma": "wear", "phonetic": "/weə(r)/", "meaning": "穿；戴", "page": 64, "star": true},
+        {"id": "word:pep:4a:u6:shirt", "lemma": "shirt", "phonetic": "/ʃɜːt/", "meaning": "衬衫", "page": 64, "star": true},
+        {"id": "word:pep:4a:u6:coat", "lemma": "coat", "phonetic": "/kəʊt/", "meaning": "大衣；外套", "page": 64, "star": true},
+        {"id": "word:pep:4a:u6:dress", "lemma": "dress", "phonetic": "/dres/", "meaning": "连衣裙", "page": 65, "star": true},
+        {"id": "word:pep:4a:u6:which", "lemma": "which", "phonetic": "/wɪtʃ/", "meaning": "哪一个；哪一些", "page": 67, "star": true},
+        {"id": "word:pep:4a:u6:season", "lemma": "season", "phonetic": "/ˈsiːzn/", "meaning": "季节", "page": 67, "star": true},
+        {"id": "word:pep:4a:u6:winter", "lemma": "winter", "phonetic": "/ˈwɪntə(r)/", "meaning": "冬天", "page": 67, "star": true},
+        {"id": "word:pep:4a:u6:snow", "lemma": "snow", "phonetic": "/snəʊ/", "meaning": "下雪；雪", "page": 67, "star": true},
+        {"id": "word:pep:4a:u6:get-together", "lemma": "get together", "phonetic": null, "meaning": "聚会", "page": 67, "star": false},
+        {"id": "word:pep:4a:u6:spring", "lemma": "spring", "phonetic": "/sprɪŋ/", "meaning": "春天", "page": 68, "star": true},
+        {"id": "word:pep:4a:u6:summer", "lemma": "summer", "phonetic": "/ˈsʌmə(r)/", "meaning": "夏天", "page": 68, "star": true},
+        {"id": "word:pep:4a:u6:autumn", "lemma": "autumn", "phonetic": "/ˈɔːtəm/", "meaning": "秋天", "page": 68, "star": true},
+        {"id": "word:pep:4a:u6:t-shirt", "lemma": "T-shirt", "phonetic": "/ˈtiːʃɜːt/", "meaning": "T恤衫", "page": 69, "star": false},
+        {"id": "word:pep:4a:u6:fall", "lemma": "fall", "phonetic": "/fɔːl/", "meaning": "落下", "page": 69, "star": false},
+        {"id": "word:pep:4a:u6:leaf", "lemma": "leaf", "phonetic": "/liːf/", "meaning": "叶（复数 leaves /liːvz/）", "page": 69, "star": false},
+        {"id": "word:pep:4a:u6:glove", "lemma": "glove", "phonetic": "/ɡlʌv/", "meaning": "手套", "page": 69, "star": false},
+        {"id": "word:pep:4a:u6:then", "lemma": "then", "phonetic": "/ðen/", "meaning": "然后；那时", "page": 69, "star": true}
+      ]
+    }
+  ]
+}

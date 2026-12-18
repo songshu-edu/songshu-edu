@@ -1,0 +1,1690 @@
+{
+ "schemaVersion": "0.1",
+ "generatedAt": "2026-12-18T10:57:58+08:00",
+ "volumeId": "volume:pep:4b",
+ "source": {
+  "pdf": "D:\\A松鼠教育学习系统\\content\\books\\_src\\4b.pdf",
+  "textLayer": "absent(image-only; 全部条目由本地 RapidOCR 识别，verifyStatus=待核对)",
+  "ocrEngine": "rapidocr-onnxruntime",
+  "pages": [
+   91,
+   92
+  ],
+  "method": "附录 Useful expressions 双栏 OCR + 单元标题切分；未修改 words.json"
+ },
+ "counts": {
+  "total": 31,
+  "byUnit": {
+   "1": 10,
+   "2": 4,
+   "3": 1,
+   "4": 6,
+   "5": 5,
+   "6": 5
+  }
+ },
+ "phrases": [
+  {
+   "id": "phrase:pep:4b:u01:hurry-up-dont-be-late-for",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "Hurry up! Don't be late for class!",
+   "phraseZh": "快点！上课别迟到！",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Hurry",
+    "up",
+    "Don't",
+    "be",
+    "late",
+    "for",
+    "class"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:im-ready-lets-go",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "I'm ready. Let's go!",
+   "phraseZh": "我准备好了。我们走吧！",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I'm",
+    "ready",
+    "Let's",
+    "go"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:whos-on-duty-today",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "Who's on duty today?",
+   "phraseZh": "今天谁值日？",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Who's",
+    "on",
+    "duty",
+    "today"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:i-can-put-back-the-desks",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "I can put back the desks and chairs.",
+   "phraseZh": "我可以把桌椅放回原位。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "can",
+    "put",
+    "back",
+    "the",
+    "desks",
+    "and",
+    "chairs"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:excuse-me",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "Excuse me?",
+   "phraseZh": "对不起，请再说一次可以吗？",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Excuse",
+    "me"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u02:mum-can-i-watch-tv",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:02",
+   "unitIndex": 2,
+   "phraseEn": "Mum, can I watch TV?",
+   "phraseZh": "妈妈，我能看电视吗？",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Mum",
+    "can",
+    "I",
+    "watch",
+    "TV"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u02:no-you-have-to-do-your",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:02",
+   "unitIndex": 2,
+   "phraseEn": "No. You have to do your homework first.",
+   "phraseZh": "不行。你得先做作业。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "No",
+    "You",
+    "have",
+    "to",
+    "do",
+    "your",
+    "homework",
+    "first"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u02:shh-dont-be-so-loud",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:02",
+   "unitIndex": 2,
+   "phraseEn": "Shh. Don't be so loud!",
+   "phraseZh": "嘘。别这么大声！",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Shh",
+    "Don't",
+    "be",
+    "so",
+    "loud"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u02:be-careful-jack-dont-touch-hot",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:02",
+   "unitIndex": 2,
+   "phraseEn": "Be careful, Jack. Don't touch hot things.",
+   "phraseZh": "杰克，要小心。别碰烫的东西。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 2",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Be",
+    "careful",
+    "Jack",
+    "Don't",
+    "touch",
+    "hot",
+    "things"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u03:what-time-is-it",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:03",
+   "unitIndex": 3,
+   "phraseEn": "What time is it?",
+   "phraseZh": "几点了？",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 3",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "time",
+    "is",
+    "it"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:its-5-oclock",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "It's 5 o'clock.",
+   "phraseZh": "现在五点了。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "5",
+    "o'clock"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:time-to-go-home-kids",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "Time to go home, kids.",
+   "phraseZh": "孩子们，该回家了。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Time",
+    "to",
+    "go",
+    "home",
+    "kids"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:its-time-for-dinner",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "It's time for dinner.",
+   "phraseZh": "该吃晚饭了。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "time",
+    "for",
+    "dinner"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:its-time-to-get-up",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "It's time to get up.",
+   "phraseZh": "该起床了。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "It's",
+    "time",
+    "to",
+    "get",
+    "up"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u01:have-a-nice-day",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:01",
+   "unitIndex": 1,
+   "phraseEn": "Have a nice day!",
+   "phraseZh": "祝你一天愉快！",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 1",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Have",
+    "a",
+    "nice",
+    "day"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u04:can-i-buy-a-new-pair",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:04",
+   "unitIndex": 4,
+   "phraseEn": "Can I buy a new pair?",
+   "phraseZh": "我能买条新的（裤子）吗？",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Can",
+    "I",
+    "buy",
+    "a",
+    "new",
+    "pair"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u04:sure-lets-go-to-the-clothes",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:04",
+   "unitIndex": 4,
+   "phraseEn": "Sure. Let's go to the clothes shop.",
+   "phraseZh": "当然。我们去服装店吧。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Sure",
+    "Let's",
+    "go",
+    "to",
+    "the",
+    "clothes",
+    "shop"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u04:you-already-have-too-many-shorts",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:04",
+   "unitIndex": 4,
+   "phraseEn": "You already have too many shorts. Let's buy trousers.",
+   "phraseZh": "你已经有很多短裤了。我们买长裤吧。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "You",
+    "already",
+    "have",
+    "too",
+    "many",
+    "shorts",
+    "Let's",
+    "buy",
+    "trousers"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u04:can-i-help-you",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:04",
+   "unitIndex": 4,
+   "phraseEn": "Can I help you?",
+   "phraseZh": "要帮忙吗？",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Can",
+    "I",
+    "help",
+    "you"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u04:yes-i-like-this-pink-dress",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:04",
+   "unitIndex": 4,
+   "phraseEn": "Yes. I like this pink dress.",
+   "phraseZh": "嗯。我喜欢这件粉色的长裙。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Yes",
+    "I",
+    "like",
+    "this",
+    "pink",
+    "dress"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u04:lets-take-it",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:04",
+   "unitIndex": 4,
+   "phraseEn": "Let's take it.",
+   "phraseZh": "我们买下它吧。",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 4",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Let's",
+    "take",
+    "it"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u05:what-animals-do-you-have-on",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:05",
+   "unitIndex": 5,
+   "phraseEn": "What animals do you have on the farm?",
+   "phraseZh": "您的农场上都养了哪些动物？",
+   "phonetic": null,
+   "sourcePage": 91,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "animals",
+    "do",
+    "you",
+    "have",
+    "on",
+    "the",
+    "farm"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 91,
+    "printedPage": 86,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p91（印刷 86）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u05:ihave-a-lot-of-animals",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:05",
+   "unitIndex": 5,
+   "phraseEn": "I have a lot of animals.",
+   "phraseZh": "我养了很多动物。",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "I",
+    "have",
+    "a",
+    "lot",
+    "of",
+    "animals"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u05:what-are-these",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:05",
+   "unitIndex": 5,
+   "phraseEn": "What are these?",
+   "phraseZh": "这些是什么？",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "What",
+    "are",
+    "these"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u05:theyre-tomatoes",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:05",
+   "unitIndex": 5,
+   "phraseEn": "They're tomatoes.",
+   "phraseZh": "这些是西红柿。",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "They're",
+    "tomatoes"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u05:how-fresh",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:05",
+   "unitIndex": 5,
+   "phraseEn": "How fresh!",
+   "phraseZh": "真新鲜啊!",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 5",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "How",
+    "fresh"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u06:lets-feed-the-chickens",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:06",
+   "unitIndex": 6,
+   "phraseEn": "Let's feed the chickens.",
+   "phraseZh": "我们喂鸡吧。",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Let's",
+    "feed",
+    "the",
+    "chickens"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u06:can-you-please-pass-me-the",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:06",
+   "unitIndex": 6,
+   "phraseEn": "Can you please pass me the vegetables?",
+   "phraseZh": "能否请你把蔬菜递给我？",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Can",
+    "you",
+    "please",
+    "pass",
+    "me",
+    "the",
+    "vegetables"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u06:mike-amy-would-you-like-a",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:06",
+   "unitIndex": 6,
+   "phraseEn": "Mike, Amy, would you like a knife and fork?",
+   "phraseZh": "迈克、埃米，你们需要餐刀和餐叉吗?",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Mike",
+    "Amy",
+    "would",
+    "you",
+    "like",
+    "a",
+    "knife",
+    "and",
+    "fork"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u06:no-thank-you-mr-wang-i",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:06",
+   "unitIndex": 6,
+   "phraseEn": "No, thank you, Mr Wang. I can use chopsticks.",
+   "phraseZh": "不用，谢谢您，王先生。我会用筷子。",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "No",
+    "thank",
+    "you",
+    "Mr",
+    "Wang",
+    "I",
+    "can",
+    "use",
+    "chopsticks"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  },
+  {
+   "id": "phrase:pep:4b:u06:dont-waste-food-please",
+   "volumeId": "volume:pep:4b",
+   "unitId": "unit:pep:4b:06",
+   "unitIndex": 6,
+   "phraseEn": "Don't waste food, please.",
+   "phraseZh": "请不要浪费食物。",
+   "phonetic": null,
+   "sourcePage": 92,
+   "sourcePrintedPage": null,
+   "sourceSection": "Appendix 4 Useful expressions（常用表达法）· Unit 6",
+   "sourceType": "textbook_appendix",
+   "words": [
+    "Don't",
+    "waste",
+    "food",
+    "please"
+   ],
+   "star": false,
+   "verifyStatus": "自动质检通过",
+   "source": "ocr_auto",
+   "status": "verified_auto",
+   "extractedAt": "2026-12-18T11:05:53+08:00",
+   "pageBasis": {
+    "pdf": "content/books/_src/4b.pdf",
+    "pdfPage": 92,
+    "printedPage": 87,
+    "appendix": "Appendix 4 Useful expressions（常用表达法）",
+    "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+    "ocrDpi": 220,
+    "textLayer": "absent(image-only)"
+   },
+   "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+   "qc": {
+    "qcStatus": "verified_auto",
+    "qcAt": "2026-12-18T11:30:45+08:00",
+    "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+    "confidence": "high",
+    "qcBasis": [
+     "教材 PDF content/books/_src/4b.pdf p92（印刷 87）",
+     "本地 RapidOCR 300dpi-cache 行级交叉",
+     "确定性规则+教材附录原文"
+    ],
+    "qcOcrWordCoverage": 1.0,
+    "qcOcrZhCoverage": 1.0
+   }
+  }
+ ],
+ "extractionMeta": {
+  "source": "ocr_auto",
+  "status": "pending_review",
+  "verifyStatusMapping": "status=pending_review 为本轮新增审核状态字段；verifyStatus=待核对 与 3a/3b 口径保持一致，二者双写。人工核对后应同时更新。",
+  "extractedAt": "2026-12-18T11:05:53+08:00",
+  "scriptVersion": "extract_phrases.py@sha256:c067ea58965e",
+  "scriptSha256": "c067ea58965e2f88f3bc3389f56b45b2ce6e4de36aacac52cd5553406df6e5e7",
+  "pageBasis": {
+   "pdf": "content/books/_src/4b.pdf",
+   "pdfPages": [
+    91,
+    92
+   ],
+   "printedPages": [
+    86,
+    87
+   ],
+   "printedPageOffset": 5,
+   "printedPageOffsetSource": "audit_raw.json 页脚 OCR printedPageGuess",
+   "printedPageVisuallyVerified": true,
+   "appendix": "Appendix 4 Useful expressions（常用表达法）",
+   "ocrEngine": "rapidocr-onnxruntime (local CPU, models bundled in tools/_pylibs)",
+   "ocrDpi": 220,
+   "textLayer": "absent(image-only)",
+   "method": "extract_phrases.py extract --volume 4b --auto（audit_raw.json 定位附录，编号变化处停止）"
+  },
+  "reviewGate": "用户肉眼认可本册前不得放行音频合成；4a-6a 全部认可后才允许 621 个短语音频合成。本轮不合成音频。",
+  "note": "重跑 extract_phrases.py 会按 id 覆盖记录并清除本后处理标记，需重新执行本标注脚本。"
+ },
+ "qcMeta": {
+  "phase": "phase1-auto-qc",
+  "qcAt": "2026-12-18T11:30:45+08:00",
+  "qcEngine": "rapidocr-onnxruntime(local CPU, tools/_pylibs)",
+  "qcMethod": "rapidocr-300dpi重OCR交叉+220dpi探针+渲染页教材对照+确定性规则(标点/大小写/空格)+上轮人工定位清单",
+  "textbookFirst": "以教材 PDF 附录原文为唯一准绳；OCR 仅作本地交叉验证，不臆造。",
+  "originalCount": 31,
+  "originalByUnit": {
+   "1": 5,
+   "2": 4,
+   "3": 6,
+   "4": 6,
+   "5": 5,
+   "6": 5
+  },
+  "finalCount": 31,
+  "correctedCount": 7,
+  "enCorrected": 1,
+  "unitRemapped": 5,
+  "zhFilled": 1,
+  "splitCount": 0,
+  "phase1RunCorrected": 0,
+  "lowConfidenceCount": 0,
+  "mediumConfidenceCount": 0,
+  "exceptionListPath": "_analysis/短语库/自动质检异常清单-v0.1.md",
+  "correctionLogNote": "phraseEn 计数含 4a 2 条 2026-12-18 上午用户批准的历史人工订正；其余为阶段一自动质检订正。",
+  "audioGate": "文字自动质检完成且无 low 未决项后，由 organizer 统一写 _production_state.json；本轮不合成音频。"
+ },
+ "correctionLog": [
+  {
+   "id": "phrase:pep:4b:u03:its-5-oclock",
+   "field": "id+unit",
+   "before": {
+    "id": "phrase:pep:4b:u03:its-5-oclock",
+    "unitId": "unit:pep:4b:03",
+    "unitIndex": 3
+   },
+   "after": {
+    "id": "phrase:pep:4b:u01:its-5-oclock",
+    "unitId": "unit:pep:4b:01",
+    "unitIndex": 1
+   },
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "教材附录双栏顺序+Unit 标题定位：4b p91（印刷86）右栏顶部续条属 U1",
+   "oldId": "phrase:pep:4b:u03:its-5-oclock",
+   "newId": "phrase:pep:4b:u01:its-5-oclock"
+  },
+  {
+   "id": "phrase:pep:4b:u03:time-to-go-home-kids",
+   "field": "id+unit",
+   "before": {
+    "id": "phrase:pep:4b:u03:time-to-go-home-kids",
+    "unitId": "unit:pep:4b:03",
+    "unitIndex": 3
+   },
+   "after": {
+    "id": "phrase:pep:4b:u01:time-to-go-home-kids",
+    "unitId": "unit:pep:4b:01",
+    "unitIndex": 1
+   },
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "教材附录双栏顺序+Unit 标题定位：4b p91（印刷86）右栏顶部续条属 U1",
+   "oldId": "phrase:pep:4b:u03:time-to-go-home-kids",
+   "newId": "phrase:pep:4b:u01:time-to-go-home-kids"
+  },
+  {
+   "id": "phrase:pep:4b:u03:its-time-for-dinner",
+   "field": "id+unit",
+   "before": {
+    "id": "phrase:pep:4b:u03:its-time-for-dinner",
+    "unitId": "unit:pep:4b:03",
+    "unitIndex": 3
+   },
+   "after": {
+    "id": "phrase:pep:4b:u01:its-time-for-dinner",
+    "unitId": "unit:pep:4b:01",
+    "unitIndex": 1
+   },
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "教材附录双栏顺序+Unit 标题定位：4b p91（印刷86）右栏顶部续条属 U1",
+   "oldId": "phrase:pep:4b:u03:its-time-for-dinner",
+   "newId": "phrase:pep:4b:u01:its-time-for-dinner"
+  },
+  {
+   "id": "phrase:pep:4b:u03:its-time-to-get-up",
+   "field": "id+unit",
+   "before": {
+    "id": "phrase:pep:4b:u03:its-time-to-get-up",
+    "unitId": "unit:pep:4b:03",
+    "unitIndex": 3
+   },
+   "after": {
+    "id": "phrase:pep:4b:u01:its-time-to-get-up",
+    "unitId": "unit:pep:4b:01",
+    "unitIndex": 1
+   },
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "教材附录双栏顺序+Unit 标题定位：4b p91（印刷86）右栏顶部续条属 U1",
+   "oldId": "phrase:pep:4b:u03:its-time-to-get-up",
+   "newId": "phrase:pep:4b:u01:its-time-to-get-up"
+  },
+  {
+   "id": "phrase:pep:4b:u03:have-a-nice-day",
+   "field": "id+unit",
+   "before": {
+    "id": "phrase:pep:4b:u03:have-a-nice-day",
+    "unitId": "unit:pep:4b:03",
+    "unitIndex": 3
+   },
+   "after": {
+    "id": "phrase:pep:4b:u01:have-a-nice-day",
+    "unitId": "unit:pep:4b:01",
+    "unitIndex": 1
+   },
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "教材附录双栏顺序+Unit 标题定位：4b p91（印刷86）右栏顶部续条属 U1",
+   "oldId": "phrase:pep:4b:u03:have-a-nice-day",
+   "newId": "phrase:pep:4b:u01:have-a-nice-day"
+  },
+  {
+   "id": "phrase:pep:4b:u05:what-animals-do-you-have-on",
+   "field": "phraseZh",
+   "before": null,
+   "after": "您的农场上都养了哪些动物？",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p92 印刷87 左栏页首孤立中文（p91 英文跨页，解析器页末 flush 丢弃）；300dpi 重 OCR 交叉"
+  },
+  {
+   "id": "phrase:pep:4b:u05:ihave-a-lot-of-animals",
+   "field": "phraseEn",
+   "before": "Ihave a lot of animals.",
+   "after": "I have a lot of animals.",
+   "correctedAt": "2026-12-18T11:27:17+08:00",
+   "basis": "p92 印刷87；Ihave 词间粘连"
+  }
+ ]
+}

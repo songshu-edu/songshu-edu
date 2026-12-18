@@ -1,0 +1,74 @@
+[
+  {
+    "volume": "3a",
+    "files": 217,
+    "rawMB": 1.69,
+    "zipMB": 1.03,
+    "zipBytes": 1085250,
+    "words": 0,
+    "sha256": "8eea3d9c6d0a52d3e738188ed37ed98d05403bdbe876bbead3c52a4617ea4452"
+  },
+  {
+    "volume": "3b",
+    "files": 231,
+    "rawMB": 1.81,
+    "zipMB": 1.13,
+    "zipBytes": 1184582,
+    "words": 0,
+    "sha256": "b21a37b45050a54386ad8f54d24161371e8c564e8fc1677891ba58c66ab817fb"
+  },
+  {
+    "volume": "4a",
+    "files": 223,
+    "rawMB": 1.82,
+    "zipMB": 1.14,
+    "zipBytes": 1195700,
+    "words": 0,
+    "sha256": "7b8e104741d4b5a10380827d429f2b261fae0313584ba8bd8715d6a738d38a85"
+  },
+  {
+    "volume": "4b",
+    "files": 225,
+    "rawMB": 1.83,
+    "zipMB": 1.16,
+    "zipBytes": 1218595,
+    "words": 0,
+    "sha256": "1626f7c5583d56ba29b44d871ae648cb37e46d254a4a28bbce5aabc88d999dee"
+  },
+  {
+    "volume": "5a",
+    "files": 241,
+    "rawMB": 1.98,
+    "zipMB": 1.25,
+    "zipBytes": 1309608,
+    "words": 0,
+    "sha256": "bad968162dd0ae0ad7eec72745e67dad39545852b1c36d946374c32bd8614c33"
+  },
+  {
+    "volume": "5b",
+    "files": 371,
+    "rawMB": 5.26,
+    "zipMB": 4.38,
+    "zipBytes": 4589243,
+    "words": 0,
+    "sha256": "296b4e88472be1efbb36215b87a84247ddd8a418591dd8ef492e83dfe9f88606"
+  },
+  {
+    "volume": "6a",
+    "files": 263,
+    "rawMB": 2.25,
+    "zipMB": 1.43,
+    "zipBytes": 1503607,
+    "words": 0,
+    "sha256": "934d3d5a754627672eaac9fe59812f516886ed5c3f8a7e9dffea540018c64bdc"
+  },
+  {
+    "volume": "6b",
+    "files": 1,
+    "rawMB": 0.0,
+    "zipMB": 0.0,
+    "zipBytes": 1892,
+    "words": 0,
+    "sha256": "246b5f13527cb4683bc88d388fc5a4c03731b136a180cbbf3e0eb29427a3db0c"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "0.1",
+  "generatedAt": "2026-12-13",
+  "source": [
+    {
+      "name": "人教社 · 小学英语（PEP）配套资源清单（六年级下册）",
+      "url": "https://www.pep.com.cn/zslth/yyptzy/xypep/6x/",
+      "fetchedAt": "2026-12-13",
+      "result": "HTTP 404（页面不存在），新版六下暂无配套资源清单",
+      "usedFor": [
+        "确认新版六下尚未发布"
+      ]
+    },
+    {
+      "name": "人教社《新教材简介》：框架口径",
+      "url": "https://www.pep.com.cn/xw/zt/hd/12/xjcjs/xx/202409/t20240920_1995564.html",
+      "fetchedAt": "2026-12-13",
+      "usedFor": [
+        "六年级下册为 4 个教学单元 + 1 个总复习单元（八册 54 单元口径）"
+      ]
+    },
+    {
+      "name": "国家中小学智慧教育平台 · 电子教材目录（六年级下册）",
+      "url": "https://basic.smartedu.cn/tchMaterial",
+      "electronicTextbookId": "1417c7bc-52d9-4c4d-92fd-796a92a6d275",
+      "fetchedAt": "2026-12-13",
+      "usedFor": [
+        "平台在架仍为旧版《义务教育教科书·英语（三年级起点）六年级下册》（4 章），新版未上线"
+      ]
+    }
+  ],
+  "textbook": {
+    "id": "textbook:pep",
+    "stage": "primary",
+    "subject": "english",
+    "name": "人教版 英语（PEP）（三年级起点）",
+    "publisher": "人民教育出版社",
+    "editionYear": 2024
+  },
+  "volume": {
+    "id": "volume:pep:6b",
+    "textbookId": "textbook:pep",
+    "grade": 6,
+    "term": 2,
+    "title": "六年级下册",
+    "unitCount": 4,
+    "packId": "pack:primary",
+    "edition": "2027春起使用（根据2022年版课标修订）",
+    "editionStatus": "unpublished",
+    "firstUseTerm": "2027春",
+    "platformPresence": {
+      "newEditionOnPlatform": false,
+      "note": "教材库仅能检索到旧版（无「新教材」标签）条目"
+    },
+    "issuanceNote": "国家平台教材库无本册「新教材」条目（只有旧版），新版未印发；按 2026 年秋全面替换的推进节奏，下册在 2027 年春季学期启用。",
+    "editionNote": "新版尚无任何官方公开材料：人教社 6x 配套资源页 404，国家平台教材库只有旧版条目。唯一确定口径为 4 个教学单元 + 1 个总复习单元；2027 春启用。"
+  },
+  "layout": {
+    "openingPage": null,
+    "requiredPart": null,
+    "optionalPart": null,
+    "readingTime": null,
+    "note": "唯一确定的口径：4 个教学单元 + 1 个总复习单元（人教社《新教材简介》）"
+  },
+  "appendix": {
+    "listed": null,
+    "verifyStatus": "pending"
+  },
+  "units": [],
+  "revisionUnit": {
+    "id": "unit:pep:6b:r",
+    "titleEn": null,
+    "titleCn": "总复习单元",
+    "sections": [],
+    "verifyStatus": "pending",
+    "note": "新版总复习单元标题与结构待发布后补录"
+  },
+  "counts": {
+    "units": 0,
+    "revisionUnits": 1,
+    "words": 0,
+    "wordsVerified": 0,
+    "_note": "unitCount=4 为教材口径，units 数组暂空（新版未发布）"
+  },
+  "openIssues": [
+    "整册单元结构未发布，无法录入",
+    "旧版六下（4 单元 + 复习）仍在使用，但与新版差异大，不做过渡录入"
+  ],
+  "firstUseTerm": null,
+  "firstUseTermInferred": "2027春",
+  "issuanceNote": "官方未发布印发时间表：教育部教材厅函〔2026〕4号原文未在 moe.gov.cn 命中，2027 春教学用书目录尚未发布。2027 春为按学期滚动推算（下册在上一学年 2 月上线即当年春启用），平台上至今查不到本册「新教材」条目。故 firstUseTerm 记 null，推定值另存 firstUseTermInferred，不得当作官方口径引用。",
+  "editionStatus": "pending"
+}

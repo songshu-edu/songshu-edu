@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>松鼠英语 · 作业</title>
+<style>
+:root{
+  --green:#2e9e6b;--green-d:#1f7a51;--green-l:#e8f6ef;--green-xl:#f3faf6;
+  --amber:#f59e0b;--amber-l:#fef6e7;--red:#e5484d;--red-l:#fdecec;
+  --ink:#1f2d28;--ink-2:#5b6b65;--ink-3:#8a9791;--line:#e3ebe7;--bg:#f3f7f5;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overscroll-behavior:none}
+body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5;display:flex;flex-direction:column;height:100vh;height:100dvh}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input{font-family:inherit}
+
+.top{flex:none;background:#fff;border-bottom:1px solid var(--line);padding:12px 16px;padding-top:calc(12px + env(safe-area-inset-top));display:flex;align-items:center;gap:12px}
+.top .back{font-size:20px;width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:var(--green-xl);flex:none}
+.top .ttl{font-size:16px;font-weight:700;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top .score{font-size:13px;color:var(--green-d);background:var(--green-l);padding:5px 11px;border-radius:20px;font-weight:700;flex:none}
+
+.pbar{flex:none;height:4px;background:#e8eeeb}
+.pbar i{display:block;height:100%;width:0;background:var(--green);transition:width .25s ease}
+
+.main{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:18px 16px calc(24px + env(safe-area-inset-bottom))}
+.screen{display:none;opacity:1}
+.screen.on{display:block;animation:slidein .18s ease}
+@keyframes slidein{from{transform:translateY(6px)}to{transform:none}}
+
+.hero{text-align:center;padding:26px 10px 20px}
+.hero .logo{font-size:52px;line-height:1}
+.hero h1{font-size:24px;font-weight:800;margin-top:12px;letter-spacing:.5px}
+.hero p{font-size:14px;color:var(--ink-2);margin-top:8px}
+
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13.5px;color:var(--ink-2);margin-bottom:7px;font-weight:600}
+.field input{
+  width:100%;padding:15px 16px;border-radius:14px;border:2px solid var(--line);background:#fff;
+  font-size:17px;outline:none;transition:.15s;
+}
+.field input:focus{border-color:var(--green);background:#fff}
+
+.big{width:100%;padding:17px;border-radius:16px;background:var(--green);color:#fff;font-size:17px;font-weight:700;margin-top:8px;box-shadow:0 6px 18px rgba(46,158,107,.28);transition:.15s}
+.big:active{transform:scale(.98)}
+.big[disabled]{opacity:.4;box-shadow:none}
+.ghost{width:100%;padding:15px;border-radius:16px;background:#fff;color:var(--ink-2);font-size:15px;font-weight:600;border:2px solid var(--line);margin-top:10px}
+
+.err{background:var(--red-l);color:var(--red);padding:12px 14px;border-radius:12px;font-size:14px;margin-top:12px;display:none}
+.err.on{display:block}
+
+.card{background:#fff;border-radius:18px;padding:16px 16px;margin-bottom:12px;box-shadow:0 2px 10px rgba(31,122,81,.06);display:flex;align-items:center;gap:14px}
+.card .ico{width:46px;height:46px;border-radius:14px;background:var(--green-l);color:var(--green-d);display:flex;align-items:center;justify-content:center;font-size:20px;flex:none;font-weight:700}
+.card .body{flex:1;min-width:0}
+.card .t{font-size:16px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .m{font-size:12.5px;color:var(--ink-3);margin-top:3px}
+.card .go{flex:none;font-size:13px;font-weight:700;color:var(--green-d);background:var(--green-l);padding:9px 16px;border-radius:14px}
+.card.done .go{color:var(--ink-3);background:#f1f4f2}
+.card .marks{flex:none;font-size:15px;font-weight:800;color:var(--green-d)}
+
+.empty{text-align:center;padding:50px 20px;color:var(--ink-3);font-size:14.5px}
+
+.qbox{background:#fff;border-radius:20px;padding:26px 20px;text-align:center;margin-bottom:16px;box-shadow:0 2px 10px rgba(31,122,81,.06)}
+.qword{font-size:40px;font-weight:800;letter-spacing:.5px;word-break:break-word;line-height:1.2}
+.qphon{font-size:17px;color:var(--ink-3);margin-top:8px;font-family:Georgia,serif}
+.qhint{font-size:15px;color:var(--ink-2);margin-top:10px}
+.play{width:88px;height:88px;border-radius:50%;background:var(--green-l);color:var(--green-d);font-size:36px;display:flex;align-items:center;justify-content:center;margin:0 auto;transition:.15s;border:2px solid #cde9db}
+.play:active{transform:scale(.93);background:#d8f0e4}
+.play.playing{animation:pulse .9s ease infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(46,158,107,.35)}50%{box-shadow:0 0 0 14px rgba(46,158,107,0)}}
+
+.choices{display:grid;gap:10px}
+.ch{padding:16px 18px;border-radius:14px;background:#fff;border:2px solid var(--line);font-size:17px;text-align:left;transition:.15s;display:flex;align-items:center;gap:12px}
+.ch:active{transform:scale(.99)}
+.ch .k{width:26px;height:26px;border-radius:8px;background:var(--green-xl);color:var(--green-d);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.ch.sel{border-color:var(--green);background:var(--green-l);color:var(--green-d)}
+.ch.sel .k{background:var(--green);color:#fff}
+.ch.right{border-color:var(--green);background:var(--green-l)}
+.ch.wrong{border-color:var(--red);background:var(--red-l)}
+.ch.dim{opacity:.45}
+
+.spellbox{background:#fff;border-radius:18px;padding:20px;box-shadow:0 2px 10px rgba(31,122,81,.06)}
+.spellbox input{width:100%;padding:16px;border-radius:14px;border:2px solid var(--line);font-size:22px;text-align:center;letter-spacing:1px;outline:none;background:var(--green-xl)}
+.spellbox input:focus{border-color:var(--green);background:#fff}
+
+.navrow{display:flex;gap:10px;margin-top:18px}
+.navrow .big{margin-top:0}
+.navrow .half{flex:1}
+
+.result{text-align:center;padding:26px 10px}
+.ring{width:150px;height:150px;border-radius:50%;margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--green-l);color:var(--green-d);border:8px solid #cde9db}
+.ring .n{font-size:44px;font-weight:800;line-height:1}
+.ring .d{font-size:13px;color:var(--ink-2);margin-top:6px}
+.result h2{font-size:22px;margin-top:18px;font-weight:800}
+.result p{color:var(--ink-2);font-size:14px;margin-top:6px}
+.wrongrow{background:#fff;border-radius:14px;padding:14px 16px;margin-top:10px;text-align:left;display:flex;gap:12px;align-items:center;font-size:15px}
+.wrongrow b{color:var(--red)}
+.wrongrow i{font-style:normal;color:var(--green-d);font-weight:700}
+
+.bar{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2);margin-bottom:12px}
+.bar .nm{font-weight:700;color:var(--ink)}
+.bar .sp{flex:1}
+.bar button{font-size:13px;color:var(--ink-3);background:#fff;padding:6px 12px;border-radius:12px;border:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <button class="back" id="btnBack" onclick="goBack()" style="display:none">‹</button>
+  <div class="ttl" id="title">松鼠英语 · 作业</div>
+  <div class="score" id="scoreTag" style="display:none">0 / 0</div>
+</div>
+<div class="pbar" id="pbar" style="display:none"><i id="pfill"></i></div>
+
+<div class="main">
+
+  <!-- 1. 登录 -->
+  <div class="screen on" id="s-login">
+    <div class="hero">
+      <div class="logo">🐿️</div>
+      <h1>松鼠英语</h1>
+      <p>输入老师给的班级码就可以做作业</p>
+    </div>
+    <div class="field">
+      <label>班级码</label>
+      <input id="inpCode" placeholder="6 位字母数字" maxlength="6" autocapitalize="characters" autocomplete="off">
+    </div>
+    <div class="field">
+      <label>你的名字</label>
+      <input id="inpName" placeholder="写真实姓名，老师要认" maxlength="20" autocomplete="off">
+    </div>
+    <button class="big" id="btnJoin" onclick="doJoin()">进入</button>
+    <div class="err" id="errLogin"></div>
+  </div>
+
+  <!-- 2. 作业列表 -->
+  <div class="screen" id="s-list">
+    <div class="bar">
+      <span class="nm" id="whoami">—</span>
+      <span class="sp"></span>
+      <button onclick="doLogout()">换人</button>
+    </div>
+    <div id="listBox"></div>
+  </div>
+
+  <!-- 3. 做题 -->
+  <div class="screen" id="s-quiz">
+    <div id="quizBox"></div>
+    <div class="navrow">
+      <button class="big half" id="btnPrev" onclick="prevQ()">上一题</button>
+      <button class="big half" id="btnNext" onclick="nextQ()">下一题</button>
+    </div>
+  </div>
+
+  <!-- 4. 结果 -->
+  <div class="screen" id="s-result">
+    <div class="result">
+      <div class="ring"><div class="n" id="resNum">0</div><div class="d" id="resDen">共 0 题</div></div>
+      <h2 id="resTitle">做完了</h2>
+      <p id="resSub"></p>
+    </div>
+    <div id="wrongBox"></div>
+    <button class="big" onclick="backToList()">回到作业列表</button>
+  </div>
+
+</div>
+
+<script>
+const API = '';
+let S = { token: null, name: '', className: '', list: [], paper: null, idx: 0, ans: {}, t0: 0, playing: null };
+
+/* ---------------- 基础 ---------------- */
+async function api(path, opt) {
+  opt = opt || {};
+  const h = { 'Content-Type': 'application/json' };
+  if (S.token) h['Authorization'] = 'Bearer ' + S.token;
+  const r = await fetch(API + path, {
+    method: opt.method || 'GET',
+    headers: h,
+    body: opt.body ? JSON.stringify(opt.body) : undefined
+  });
+  let j;
+  try { j = await r.json(); } catch (e) { throw new Error('服务器返回异常'); }
+  if (!j.ok) throw new Error(j.error || '请求失败');
+  return j.data;
+}
+function show(id) {
+  document.querySelectorAll('.screen').forEach(function (el) { el.classList.remove('on'); });
+  document.getElementById(id).classList.add('on');
+  window.scrollTo(0, 0);
+}
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+function toastErr(el, msg) { el.textContent = msg; el.classList.add('on'); setTimeout(function () { el.classList.remove('on'); }, 5000); }
+
+/* ---------------- 登录 ---------------- */
+async function doJoin() {
+  const code = document.getElementById('inpCode').value.trim().toUpperCase();
+  const name = document.getElementById('inpName').value.trim();
+  const err = document.getElementById('errLogin');
+  err.classList.remove('on');
+  if (!code || !name) { toastErr(err, '班级码和名字都要填'); return; }
+  const btn = document.getElementById('btnJoin');
+  btn.disabled = true; btn.textContent = '正在进入…';
+  try {
+    const d = await api('/api/s/join', { method: 'POST', body: { classCode: code, name: name } });
+    S.token = d.token; S.name = d.name; S.className = d.className;
+    localStorage.setItem('sq_hw', JSON.stringify({ token: d.token, name: d.name, className: d.className }));
+    await loadList();
+  } catch (e) {
+    toastErr(err, e.message);
+  } finally {
+    btn.disabled = false; btn.textContent = '进入';
+  }
+}
+function doLogout() {
+  localStorage.removeItem('sq_hw');
+  S.token = null; S.name = ''; S.list = [];
+  document.getElementById('inpName').value = '';
+  show('s-login');
+}
+
+/* ---------------- 列表 ---------------- */
+async function loadList() {
+  document.getElementById('title').textContent = '我的作业';
+  document.getElementById('whoami').textContent = S.name + ' · ' + S.className;
+  document.getElementById('btnBack').style.display = 'none';
+  show('s-list');
+  const box = document.getElementById('listBox');
+  box.innerHTML = '<div class="empty">正在加载…</div>';
+  try {
+    const list = await api('/api/s/todo');
+    S.list = list;
+    if (!list.length) { box.innerHTML = '<div class="empty">老师还没布置作业<br>过一会儿再来看看</div>'; return; }
+    box.innerHTML = list.map(function (a) {
+      const icon = a.type === 'listen' ? '🔊' : (a.type === 'spell' ? '⌨️' : '📖');
+      const right = a.done
+        ? '<div class="marks">' + a.score + '/' + a.count + '</div>'
+        : '<div class="go">开始</div>';
+      return '<div class="card ' + (a.done ? 'done' : '') + '" onclick="openPaper(' + a.assignmentId + ')">' +
+        '<div class="ico">' + icon + '</div>' +
+        '<div class="body"><div class="t">' + esc(a.title) + '</div>' +
+        '<div class="m">' + esc(a.typeName) + ' · ' + a.count + ' 题' + (a.done ? ' · 已完成' : '') + '</div></div>' +
+        right + '</div>';
+    }).join('');
+  } catch (e) {
+    if (String(e.message).indexOf('登录') >= 0) { doLogout(); return; }
+    box.innerHTML = '<div class="empty">' + esc(e.message) + '</div>';
+  }
+}
+
+/* ---------------- 做题 ---------------- */
+async function openPaper(id) {
+  const item = S.list.find(function (x) { return x.assignmentId === id; });
+  if (item && item.done) {
+    alert('这次作业已经做完了，得分 ' + item.score + '/' + item.count);
+    return;
+  }
+  try {
+    const p = await api('/api/s/paper/' + id);
+    S.paper = p; S.idx = 0; S.ans = {}; S.t0 = Date.now();
+    document.getElementById('title').textContent = p.title;
+    document.getElementById('scoreTag').style.display = '';
+    document.getElementById('pbar').style.display = '';
+    document.getElementById('btnBack').style.display = 'flex';
+    show('s-quiz');
+    renderQ();
+  } catch (e) {
+    alert(e.message);
+  }
+}
+
+function renderQ() {
+  const p = S.paper, it = p.items[S.idx], n = p.items.length;
+  document.getElementById('scoreTag').textContent = (S.idx + 1) + ' / ' + n;
+  document.getElementById('pfill').style.width = ((S.idx + 1) / n * 100) + '%';
+
+  const prev = S.ans[it.idx];
+  let html = '';
+
+  if (p.type === 'zh') {
+    html += '<div class="qbox"><div class="qword">' + esc(it.lemma) + '</div>' +
+      (it.phonetic ? '<div class="qphon">' + esc(it.phonetic) + '</div>' : '') +
+      '<div class="qhint">选出正确的中文意思</div></div>';
+    html += '<div class="choices">' + it.options.map(function (o, i) {
+      const sel = prev === o.meaning ? ' sel' : '';
+      return '<button class="ch' + sel + '" onclick="pick(\'' + esc(o.meaning).replace(/'/g, "\\'") + '\')">' +
+        '<span class="k">' + 'ABCD'[i] + '</span><span>' + esc(o.meaning) + '</span></button>';
+    }).join('') + '</div>';
+  } else if (p.type === 'listen') {
+    html += '<div class="qbox"><button class="play" onclick="playAudio(\'' + esc(it.audioUk) + '\')">🔊</button>' +
+      '<div class="qhint" style="margin-top:16px">听发音，选出对应的单词</div></div>';
+    html += '<div class="choices">' + it.options.map(function (o, i) {
+      const sel = prev === o.lemma ? ' sel' : '';
+      return '<button class="ch' + sel + '" onclick="pick(\'' + esc(o.lemma).replace(/'/g, "\\'") + '\')">' +
+        '<span class="k">' + 'ABCD'[i] + '</span><span>' + esc(o.lemma) + '</span></button>';
+    }).join('') + '</div>';
+  } else {
+    html += '<div class="qbox"><button class="play" onclick="playAudio(\'' + esc(it.audioUk) + '\')">🔊</button>' +
+      '<div class="qhint" style="margin-top:16px">' + esc(it.meaning) + '</div>' +
+      '<div class="qphon" style="font-size:14px;margin-top:4px">听发音，把这个单词拼出来</div></div>';
+    html += '<div class="spellbox"><input id="spellInp" value="' + esc(prev || '') + '" ' +
+      'placeholder="在这里拼写" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" ' +
+      'oninput="onSpell(this.value)"></div>';
+  }
+
+  document.getElementById('quizBox').innerHTML = html;
+  document.getElementById('btnPrev').style.display = S.idx === 0 ? 'none' : '';
+  const last = S.idx === n - 1;
+  const btnNext = document.getElementById('btnNext');
+  btnNext.textContent = last ? '交卷' : '下一题';
+  btnNext.disabled = prev === undefined || prev === '';
+
+  if (p.type === 'spell') {
+    const inp = document.getElementById('spellInp');
+    if (inp) { inp.focus(); }
+    if (prev) inp.setSelectionRange(prev.length, prev.length);
+  } else if (p.type === 'listen') {
+    setTimeout(function () { playAudio(it.audioUk); }, 220);
+  }
+}
+
+function pick(val) {
+  const it = S.paper.items[S.idx];
+  S.ans[it.idx] = val;
+  renderQ();
+  setTimeout(function () {
+    if (S.idx < S.paper.items.length - 1) { S.idx++; renderQ(); }
+    else { renderQ(); }
+  }, 260);
+}
+function onSpell(v) {
+  const it = S.paper.items[S.idx];
+  S.ans[it.idx] = v;
+  document.getElementById('btnNext').disabled = v.trim() === '';
+}
+function prevQ() { if (S.idx > 0) { S.idx--; renderQ(); } }
+function nextQ() {
+  if (S.idx < S.paper.items.length - 1) { S.idx++; renderQ(); }
+  else { submitPaper(); }
+}
+async function submitPaper() {
+  const n = S.paper.items.length;
+  const answered = Object.keys(S.ans).filter(function (k) { return String(S.ans[k]).trim() !== ''; }).length;
+  if (answered < n && !confirm('还有 ' + (n - answered) + ' 题没做，现在交卷吗？')) return;
+  const btn = document.getElementById('btnNext');
+  btn.disabled = true; btn.textContent = '正在交卷…';
+  try {
+    const answers = Object.keys(S.ans).map(function (k) { return { idx: Number(k), value: S.ans[k] }; });
+    const r = await api('/api/s/submit', {
+      method: 'POST',
+      body: { assignmentId: S.paper.assignmentId, answers: answers, durationMs: Date.now() - S.t0 }
+    });
+    showResult(r);
+  } catch (e) {
+    alert(e.message);
+    btn.disabled = false; btn.textContent = '交卷';
+  }
+}
+
+function showResult(r) {
+  document.getElementById('btnBack').style.display = 'none';
+  document.getElementById('scoreTag').style.display = 'none';
+  document.getElementById('pbar').style.display = 'none';
+  document.getElementById('title').textContent = '作业完成';
+  const pct = Math.round(r.score / r.total * 100);
+  document.getElementById('resNum').textContent = r.score;
+  document.getElementById('resDen').textContent = '共 ' + r.total + ' 题';
+  document.getElementById('resTitle').textContent = pct >= 90 ? '太棒了！' : (pct >= 70 ? '不错，继续加油' : '再练一遍会更好');
+  document.getElementById('resSub').textContent = '正确率 ' + pct + '%';
+
+  const wrongs = (r.detail || []).filter(function (d) { return !d.right; });
+  const box = document.getElementById('wrongBox');
+  if (!wrongs.length) { box.innerHTML = '<div class="empty">全对，没有错题 🎉</div>'; }
+  else {
+    box.innerHTML = '<div style="font-size:14px;color:var(--ink-2);margin:18px 0 6px;font-weight:600">错题回顾</div>' +
+      wrongs.map(function (d) {
+        return '<div class="wrongrow"><div style="flex:1"><b>' + esc(d.lemma) + '</b>' +
+          '<div style="font-size:12.5px;color:var(--ink-3);margin-top:2px">你写的是 ' + esc(d.got || '（空）') + '</div></div>' +
+          '<i>' + esc(d.answer) + '</i></div>';
+      }).join('');
+  }
+  show('s-result');
+}
+
+function backToList() {
+  S.paper = null;
+  document.getElementById('scoreTag').style.display = 'none';
+  document.getElementById('pbar').style.display = 'none';
+  loadList();
+}
+function goBack() {
+  if (!S.paper) return;
+  if (S.ans && Object.keys(S.ans).length) {
+    if (!confirm('退出后这次作答不会保存，确定退出吗？')) return;
+  }
+  backToList();
+}
+
+/* ---------------- 音频 ---------------- */
+function playAudio(url) {
+  try {
+    if (S.playing) { S.playing.pause(); S.playing = null; }
+    const a = new Audio(url);
+    S.playing = a;
+    a.play().catch(function () {});
+    document.querySelectorAll('.play').forEach(function (b) { b.classList.add('playing'); });
+    a.onended = function () {
+      document.querySelectorAll('.play').forEach(function (b) { b.classList.remove('playing'); });
+    };
+  } catch (e) {}
+}
+
+/* ---------------- 启动 ---------------- */
+(function boot() {
+  const saved = localStorage.getItem('sq_hw');
+  if (saved) {
+    try {
+      const d = JSON.parse(saved);
+      S.token = d.token; S.name = d.name; S.className = d.className;
+      loadList();
+      return;
+    } catch (e) {}
+  }
+  show('s-login');
+  document.getElementById('inpCode').addEventListener('input', function () {
+    this.value = this.value.toUpperCase();
+  });
+})();
+</script>
+</body>
+</html>

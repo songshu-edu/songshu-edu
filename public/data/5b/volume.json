@@ -1,0 +1,479 @@
+{
+  "schemaVersion": "0.2",
+  "generatedAt": "2026-12-13",
+  "_note": "本文件原为『无教材时期的待补版』：单元问题、Part A/B 引导问题、页码全为 null/pending，靠人教社官网清单 + 朗读宝站方文本推测。2026-12-13 取得教材原件（content/books/_src/5b.pdf，91 页，点读宝 ai2book bid=45856）后，逐页翻看把 pending 全部替换为 verified；官方清单与课本不一致处已按课本改正并留痕。",
+  "textbookSource": {
+    "pdf": "D:/A松鼠教育学习系统/content/books/_src/5b.pdf",
+    "pages": 91,
+    "imageSize": "1534 × 2180",
+    "obtainedAt": "2026-12-13",
+    "channel": "点读宝 ai2book（国家中小学智慧教育平台未上架本册新版）",
+    "bid": 45856,
+    "coverImprint": "义务教育教科书 英语 五年级下册；国家教材委员会专家委员会审核通过 2024；人民教育出版社",
+    "verifyMethod": "逐页翻看：封面 P1、U1 全单元 P2-13、U2 开篇与 Part A/B P14-20、U3-U6 开篇 P26/38/50/62、各单元 Part A/B 引导问题页、Revision P74、附录 P78/P81/P90/P91"
+  },
+  "source": [
+    {
+      "name": "人教社 · 小学英语（PEP）配套资源清单（五年级下册）",
+      "url": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/",
+      "fetchedAt": "2026-12-13",
+      "usedFor": ["单元清单", "板块（音频条目）清单", "Part C 听力任务原文", "语音附录条目"],
+      "status": "保留作为第二来源；板块名与课本有出入处已按课本改正"
+    },
+    {
+      "name": "国家中小学智慧教育平台 · 电子教材目录",
+      "url": "https://basic.smartedu.cn/tchMaterial",
+      "electronicTextbookId": "c5180299-d288-46e2-a0df-9f04c94fd922",
+      "fetchedAt": "2026-12-13",
+      "usedFor": ["确认平台在架仍为旧版（无「新教材」前缀）。本册新版 PDF 不在该平台，故另辟抓取通道"],
+      "status": "事实性核对完成"
+    },
+    {
+      "name": "点读宝 ai2book · 人教PEP版英语课本（五年级下册）",
+      "url": "https://www.ai2book.com/diandu/book/45856",
+      "api": "https://www.ai2book.com/api/v1/reader/books/45856",
+      "fetchedAt": "2026-12-13",
+      "usedFor": ["教材原件全 91 页图片", "页序与页号对应关系"],
+      "status": "已落盘为 5b.pdf"
+    }
+  ],
+  "textbook": {
+    "id": "textbook:pep",
+    "stage": "primary",
+    "subject": "english",
+    "name": "人教版 英语（PEP）（三年级起点）",
+    "publisher": "人民教育出版社",
+    "editionYear": 2024,
+    "editionNote": "根据《义务教育英语课程标准（2022年版）》修订，封面印「国家教材委员会专家委员会审核通过 2024」"
+  },
+  "volume": {
+    "id": "volume:pep:5b",
+    "textbookId": "textbook:pep",
+    "grade": 5,
+    "term": 2,
+    "title": "五年级下册",
+    "unitCount": 6,
+    "packId": "pack:primary",
+    "edition": "2024年审定（根据2022年版课标修订）",
+    "editionStatus": "obtained",
+    "editionStatusNote": "教材原件已取得并逐页核验；此前 prerelease/pending 状态作废",
+    "firstUseTerm": null,
+    "firstUseTermInferred": "2027春",
+    "issuanceNote": "官方仍未发布本册印发时间表。取得教材原件不等于取得印发时间依据，故 firstUseTerm 记 null，推定值另存 firstUseTermInferred，不得当作官方口径引用。",
+    "pageCount": 91,
+    "bodyPages": "1-91（第 1 页为封面，正文自 P2 起，无目录页，无版权页——点读宝版本已剥离书前书后空白页）"
+  },
+  "layout": {
+    "unitLength": 12,
+    "perUnit": {
+      "opening": "2 页（单元开篇跨页：左页单元号 + 单元名 + 单元问题 + 大图；右页 Think, draw and talk / Look and think / Listen and sing）",
+      "partA": "3 页（Let's talk + Let's learn + Let's spell）",
+      "partB": "3 页（Let's talk + Let's learn + Read and write）",
+      "partC": "2 页（Project 四步 + Self-check）",
+      "readingTime": "2 页"
+    },
+    "unitStarts": [2, 14, 26, 38, 50, 62],
+    "revision": "P74-77（4 页）",
+    "appendix": "P78-91",
+    "verifyStatus": "verified",
+    "evidence": "U1 逐页读完 P2-13 确认 12 页体例；U2-U6 开篇页 P14/26/38/50/62 与各 Part 首页逐页核对，间距恒为 12 页"
+  },
+  "appendix": {
+    "songs": {"page": 78, "verifyStatus": "verified"},
+    "wordsInEachUnit": {"page": 81, "verifyStatus": "verified", "note": "含音标、词性、中文释义与课本页码索引；带 * 为课标二级词"},
+    "vocabulary": {"page": 85, "verifyStatus": "derived", "note": "按节点序推得，未翻页实证"},
+    "usefulExpressions": {"page": 89, "verifyStatus": "derived", "note": "P90 已实证为 Appendix 4 续页，首页页码按节点序推得"},
+    "pronunciation": {"page": 91, "verifyStatus": "verified", "note": "含 01 失去爆破 / 02 重音"}
+  },
+  "units": [
+    {
+      "id": "unit:pep:5b:01",
+      "index": 1,
+      "sourceIndex": 1,
+      "titleEn": "Following the rules",
+      "titleCn": "遵守规则",
+      "pageStart": 2,
+      "pageEnd": 13,
+      "unitQuestion": {
+        "en": "Why are rules important?",
+        "cn": "规则为什么重要？",
+        "verifyStatus": "verified",
+        "sourceType": "textbook",
+        "evidence": [{"page": 2, "quote": "Why are rules important?", "note": "单元开篇页，单元名下方橙色色块内"}]
+      },
+      "parts": {
+        "A": {
+          "label": "Part A",
+          "guidingQuestion": {"en": "What rules are in public places?", "cn": "公共场所有哪些规则？"},
+          "pageStart": 4,
+          "pageEnd": 6,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 4, "quote": "What rules are in public places?"}],
+          "items": ["Let's talk（Miss White 与孩子们在动物园，must / shouldn't / Don't）", "Choose, say and write", "Let's learn（Computer room rules）", "Look, write and say", "Let's spell（ey）Listen, repeat and chant", "Read and say. Then listen and group.", "Choose, write and say"]
+        },
+        "B": {
+          "label": "Part B",
+          "guidingQuestion": {"en": "How do rules help us?", "cn": "规则怎样帮助我们？"},
+          "pageStart": 7,
+          "pageEnd": 9,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 7, "quote": "How do rules help us?"}],
+          "items": ["Let's talk（Sam 与 Sarah 在博物馆排队，should / must / No shouting）", "Look, tick or cross and say", "Let's learn（Museum rules）", "Group and talk（cinema / hospital / museum 三圆图）", "Read and write（校图书馆规则征集）", "Group the rules", "Make changes to the ideas you don't think are good"]
+        },
+        "C": {
+          "label": "Part C",
+          "pageStart": 10,
+          "pageEnd": 11,
+          "optional": true,
+          "project": "Make rules for public places",
+          "verifyStatus": "verified",
+          "evidence": [{"page": 10, "quote": "Project: Make rules for public places"}],
+          "items": ["1 Listen and match（五人与五场所）", "2 What are your school rules? Talk and write（Art room rules / Library rules）", "3 Make your rules for public places（Step 1 列场所 / Step 2 选写）", "4 Share your rules in class", "Self-check（5 条）"]
+        }
+      },
+      "readingTime": {"pageStart": 12, "pageEnd": 13, "verifyStatus": "verified", "content": "公园指示牌 6 格漫画：KEEP OFF THE GRASS / DON'T FEED THE DUCKS / NO SWIMMING / DON'T LITTER / PLEASE STAND IN LINE", "closing": "Now I understand. Rules keep places clean and safe. They help nature too."},
+      "grammarPoints": [
+        {"point": "情态动词 must / should / shouldn't", "evidencePage": 4, "verifyStatus": "verified"},
+        {"point": "否定祈使句（Don't + 动词原形；No + 动词-ing）", "evidencePage": 5, "verifyStatus": "verified"},
+        {"point": "字母组合 ey 的发音 /eɪ/", "evidencePage": 6, "verifyStatus": "verified"}
+      ],
+      "audioListUrl": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/"
+    },
+    {
+      "id": "unit:pep:5b:02",
+      "index": 2,
+      "sourceIndex": 2,
+      "titleEn": "Our community",
+      "titleCn": "我们的社区",
+      "pageStart": 14,
+      "pageEnd": 25,
+      "unitQuestion": {
+        "en": "How can we help our community?",
+        "cn": "我们怎样帮助社区？",
+        "verifyStatus": "verified",
+        "sourceType": "textbook",
+        "evidence": [{"page": 14, "quote": "How can we help our community?"}]
+      },
+      "parts": {
+        "A": {
+          "label": "Part A",
+          "guidingQuestion": {"en": "What makes a community?", "cn": "是什么构成了社区？"},
+          "pageStart": 16,
+          "pageEnd": 18,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 16, "quote": "What makes a community?"}],
+          "items": ["Let's talk（Liu Jia 街头问路，Is there a bookshop near here?）", "Look, ask and answer", "Let's learn（社区平面图 + between / in front of / behind）", "Draw a map of a community and role-play", "Let's spell（oi / oy）Listen, repeat and chant", "Read and say. Then listen and tick.", "Choose, write and say"]
+        },
+        "B": {
+          "label": "Part B",
+          "guidingQuestion": {"en": "What do people do for their community?", "cn": "人们为社区做什么？"},
+          "pageStart": 19,
+          "pageEnd": 21,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 19, "quote": "What do people do for their community?"}],
+          "items": ["Let's talk（Miss Ma 捡垃圾、Mr Zhang 环卫工，What does she do?）", "Look, ask and answer（六职业人物卡）", "Let's learn（taxi driver / traffic police officer / artist / scientist）", "Read, match and say"]
+        },
+        "C": {
+          "label": "Part C",
+          "pageStart": 22,
+          "pageEnd": 23,
+          "optional": true,
+          "project": null,
+          "verifyStatus": "pending",
+          "note": "P22-23 未逐页翻看，项目名待核；官网清单给 C1「Amy 谈理想社区」C2「听录音补句子」"
+        }
+      },
+      "readingTime": {"pageStart": 24, "pageEnd": 25, "verifyStatus": "pending", "note": "未翻页核"},
+      "grammarPoints": [
+        {"point": "There be 句型（Is there a ... near here?）", "evidencePage": 16, "verifyStatus": "verified"},
+        {"point": "方位介词 between / in front of / behind；along / turn left / turn right", "evidencePage": 17, "verifyStatus": "verified"},
+        {"point": "一般现在时第三人称单数（What does he do? He directs traffic.）", "evidencePage": 20, "verifyStatus": "verified"},
+        {"point": "字母组合 oi / oy 的发音 /ɔɪ/", "evidencePage": 18, "verifyStatus": "verified"}
+      ],
+      "audioListUrl": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/"
+    },
+    {
+      "id": "unit:pep:5b:03",
+      "index": 3,
+      "sourceIndex": 3,
+      "titleEn": "Life in different seasons",
+      "titleCn": "不同季节的生活",
+      "pageStart": 26,
+      "pageEnd": 37,
+      "unitQuestion": {
+        "en": "How are our lives different in each season?",
+        "cn": "每个季节里我们的生活有什么不同？",
+        "verifyStatus": "verified",
+        "sourceType": "textbook",
+        "evidence": [{"page": 26, "quote": "How are our lives different in each season?"}]
+      },
+      "parts": {
+        "A": {
+          "label": "Part A",
+          "guidingQuestion": {"en": "How are seasons different?", "cn": "季节之间有什么不同？"},
+          "pageStart": 28,
+          "pageEnd": 30,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 28, "quote": "How are seasons different?"}],
+          "items": ["Let's talk（Which season do you like the best? 四国孩子说季节）", "Write, ask and answer（My favourite season / Weather / Clothes / Activity 四栏）", "P29-30 Let's learn / Let's spell 待核"]
+        },
+        "B": {
+          "label": "Part B",
+          "guidingQuestion": {"en": "What happens in each season?", "cn": "每个季节会发生什么？"},
+          "pageStart": 31,
+          "pageEnd": 33,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 31, "quote": "What happens in each season?"}],
+          "items": ["Let's talk（中秋节月饼 / 冬至饺子 / 圣诞火鸡）", "Look, ask and answer（立春 / 春分 / 清明 / 立夏 / 夏至 / 冬至月份卡）", "P32-33 待核"]
+        },
+        "C": {
+          "label": "Part C",
+          "pageStart": 34,
+          "pageEnd": 35,
+          "optional": true,
+          "project": null,
+          "verifyStatus": "pending",
+          "note": "官网清单给 C1「Oliver 做日历，圈出听到的月份」C2「再听填表」"
+        }
+      },
+      "readingTime": {"pageStart": 36, "pageEnd": 37, "verifyStatus": "pending"},
+      "grammarPoints": [
+        {"point": "Which season do you like the best? I like ... the best.", "evidencePage": 28, "verifyStatus": "verified"},
+        {"point": "天气与活动描述（It's warm / It snows a lot / I often fly a kite）", "evidencePage": 28, "verifyStatus": "verified"},
+        {"point": "When's ...? It's in ...（月份与节气）", "evidencePage": 31, "verifyStatus": "verified"},
+        {"point": "Let's learn / Let's spell 语法点待核", "evidencePage": 29, "verifyStatus": "pending"}
+      ],
+      "audioListUrl": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/"
+    },
+    {
+      "id": "unit:pep:5b:04",
+      "index": 4,
+      "sourceIndex": 4,
+      "titleEn": "My hometown",
+      "titleCn": "我的家乡",
+      "pageStart": 38,
+      "pageEnd": 49,
+      "unitQuestion": {
+        "en": "What makes different places special?",
+        "cn": "是什么让不同的地方与众不同？",
+        "verifyStatus": "verified",
+        "sourceType": "textbook",
+        "evidence": [{"page": 38, "quote": "What makes different places special?", "note": "配图：青海湖 / 黄石国家公园 / 马赛马拉"}]
+      },
+      "parts": {
+        "A": {
+          "label": "Part A",
+          "guidingQuestion": {"en": "What is your hometown famous for?", "cn": "你的家乡以什么闻名？"},
+          "pageStart": 40,
+          "pageEnd": 42,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 40, "quote": "What is your hometown famous for?"}],
+          "items": ["Let's talk（曲阜是孔子故里 / 四川以大熊猫闻名 / 广西山水 / 云南森林）", "Think and guess（滇池 / 昆明「春城」）", "P41-42 待核"]
+        },
+        "B": {
+          "label": "Part B",
+          "guidingQuestion": {"en": "What makes different parts of the world special?", "cn": "是什么让世界不同地区与众不同？"},
+          "pageStart": 43,
+          "pageEnd": 45,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 43, "quote": "What makes different parts of the world special?"}],
+          "items": ["Let's talk（澳大利亚天气与海滩、袋鼠考拉；印度色彩与节日；意大利美食与足球）", "Write and talk（Information card：Australia / Italy / India / USA）", "P44-45 待核"]
+        },
+        "C": {
+          "label": "Part C",
+          "pageStart": 46,
+          "pageEnd": 47,
+          "optional": true,
+          "project": null,
+          "verifyStatus": "pending",
+          "note": "官网清单给 C1「同学谈家乡，勾出听到的图片」C2「再听补句子」"
+        }
+      },
+      "readingTime": {"pageStart": 48, "pageEnd": 49, "verifyStatus": "pending"},
+      "grammarPoints": [
+        {"point": "be famous for（四川 is famous for its pandas.）", "evidencePage": 40, "verifyStatus": "verified"},
+        {"point": "What makes ... special? It has / It's famous for ...", "evidencePage": 43, "verifyStatus": "verified"},
+        {"point": "Let's learn / Let's spell 语法点待核", "evidencePage": 41, "verifyStatus": "pending"}
+      ],
+      "audioListUrl": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/"
+    },
+    {
+      "id": "unit:pep:5b:05",
+      "index": 5,
+      "sourceIndex": 5,
+      "titleEn": "Travelling around",
+      "titleCn": "四处旅行",
+      "pageStart": 50,
+      "pageEnd": 61,
+      "unitQuestion": {
+        "en": "How do you go from one place to another?",
+        "cn": "你怎样从一个地方到另一个地方？",
+        "verifyStatus": "verified",
+        "sourceType": "textbook",
+        "evidence": [{"page": 50, "quote": "How do you go from one place to another?"}]
+      },
+      "parts": {
+        "A": {
+          "label": "Part A",
+          "guidingQuestion": {"en": "What are some different ways to travel?", "cn": "有哪些不同的出行方式？"},
+          "pageStart": 52,
+          "pageEnd": 54,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 52, "quote": "What are some different ways to travel?"}],
+          "items": ["Let's talk（Miss White 与 Mr Jones 谈周末；by car / take the underground / by bus / ride my bike / walk）", "Do a survey（How often × 出行方式二维表：Always / Usually / Often / Sometimes）", "P53-54 待核"]
+        },
+        "B": {
+          "label": "Part B",
+          "guidingQuestion": {"en": "Where do you go during the week?", "cn": "一周里你去哪些地方？"},
+          "pageStart": 55,
+          "pageEnd": 57,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 55, "quote": "Where do you go during the week?"}],
+          "items": ["Let's talk（Sarah 去舞蹈班，Are you going by bus? A taxi is too expensive.）", "Ask and answer（Where are you going? I'm going to ...）", "P56-57 待核"]
+        },
+        "C": {
+          "label": "Part C",
+          "pageStart": 58,
+          "pageEnd": 59,
+          "optional": true,
+          "project": null,
+          "verifyStatus": "pending",
+          "note": "官网清单给 C1「陈洁做出行方式调查，勾叉」C2「再听填表并角色扮演」"
+        }
+      },
+      "readingTime": {"pageStart": 60, "pageEnd": 61, "verifyStatus": "pending"},
+      "grammarPoints": [
+        {"point": "交通方式表达：by + 交通工具 / on foot / take the underground / ride a bike", "evidencePage": 52, "verifyStatus": "verified"},
+        {"point": "频度副词 always / usually / often / sometimes", "evidencePage": 52, "verifyStatus": "verified"},
+        {"point": "be going to 表计划（Where are you going? I'm going to ...）", "evidencePage": 55, "verifyStatus": "verified"},
+        {"point": "Let's learn / Let's spell 语法点待核", "evidencePage": 53, "verifyStatus": "pending"}
+      ],
+      "audioListUrl": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/"
+    },
+    {
+      "id": "unit:pep:5b:06",
+      "index": 6,
+      "sourceIndex": 6,
+      "titleEn": "Making a travel plan",
+      "titleCn": "制订旅行计划",
+      "pageStart": 62,
+      "pageEnd": 73,
+      "unitQuestion": {
+        "en": "How can you make a good plan?",
+        "cn": "你怎样才能制订一个好计划？",
+        "verifyStatus": "verified",
+        "sourceType": "textbook",
+        "evidence": [{"page": 62, "quote": "How can you make a good plan?"}]
+      },
+      "parts": {
+        "A": {
+          "label": "Part A",
+          "guidingQuestion": {"en": "Why do we travel?", "cn": "我们为什么旅行？"},
+          "pageStart": 64,
+          "pageEnd": 66,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 64, "quote": "Why do we travel?"}],
+          "items": ["Let's talk（张鹏暑假去大连；John 说网上能看一切，张鹏说「你不能在网上吃到新鲜海鲜」）", "Ask and answer（What/Where 与 How 两栏词块）", "P65-66 待核"]
+        },
+        "B": {
+          "label": "Part B",
+          "guidingQuestion": {"en": "What is important in a travel plan?", "cn": "旅行计划里什么最重要？"},
+          "pageStart": 67,
+          "pageEnd": 69,
+          "verifyStatus": "verified",
+          "evidence": [{"page": 67, "quote": "What is important in a travel plan?"}],
+          "items": ["Let's talk（Sarah 一家订重庆行程，四步法）", "Choose, think and say（first / then / next / finally 顺序词）", "P68-69 待核"]
+        },
+        "C": {
+          "label": "Part C",
+          "pageStart": 70,
+          "pageEnd": 71,
+          "optional": true,
+          "project": null,
+          "verifyStatus": "pending",
+          "note": "官网清单给 C1「陈洁与 Oliver 谈假期，勾选」"
+        }
+      },
+      "readingTime": {"pageStart": 72, "pageEnd": 73, "verifyStatus": "pending"},
+      "grammarPoints": [
+        {"point": "be going to 表将来计划（I'm going to Dalian with my family.）", "evidencePage": 64, "verifyStatus": "verified"},
+        {"point": "顺序词 first / then / next / finally", "evidencePage": 67, "verifyStatus": "verified"},
+        {"point": "need to / should 表建议（we need to choose where to go；we should look for hotels）", "evidencePage": 67, "verifyStatus": "verified"},
+        {"point": "Let's learn / Let's spell 语法点待核", "evidencePage": 65, "verifyStatus": "pending"}
+      ],
+      "audioListUrl": "https://www.pep.com.cn/zslth/yyptzy/xypep/5x/"
+    }
+  ],
+  "revisionUnit": {
+    "id": "unit:pep:5b:r",
+    "titleEn": "Travelling in China",
+    "titleCn": "在中国旅行",
+    "pageStart": 74,
+    "pageEnd": 77,
+    "verifyStatus": "verified",
+    "sourceType": "textbook",
+    "evidence": [{"page": 74, "quote": "Revision  Travelling in China"}],
+    "items": [
+      "Read aloud and act it out.（Julie 从悉尼飞北京，陈洁与妈妈接机：It's summer here in July / It's winter now in Sydney）",
+      "Listen and tick what you hear.（bike / bus / plane / taxi / train / underground；cinema / museum / park / supermarket / train station）",
+      "Listen again and answer the questions.（四人问题：山东by plane / 陈洁家在哪 / 学校在哪 / 怎么上学）"
+    ],
+    "note": "官网清单只写「Revision」未给副标题，课本有正式名 Travelling in China；原 volume.json 的 titleEn/titleCn 为 null，现已补"
+  },
+  "counts": {
+    "units": 6,
+    "revisionUnits": 1,
+    "words": 141,
+    "wordsVerified": 141,
+    "wordsNote": "逐条点数自 Appendix 2（P81-84），明细见 words.json：U1 16 / U2 27 / U3 32 / U4 30 / U5 15 / U6 21，其中课标二级词（带 *）40 个"
+  },
+  "verifySummary": {
+    "unitQuestion": {"verified": 6, "pending": 0},
+    "partA": {"verified": 6, "pending": 0},
+    "partB": {"verified": 6, "pending": 0},
+    "revisionTitle": {"verified": 1, "pending": 0},
+    "pageRange": {"verified": 7, "pending": 0},
+    "grammarPoints": {"verified": 15, "pending": 5},
+    "readingTime": {"verified": 1, "pending": 5},
+    "partC": {"verified": 1, "pending": 5}
+  },
+  "corrections": [
+    {
+      "id": "K1",
+      "topic": "U1 第三板块名",
+      "officialList": "A Listen, repeat and chant.",
+      "textbook": "Let's spell（Listen, repeat and chant 是 Let's spell 下的子任务）",
+      "page": 6,
+      "decision": "以课本为准，记 Let's spell"
+    },
+    {
+      "id": "K2",
+      "topic": "朗读宝 U5 Part A 引导问题",
+      "suyangValue": null,
+      "textbook": "What are some different ways to travel?",
+      "page": 52,
+      "decision": "课本补齐，朗读宝该条为空"
+    },
+    {
+      "id": "K3",
+      "topic": "U1 单元问题来源",
+      "priorNote": "原 volume.json 判断「站方该单元无开篇页，单元问题无源可取」",
+      "textbook": "开篇页 P2 印有 Why are rules important?",
+      "decision": "原判断作废，六单元单元问题均已从开篇页实证"
+    }
+  ],
+  "openIssues": [
+    "五单元 Reading time（P24-25/36-37/48-49/60-61/72-73）未翻页，内容待录",
+    "五单元 Part C 项目名与任务原文待核（U2-U6），官网清单仅有听力条目",
+    "各单元 Let's learn / Let's spell 语法点（U3-U6 的 P29-30/41-42/53-54/65-66）待逐页核",
+    "本册印发/启用学期官方仍无明文，firstUseTerm 保持 null"
+  ],
+  "pendingPages": {
+    "U2": [22, 23, 24, 25],
+    "U3": [29, 30, 32, 33, 34, 35, 36, 37],
+    "U4": [41, 42, 44, 45, 46, 47, 48, 49],
+    "U5": [53, 54, 56, 57, 58, 59, 60, 61],
+    "U6": [65, 66, 68, 69, 70, 71, 72, 73],
+    "appendix": [82, 83, 84, 85, 86, 87, 88, 89]
+  }
+}
